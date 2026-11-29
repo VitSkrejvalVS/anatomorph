@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 840" data-plate-id="skeleton_lateral">
   <title>Kostra – z boku</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_body_skeleton_lateral" d="M 200 26 C 234 26 244 68 232 106 L 222 138 C 246 164 252 246 242 336 C 254 388 256 446 238 504 L 234 612 C 240 666 238 724 228 764 L 236 806 L 172 808 L 186 764 L 184 612 L 176 472 C 166 404 168 320 174 234 C 170 184 176 144 184 126 L 174 104 C 162 70 168 26 200 26 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_body_skeleton_lateral" d="M 200 26 C 234 26 244 68 232 106 L 222 138 C 246 164 252 246 242 336 C 254 388 256 446 238 504 L 234 612 C 240 666 238 724 228 764 L 236 806 L 172 808 L 186 764 L 184 612 L 176 472 C 166 404 168 320 174 234 C 170 184 176 144 184 126 L 174 104 C 162 70 168 26 200 26 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.13" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="cranium_midline_skeleton_lateral" data-structure-id="cranium" data-side="midline" data-layer="superficial" d="M 166.6 70.2 C 163.0 38.5 189.0 25.0 214.1 28.4 C 241.4 33.7 247.5 68.2 239.6 90.3 C 231.7 104.7 215.8 106.6 206.2 104.7 L 200.9 117.2 C 187.7 123.0 170.1 120.1 164.8 113.4 L 163.0 100.9 L 169.2 98.0 L 161.3 91.3 L 163.0 79.8 L 157.8 76.9 Z M 168.3 75.9 C 168.3 71.7 171.5 68.2 175.4 68.2 C 179.2 68.2 182.4 71.7 182.4 75.9 C 182.4 80.2 179.2 83.6 175.4 83.6 C 171.5 83.6 168.3 80.2 168.3 75.9 Z M 202.6 84.6 C 202.6 82.4 204.2 80.7 206.2 80.7 C 208.1 80.7 209.7 82.4 209.7 84.6 C 209.7 86.7 208.1 88.4 206.2 88.4 C 204.2 88.4 202.6 86.7 202.6 84.6 Z" fill="#EAE2CE" fill-rule="evenodd" stroke="#7E6F54" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

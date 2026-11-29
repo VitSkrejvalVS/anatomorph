@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" data-plate-id="brain_coronal">
   <title>Mozek – frontální řez</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_brain_coronal" d="M 200.0 39.3 C 309.2 18.1 368.0 113.4 368.0 201.6 C 368.0 311.0 304.2 385.1 200.0 360.4 C 95.8 385.1 32.0 311.0 32.0 201.6 C 32.0 113.4 90.8 18.1 200.0 39.3 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_brain_coronal" d="M 200.0 39.3 C 309.2 18.1 368.0 113.4 368.0 201.6 C 368.0 311.0 304.2 385.1 200.0 360.4 C 95.8 385.1 32.0 311.0 32.0 201.6 C 32.0 113.4 90.8 18.1 200.0 39.3 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="lobus_temporalis_right_brain_coronal" data-structure-id="lobus_temporalis" data-side="right" data-layer="internal" d="M 54.0 276.0 C 54.0 246.2 72.8 222.0 96.0 222.0 C 119.2 222.0 138.0 246.2 138.0 276.0 C 138.0 305.8 119.2 330.0 96.0 330.0 C 72.8 330.0 54.0 305.8 54.0 276.0 Z" fill="#98C7B8" fill-rule="nonzero" stroke="#3C6E5E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

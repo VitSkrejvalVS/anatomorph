@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" data-plate-id="lymphatic_thorax_detail">
   <title>Hrudní mízovod a uzliny hrudníku</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_frame_lymphatic_thorax_detail" d="M 138.4 29.0 L 261.6 29.0 Q 376.0 29.0 376.0 143.4 L 376.0 436.6 Q 376.0 551.0 261.6 551.0 L 138.4 551.0 Q 24.0 551.0 24.0 436.6 L 24.0 143.4 Q 24.0 29.0 138.4 29.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  <g id="context-under">
+    <path id="ctx_frame_lymphatic_thorax_detail" d="M 138.4 29.0 L 261.6 29.0 Q 376.0 29.0 376.0 143.4 L 376.0 436.6 Q 376.0 551.0 261.6 551.0 L 138.4 551.0 Q 24.0 551.0 24.0 436.6 L 24.0 143.4 Q 24.0 29.0 138.4 29.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" opacity="0.07" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="thymus_midline_lymphatic_thorax_detail" data-structure-id="thymus" data-side="midline" data-layer="superficial" d="M 200.0 167.0 C 211.9 146.0 234.0 154.4 234.0 174.0 C 234.0 196.4 211.9 202.0 200.0 183.8 C 188.1 202.0 166.0 196.4 166.0 174.0 C 166.0 154.4 188.1 146.0 200.0 167.0 Z" fill="#9BC286" fill-rule="nonzero" stroke="#50703F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

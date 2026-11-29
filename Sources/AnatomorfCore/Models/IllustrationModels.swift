@@ -81,6 +81,9 @@ public struct ContextPath: Codable, Identifiable, Sendable, Hashable {
     public let strokeHex: String?
     public let strokeWidth: Double
     public let opacity: Double
+    /// When true, renders delicate anatomical surface details (e.g. myocardial fibers, specular highlights)
+    /// above interactive elements without intercepting hit detection.
+    public let aboveElements: Bool?
 
     public init(
         id: String,
@@ -88,7 +91,8 @@ public struct ContextPath: Codable, Identifiable, Sendable, Hashable {
         fillHex: String? = nil,
         strokeHex: String? = nil,
         strokeWidth: Double = 1.5,
-        opacity: Double = 0.22
+        opacity: Double = 0.22,
+        aboveElements: Bool? = nil
     ) {
         self.id = id
         self.svgPath = svgPath
@@ -96,6 +100,7 @@ public struct ContextPath: Codable, Identifiable, Sendable, Hashable {
         self.strokeHex = strokeHex
         self.strokeWidth = strokeWidth
         self.opacity = opacity
+        self.aboveElements = aboveElements
     }
 }
 

@@ -1,0 +1,239 @@
+{
+  "id": "organs_heart_wall_layers",
+  "titleCs": "Srdce – vrstvy stěny a osrdečník",
+  "moduleId": "organs",
+  "perspective": "cross_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "thorax",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 500,
+    "height": 560
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_mini_heart_organs_heart_wall_layers",
+      "svgPath": "M 74 206 C 56 212 42 234 40 264 C 38 294 52 326 82 346 C 108 362 138 376 164 378 C 178 378 186 368 188 350 C 194 320 190 280 176 248 C 166 222 146 206 120 202 Z",
+      "fillHex": "#A83442",
+      "strokeHex": "#D96B78",
+      "strokeWidth": 1.5,
+      "opacity": 0.45
+    },
+    {
+      "id": "ctx_mini_arch_organs_heart_wall_layers",
+      "svgPath": "M 96 204 C 98 176 108 158 124 156 C 142 156 150 172 146 204 L 130 204 C 132 184 128 174 120 174 C 114 174 112 186 112 204 Z",
+      "fillHex": "#C7343E",
+      "strokeHex": "#E06770",
+      "strokeWidth": 1.2,
+      "opacity": 0.45
+    },
+    {
+      "id": "ctx_mini_svc_organs_heart_wall_layers",
+      "svgPath": "M 60 212 L 60 158 L 80 158 L 80 206 Z M 98 214 C 102 192 114 180 138 180 L 138 194 C 122 194 114 202 112 214 Z",
+      "fillHex": "#4A72A6",
+      "strokeHex": "#7BA1CF",
+      "strokeWidth": 1.1,
+      "opacity": 0.45
+    },
+    {
+      "id": "ctx_zoom_frame_organs_heart_wall_layers",
+      "svgPath": "M 152 292 L 188 292 L 188 334 L 152 334 Z M 188 292 L 234 106 M 188 334 L 234 456",
+      "fillHex": null,
+      "strokeHex": "#60A5FA",
+      "strokeWidth": 1.4,
+      "opacity": 0.6
+    },
+    {
+      "id": "ctx_pericardial_cavity_organs_heart_wall_layers",
+      "svgPath": "M 278 110 L 292 110 L 292 452 L 278 452 Z",
+      "fillHex": "#0F172A",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.0,
+      "opacity": 0.5
+    },
+    {
+      "id": "ctx_subepicardial_vessels_organs_heart_wall_layers",
+      "svgPath": "M 303.5 294.0 C 303.5 289.9 306.9 286.5 311.0 286.5 C 315.1 286.5 318.5 289.9 318.5 294.0 C 318.5 298.1 315.1 301.5 311.0 301.5 C 306.9 301.5 303.5 298.1 303.5 294.0 Z",
+      "fillHex": "#D92B3A",
+      "strokeHex": "#7A111A",
+      "strokeWidth": 1.5,
+      "opacity": 0.92,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_subepicardial_vein_organs_heart_wall_layers",
+      "svgPath": "M 305.5 322.0 C 305.5 317.9 309.3 314.5 314.0 314.5 C 318.7 314.5 322.5 317.9 322.5 322.0 C 322.5 326.1 318.7 329.5 314.0 329.5 C 309.3 329.5 305.5 326.1 305.5 322.0 Z",
+      "fillHex": "#2F68B5",
+      "strokeHex": "#153563",
+      "strokeWidth": 1.5,
+      "opacity": 0.92,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_wall_textures_organs_heart_wall_layers",
+      "svgPath": "M 244 120 C 248 200 242 320 246 442 M 258 118 C 262 210 254 330 258 444 M 271 108 L 271 454 M 342 134 C 364 146 392 154 414 142 M 342 156 C 368 164 396 168 414 162 M 342 184 C 368 196 396 202 414 188 M 342 210 C 364 218 392 222 414 214 M 342 238 C 364 250 392 256 414 242 M 342 272 C 368 284 396 288 414 274 M 342 302 C 364 312 392 316 414 306 M 342 334 C 364 348 392 352 414 338 M 342 372 C 368 384 396 388 414 374 M 342 412 C 364 424 392 428 414 416",
+      "fillHex": null,
+      "strokeHex": "#FFFFFF",
+      "strokeWidth": 1.2,
+      "opacity": 0.24,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "ventriculus_sinister_left_organs_heart_wall_layers",
+      "structureId": "ventriculus_sinister",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 440 114 L 478 120 L 478 444 L 438 450 C 446 432 452 408 446 390 C 438 360 454 330 446 298 C 438 266 456 238 446 206 C 436 176 446 144 440 114 Z",
+      "fillHex": "#6E1D2C",
+      "strokeHex": "#3D0D16",
+      "strokeWidth": 1.4,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 464,
+        "y": 166
+      },
+      "boundingBox": {
+        "x": 433.0,
+        "y": 111.0,
+        "width": 48.0,
+        "height": 342.0
+      },
+      "transform": null
+    },
+    {
+      "id": "pericardium_midline_organs_heart_wall_layers",
+      "structureId": "pericardium",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 234 106 C 248 102 264 102 278 106 L 278 456 C 264 460 248 460 234 456 Z",
+      "fillHex": "#B8C4D4",
+      "strokeHex": "#5B6E87",
+      "strokeWidth": 1.8,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 256,
+        "y": 200
+      },
+      "boundingBox": {
+        "x": 231.0,
+        "y": 99.0,
+        "width": 50.0,
+        "height": 364.0
+      },
+      "transform": null
+    },
+    {
+      "id": "epicardium_midline_organs_heart_wall_layers",
+      "structureId": "epicardium",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 292 108 C 306 104 322 104 334 108 L 334 454 C 322 458 306 458 292 454 Z",
+      "fillHex": "#E0B45A",
+      "strokeHex": "#8F6A1E",
+      "strokeWidth": 1.7,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 312,
+        "y": 236
+      },
+      "boundingBox": {
+        "x": 289.0,
+        "y": 101.0,
+        "width": 48.0,
+        "height": 360.0
+      },
+      "transform": null
+    },
+    {
+      "id": "myocardium_midline_organs_heart_wall_layers",
+      "structureId": "myocardium",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 334 108 C 362 102 396 104 422 110 L 422 452 C 396 458 362 460 334 454 Z",
+      "fillHex": "#B93A49",
+      "strokeHex": "#631822",
+      "strokeWidth": 1.8,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 378,
+        "y": 280
+      },
+      "boundingBox": {
+        "x": 331.0,
+        "y": 99.0,
+        "width": 94.0,
+        "height": 364.0
+      },
+      "transform": null
+    },
+    {
+      "id": "endocardium_midline_organs_heart_wall_layers",
+      "structureId": "endocardium",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 422 110 L 440 114 C 446 146 436 176 446 208 C 456 238 438 268 446 300 C 454 334 436 364 446 396 C 452 422 444 440 438 450 L 422 452 Z",
+      "fillHex": "#F0B7C0",
+      "strokeHex": "#8F3D4D",
+      "strokeWidth": 1.6,
+      "hitWidth": 14.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 432,
+        "y": 250
+      },
+      "boundingBox": {
+        "x": 419.0,
+        "y": 107.0,
+        "width": 40.0,
+        "height": 348.0
+      },
+      "transform": null
+    },
+    {
+      "id": "trabeculae_carneae_midline_organs_heart_wall_layers",
+      "structureId": "trabeculae_carneae",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 442 186 C 460 194 466 216 446 226 Z M 442 280 C 464 290 468 316 446 326 Z M 442 376 C 462 386 464 410 444 420 Z",
+      "fillHex": "#A83544",
+      "strokeHex": "#5C1821",
+      "strokeWidth": 1.4,
+      "hitWidth": 14.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 454,
+        "y": 304
+      },
+      "boundingBox": {
+        "x": 439.0,
+        "y": 183.0,
+        "width": 32.0,
+        "height": 240.0
+      },
+      "transform": null
+    }
+  ]
+}

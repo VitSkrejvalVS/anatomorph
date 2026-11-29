@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" data-plate-id="organs_digestive_section">
   <title>Trávicí soustava – přehled</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_frame_organs_digestive_section" d="M 138.4 29.5 L 261.6 29.5 Q 376.0 29.5 376.0 143.9 L 376.0 446.1 Q 376.0 560.5 261.6 560.5 L 138.4 560.5 Q 24.0 560.5 24.0 446.1 L 24.0 143.9 Q 24.0 29.5 138.4 29.5 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  <g id="context-under">
+    <path id="ctx_frame_organs_digestive_section" d="M 138.4 29.5 L 261.6 29.5 Q 376.0 29.5 376.0 143.9 L 376.0 446.1 Q 376.0 560.5 261.6 560.5 L 138.4 560.5 Q 24.0 560.5 24.0 446.1 L 24.0 143.9 Q 24.0 29.5 138.4 29.5 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" opacity="0.07" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="caecum_right_organs_digestive_section" data-structure-id="caecum" data-side="right" data-layer="internal" d="M 92.0 470.0 C 92.0 453.4 103.6 440.0 118.0 440.0 C 132.4 440.0 144.0 453.4 144.0 470.0 C 144.0 486.6 132.4 500.0 118.0 500.0 C 103.6 500.0 92.0 486.6 92.0 470.0 Z" fill="#C7836E" fill-rule="nonzero" stroke="#754434" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

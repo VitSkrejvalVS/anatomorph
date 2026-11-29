@@ -63,4 +63,99 @@ final class CatalogIntegrityTests: XCTestCase {
             }
         }
     }
+
+    func testDetailedMultiViewHeartAtlasAndHitTesting() throws {
+        let catalog = try AnatomyCatalogLoader.loadCatalog(from: AnatomorfResourcesBundle.bundle)
+        let repo = IllustrationRepository(bundle: AnatomorfResourcesBundle.bundle, maxCachedPlates: 8)
+
+        let heartPlateIds = [
+            "organs_heart_anterior",
+            "organs_heart_posterior",
+            "organs_heart_section",
+            "organs_heart_wall_layers",
+            "organs_heart_conduction",
+            "organs_heart_coronary",
+            "arteries_coronary",
+        ]
+
+        for pid in heartPlateIds {
+            let compiled = try repo.loadCompiled(id: pid)
+            XCTAssertGreaterThanOrEqual(compiled.elements.count, 6, "Heart plate \(pid) should have rich interactive anatomy")
+        }
+
+        let requiredHeartStructures = [
+            "cor", "apex_cordis", "basis_cordis",
+            "atrium_dextrum", "atrium_sinistrum", "ventriculus_dexter", "ventriculus_sinister",
+            "auricula_dextra", "auricula_sinistra",
+            "sulcus_coronarius", "sulcus_interventricularis_anterior", "sulcus_interventricularis_posterior",
+            "aorta_ascendens", "arcus_aortae", "truncus_pulmonalis",
+            "a_pulmonalis_dextra", "a_pulmonalis_sinistra",
+            "v_cava_superior", "v_cava_inferior", "vv_pulmonales",
+            "septum_interatriale", "septum_interventriculare", "fossa_ovalis",
+            "trabeculae_carneae", "musculi_papillares", "chordae_tendineae",
+            "valva_tricuspidalis", "valva_mitralis", "valva_aortae", "valva_trunci_pulmonalis",
+            "endocardium", "myocardium", "epicardium", "pericardium",
+            "a_coronaria_dextra", "a_coronaria_sinistra",
+            "ramus_interventricularis_anterior", "ramus_circumflexus",
+            "v_cardiaca_magna", "v_cardiaca_media", "sinus_coronarius",
+            "nodus_sinuatrialis", "nodus_atrioventricularis",
+            "fasciculus_atrioventricularis", "crura_fasciculi_atrioventricularis", "rami_subendocardiales",
+        ]
+
+        for sid in requiredHeartStructures {
+            let s = try XCTUnwrap(catalog.structure(id: sid), "Missing required heart structure \(sid)")
+            XCTAssertTrue(s.isQuizEligible, "\(sid) must be quiz eligible")
+            XCTAssertFalse(s.representations.isEmpty, "\(sid) must have visual representations")
+        }
+
+        // Verify key internal valves & landmarks are directly tappable on the coronal cutaway
+        let section = try repo.loadCompiled(id: "organs_heart_section")
+        for targetId in ["valva_tricuspidalis", "valva_mitralis", "valva_aortae", "valva_trunci_pulmonalis", "fossa_ovalis", "septum_interventriculare"] {
+            let el = try XCTUnwrap(section.elementsByStructureId[targetId]?.first, "Missing \(targetId) on organs_heart_section")
+            let outcome = HitTestEngine.hitTest(
+                canvasPoint: el.element.labelAnchor,
+                in: section,
+                activeLayer: .internal,
+                zoomScale: 1.0
+            )
+            switch outcome {
+            case .hit(let c):
+                XCTAssertEqual(c.structureId, targetId, "Expected hit on \(targetId), got \(c.structureId)")
+            case .ambiguous(let list):
+                XCTAssertTrue(list.contains { $0.structureId == targetId }, "Expected \(targetId) in ambiguous hits")
+            case .miss:
+                XCTFail("Missed \(targetId) at its own label anchor")
+            }
+        }
+
+        // Verify all 4 wall layers are individually hittable on organs_heart_wall_layers
+        let wallPlate = try repo.loadCompiled(id: "organs_heart_wall_layers")
+        for layerId in ["pericardium", "epicardium", "myocardium", "endocardium"] {
+            let el = try XCTUnwrap(wallPlate.elementsByStructureId[layerId]?.first, "Missing \(layerId) on wall layers plate")
+            let outcome = HitTestEngine.hitTest(canvasPoint: el.element.labelAnchor, in: wallPlate, activeLayer: .internal)
+            switch outcome {
+            case .hit(let c):
+                XCTAssertEqual(c.structureId, layerId)
+            case .ambiguous(let list):
+                XCTAssertTrue(list.contains { $0.structureId == layerId })
+            case .miss:
+                XCTFail("Missed \(layerId) on wall layers plate")
+            }
+        }
+
+        // Verify conduction system structures are individually hittable
+        let condPlate = try repo.loadCompiled(id: "organs_heart_conduction")
+        for condId in ["nodus_sinuatrialis", "nodus_atrioventricularis", "fasciculus_atrioventricularis", "crura_fasciculi_atrioventricularis", "rami_subendocardiales"] {
+            let el = try XCTUnwrap(condPlate.elementsByStructureId[condId]?.first, "Missing \(condId) on conduction plate")
+            let outcome = HitTestEngine.hitTest(canvasPoint: el.element.labelAnchor, in: condPlate, activeLayer: .internal)
+            switch outcome {
+            case .hit(let c):
+                XCTAssertEqual(c.structureId, condId)
+            case .ambiguous(let list):
+                XCTAssertTrue(list.contains { $0.structureId == condId })
+            case .miss:
+                XCTFail("Missed \(condId) on conduction plate")
+            }
+        }
+    }
 }

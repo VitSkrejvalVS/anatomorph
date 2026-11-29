@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" data-plate-id="skeleton_skull_lateral">
   <title>Lebka – z boku</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_frame_skeleton_skull_lateral" d="M 138.4 22.0 L 261.6 22.0 Q 376.0 22.0 376.0 136.4 L 376.0 303.6 Q 376.0 418.0 261.6 418.0 L 138.4 418.0 Q 24.0 418.0 24.0 303.6 L 24.0 136.4 Q 24.0 22.0 138.4 22.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  <g id="context-under">
+    <path id="ctx_frame_skeleton_skull_lateral" d="M 138.4 22.0 L 261.6 22.0 Q 376.0 22.0 376.0 136.4 L 376.0 303.6 Q 376.0 418.0 261.6 418.0 L 138.4 418.0 Q 24.0 418.0 24.0 303.6 L 24.0 136.4 Q 24.0 22.0 138.4 22.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" opacity="0.07" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="os_occipitale_midline_skeleton_skull_lateral" data-structure-id="os_occipitale" data-side="midline" data-layer="superficial" d="M 279.7 178.6 Q 283.9 163.0 302.9 166.1 Q 322.0 169.1 328.2 185.8 Q 334.4 202.6 326.6 218.1 Q 318.9 233.7 298.7 231.4 Q 278.6 229.2 277.0 211.7 Q 275.5 194.2 279.7 178.6 Z" fill="#EAE2CE" fill-rule="nonzero" stroke="#7E6F54" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

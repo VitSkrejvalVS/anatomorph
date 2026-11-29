@@ -1,0 +1,633 @@
+{
+  "id": "organs_heart_anterior",
+  "titleCs": "Srdce – přední pohled",
+  "moduleId": "organs",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "thorax",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 500,
+    "height": 560
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_halo_organs_heart_anterior",
+      "svgPath": "M 178 184 C 138 194 100 238 96 294 C 92 350 118 408 176 448 C 224 480 286 508 338 510 C 370 512 390 488 396 450 C 406 392 400 316 374 256 C 354 210 314 178 264 172 Z",
+      "fillHex": "#64748B",
+      "strokeHex": "#94A3B8",
+      "strokeWidth": 1.2,
+      "opacity": 0.11
+    },
+    {
+      "id": "ctx_desc_aorta_organs_heart_anterior",
+      "svgPath": "M 278 120 C 296 142 300 212 296 276 L 266 276 C 270 212 266 148 254 128 Z",
+      "fillHex": "#8C2330",
+      "strokeHex": "#4D1119",
+      "strokeWidth": 1.2,
+      "opacity": 0.58
+    },
+    {
+      "id": "ctx_lig_arteriosum_organs_heart_anterior",
+      "svgPath": "M 268 124 C 270 136 274 146 278 154",
+      "fillHex": null,
+      "strokeHex": "#D8CEBE",
+      "strokeWidth": 3.2,
+      "opacity": 0.75,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_ant_orifices_organs_heart_anterior",
+      "svgPath": "M 236.0 34.0 C 236.0 31.7 240.9 29.8 247.0 29.8 C 253.1 29.8 258.0 31.7 258.0 34.0 C 258.0 36.3 253.1 38.2 247.0 38.2 C 240.9 38.2 236.0 36.3 236.0 34.0 Z M 278.5 32.0 C 278.5 30.0 282.3 28.4 287.0 28.4 C 291.7 28.4 295.5 30.0 295.5 32.0 C 295.5 34.0 291.7 35.6 287.0 35.6 C 282.3 35.6 278.5 34.0 278.5 32.0 Z M 316.5 42.0 C 316.5 40.0 320.3 38.4 325.0 38.4 C 329.7 38.4 333.5 40.0 333.5 42.0 C 333.5 44.0 329.7 45.6 325.0 45.6 C 320.3 45.6 316.5 44.0 316.5 42.0 Z",
+      "fillHex": "#69121B",
+      "strokeHex": "#E86D78",
+      "strokeWidth": 1.1,
+      "opacity": 0.88,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_ant_vein_orifices_organs_heart_anterior",
+      "svgPath": "M 124.0 62.0 C 124.0 59.5 131.2 57.4 140.0 57.4 C 148.8 57.4 156.0 59.5 156.0 62.0 C 156.0 64.5 148.8 66.6 140.0 66.6 C 131.2 66.6 124.0 64.5 124.0 62.0 Z M 195.0 66.0 C 195.0 63.7 200.8 61.8 208.0 61.8 C 215.2 61.8 221.0 63.7 221.0 66.0 C 221.0 68.3 215.2 70.2 208.0 70.2 C 200.8 70.2 195.0 68.3 195.0 66.0 Z M 130.0 456.0 C 130.0 453.1 139.0 450.8 150.0 450.8 C 161.0 450.8 170.0 453.1 170.0 456.0 C 170.0 458.9 161.0 461.2 150.0 461.2 C 139.0 461.2 130.0 458.9 130.0 456.0 Z",
+      "fillHex": "#182F4D",
+      "strokeHex": "#7BA1CF",
+      "strokeWidth": 1.1,
+      "opacity": 0.85,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_ant_fibers_organs_heart_anterior",
+      "svgPath": "M 204 300 C 228 322 252 346 276 376 M 190 332 C 218 358 248 386 282 418 M 178 366 C 210 392 246 418 288 446 M 314 290 C 334 322 350 364 356 410 M 338 304 C 356 338 368 378 370 426",
+      "fillHex": null,
+      "strokeHex": "#FFE0E3",
+      "strokeWidth": 1.1,
+      "opacity": 0.22,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_ant_highlights_organs_heart_anterior",
+      "svgPath": "M 222 208 C 220 176 222 146 230 120 M 234 94 C 248 76 272 74 294 86 M 238 240 C 240 208 248 180 260 160 M 162 206 C 160 172 158 134 150 96",
+      "fillHex": null,
+      "strokeHex": "#FFFFFF",
+      "strokeWidth": 2.2,
+      "opacity": 0.24,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "cor_midline_organs_heart_anterior",
+      "structureId": "cor",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 182 192 C 146 200 112 240 108 292 C 104 344 128 398 182 436 C 228 468 286 494 334 498 C 362 500 378 480 384 446 C 394 392 388 320 364 262 C 346 218 310 188 264 182 C 234 178 206 184 182 192 Z",
+      "fillHex": "#A3303C",
+      "strokeHex": "#59151E",
+      "strokeWidth": 1.8,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 2,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 245,
+        "y": 345
+      },
+      "boundingBox": {
+        "x": 101.0,
+        "y": 175.0,
+        "width": 296.0,
+        "height": 328.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_cava_inferior_midline_organs_heart_anterior",
+      "structureId": "v_cava_inferior",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 132 372 C 130 406 128 434 126 456 C 142 464 164 464 174 456 C 174 430 176 402 180 382 Z",
+      "fillHex": "#3A5F8A",
+      "strokeHex": "#1C3554",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 6,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 152,
+        "y": 428
+      },
+      "boundingBox": {
+        "x": 123.0,
+        "y": 369.0,
+        "width": 60.0,
+        "height": 98.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_pulmonalis_dextra_right_organs_heart_anterior",
+      "structureId": "a_pulmonalis_dextra",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 110 156 C 140 150 186 148 228 152 L 228 182 C 186 180 142 184 112 190 C 104 178 104 166 110 156 Z",
+      "fillHex": "#5274A6",
+      "strokeHex": "#253D61",
+      "strokeWidth": 1.5,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 9,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 134,
+        "y": 170
+      },
+      "boundingBox": {
+        "x": 101.0,
+        "y": 145.0,
+        "width": 130.0,
+        "height": 48.0
+      },
+      "transform": null
+    },
+    {
+      "id": "basis_cordis_midline_organs_heart_anterior",
+      "structureId": "basis_cordis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 186 198 C 228 188 278 188 322 206 C 328 218 322 232 308 236 C 272 224 228 224 192 234 C 180 224 178 208 186 198 Z",
+      "fillHex": "#8F3346",
+      "strokeHex": "#4F1824",
+      "strokeWidth": 1.3,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 11,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 256,
+        "y": 212
+      },
+      "boundingBox": {
+        "x": 175.0,
+        "y": 185.0,
+        "width": 156.0,
+        "height": 54.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_cava_superior_midline_organs_heart_anterior",
+      "structureId": "v_cava_superior",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 122 62 C 134 56 150 58 158 66 C 164 82 170 104 176 118 C 182 104 188 80 194 64 C 204 58 216 62 222 70 C 212 96 202 128 198 164 C 196 184 196 204 196 218 L 146 226 C 144 192 142 152 136 116 C 132 94 126 76 122 62 Z",
+      "fillHex": "#426B9B",
+      "strokeHex": "#1E3A5C",
+      "strokeWidth": 1.7,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 170,
+        "y": 146
+      },
+      "boundingBox": {
+        "x": 119.0,
+        "y": 53.0,
+        "width": 106.0,
+        "height": 176.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_pulmonalis_sinistra_left_organs_heart_anterior",
+      "structureId": "a_pulmonalis_sinistra",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 268 152 C 306 148 344 150 378 158 C 386 168 384 184 374 192 C 340 184 304 182 268 186 Z",
+      "fillHex": "#5274A6",
+      "strokeHex": "#253D61",
+      "strokeWidth": 1.5,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 340,
+        "y": 170
+      },
+      "boundingBox": {
+        "x": 265.0,
+        "y": 145.0,
+        "width": 124.0,
+        "height": 50.0
+      },
+      "transform": null
+    },
+    {
+      "id": "aorta_ascendens_midline_organs_heart_anterior",
+      "structureId": "aorta_ascendens",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 206 220 C 204 184 204 150 212 120 L 258 118 C 254 150 254 184 258 214 Z",
+      "fillHex": "#C7343E",
+      "strokeHex": "#6E151C",
+      "strokeWidth": 1.8,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 15,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 230,
+        "y": 166
+      },
+      "boundingBox": {
+        "x": 201.0,
+        "y": 115.0,
+        "width": 60.0,
+        "height": 108.0
+      },
+      "transform": null
+    },
+    {
+      "id": "arcus_aortae_midline_organs_heart_anterior",
+      "structureId": "arcus_aortae",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 212 122 C 216 94 226 76 238 68 L 234 34 C 242 28 254 28 260 36 L 262 64 C 268 62 272 62 276 62 L 278 32 C 284 28 292 28 296 34 L 294 66 C 300 68 304 72 308 76 L 316 40 C 322 36 332 38 334 46 L 322 92 C 326 108 324 128 318 148 L 284 146 C 288 128 286 112 276 106 C 266 100 258 108 256 122 Z",
+      "fillHex": "#D23A44",
+      "strokeHex": "#70171E",
+      "strokeWidth": 1.8,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 276,
+        "y": 86
+      },
+      "boundingBox": {
+        "x": 209.0,
+        "y": 25.0,
+        "width": 128.0,
+        "height": 126.0
+      },
+      "transform": null
+    },
+    {
+      "id": "atrium_dextrum_right_organs_heart_anterior",
+      "structureId": "atrium_dextrum",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 148 212 C 122 226 106 262 108 304 C 110 344 128 378 156 392 C 178 368 192 332 198 292 C 200 264 192 232 174 214 Z",
+      "fillHex": "#8A3A58",
+      "strokeHex": "#4A1B2E",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 142,
+        "y": 304
+      },
+      "boundingBox": {
+        "x": 103.0,
+        "y": 209.0,
+        "width": 100.0,
+        "height": 186.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_dexter_right_organs_heart_anterior",
+      "structureId": "ventriculus_dexter",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 196 266 C 216 250 248 248 272 260 C 282 318 294 388 318 468 C 268 476 206 452 154 402 C 166 364 184 316 196 266 Z",
+      "fillHex": "#B43B4B",
+      "strokeHex": "#631A24",
+      "strokeWidth": 1.7,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 19,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 226,
+        "y": 376
+      },
+      "boundingBox": {
+        "x": 151.0,
+        "y": 245.0,
+        "width": 170.0,
+        "height": 234.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_sinister_left_organs_heart_anterior",
+      "structureId": "ventriculus_sinister",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 274 260 C 306 254 342 256 364 274 C 388 328 394 400 378 458 C 370 484 352 498 332 496 C 324 486 320 476 318 468 C 296 392 284 322 274 260 Z",
+      "fillHex": "#C83E4C",
+      "strokeHex": "#6E1A24",
+      "strokeWidth": 1.7,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 19,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 346,
+        "y": 368
+      },
+      "boundingBox": {
+        "x": 271.0,
+        "y": 251.0,
+        "width": 126.0,
+        "height": 250.0
+      },
+      "transform": null
+    },
+    {
+      "id": "truncus_pulmonalis_midline_organs_heart_anterior",
+      "structureId": "truncus_pulmonalis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 218 252 C 220 218 228 186 244 156 C 256 144 274 144 288 152 C 292 164 290 178 282 188 C 272 204 266 226 266 254 Z",
+      "fillHex": "#5C82B8",
+      "strokeHex": "#264066",
+      "strokeWidth": 1.8,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 254,
+        "y": 198
+      },
+      "boundingBox": {
+        "x": 215.0,
+        "y": 141.0,
+        "width": 80.0,
+        "height": 116.0
+      },
+      "transform": null
+    },
+    {
+      "id": "auricula_sinistra_left_organs_heart_anterior",
+      "structureId": "auricula_sinistra",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 284 206 C 312 204 338 216 352 238 C 350 252 338 262 324 264 C 316 270 302 270 294 260 C 282 246 278 224 284 206 Z",
+      "fillHex": "#B84456",
+      "strokeHex": "#661E2A",
+      "strokeWidth": 1.5,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 318,
+        "y": 238
+      },
+      "boundingBox": {
+        "x": 275.0,
+        "y": 201.0,
+        "width": 80.0,
+        "height": 72.0
+      },
+      "transform": null
+    },
+    {
+      "id": "auricula_dextra_right_organs_heart_anterior",
+      "structureId": "auricula_dextra",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 152 214 C 174 198 206 198 224 214 C 228 224 220 236 212 240 C 218 248 212 258 200 262 C 194 270 184 274 174 268 C 160 256 150 236 152 214 Z",
+      "fillHex": "#9C4464",
+      "strokeHex": "#541E33",
+      "strokeWidth": 1.5,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 188,
+        "y": 232
+      },
+      "boundingBox": {
+        "x": 147.0,
+        "y": 195.0,
+        "width": 84.0,
+        "height": 82.0
+      },
+      "transform": null
+    },
+    {
+      "id": "apex_cordis_left_organs_heart_anterior",
+      "structureId": "apex_cordis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 314 468 C 330 468 350 462 370 452 C 368 482 352 498 332 497 C 322 494 316 482 314 468 Z",
+      "fillHex": "#CE4250",
+      "strokeHex": "#8C2531",
+      "strokeWidth": 1.2,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 25,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 342,
+        "y": 480
+      },
+      "boundingBox": {
+        "x": 311.0,
+        "y": 449.0,
+        "width": 62.0,
+        "height": 52.0
+      },
+      "transform": null
+    },
+    {
+      "id": "sulcus_coronarius_midline_organs_heart_anterior",
+      "structureId": "sulcus_coronarius",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 196 264 C 180 304 164 352 152 396",
+      "fillHex": null,
+      "strokeHex": "#C7A254",
+      "strokeWidth": 4.4,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 172,
+        "y": 330
+      },
+      "boundingBox": {
+        "x": 145.6,
+        "y": 257.6,
+        "width": 56.8,
+        "height": 144.8
+      },
+      "transform": null
+    },
+    {
+      "id": "sulcus_interventricularis_anterior_midline_organs_heart_anterior",
+      "structureId": "sulcus_interventricularis_anterior",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 272 260 C 280 318 296 386 318 464",
+      "fillHex": null,
+      "strokeHex": "#C7A254",
+      "strokeWidth": 4.4,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 296,
+        "y": 368
+      },
+      "boundingBox": {
+        "x": 265.6,
+        "y": 253.6,
+        "width": 58.8,
+        "height": 216.8
+      },
+      "transform": null
+    },
+    {
+      "id": "v_cardiaca_magna_left_organs_heart_anterior",
+      "structureId": "v_cardiaca_magna",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 326 454 C 310 386 296 320 286 266 C 312 264 342 272 362 288",
+      "fillHex": null,
+      "strokeHex": "#3272C4",
+      "strokeWidth": 2.3,
+      "hitWidth": 15.0,
+      "fillRule": "non_zero",
+      "zIndex": 31,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 312,
+        "y": 344
+      },
+      "boundingBox": {
+        "x": 280.0,
+        "y": 258.0,
+        "width": 88.0,
+        "height": 202.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_coronaria_dextra_right_organs_heart_anterior",
+      "structureId": "a_coronaria_dextra",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 208 232 C 190 254 176 288 164 328 C 154 360 150 384 158 408",
+      "fillHex": null,
+      "strokeHex": "#E32436",
+      "strokeWidth": 3.2,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 166,
+        "y": 316
+      },
+      "boundingBox": {
+        "x": 143.6,
+        "y": 225.6,
+        "width": 70.8,
+        "height": 188.8
+      },
+      "transform": null
+    },
+    {
+      "id": "a_coronaria_sinistra_left_organs_heart_anterior",
+      "structureId": "a_coronaria_sinistra",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 254 226 C 266 238 274 248 278 260",
+      "fillHex": null,
+      "strokeHex": "#E32436",
+      "strokeWidth": 3.6,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 33,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 268,
+        "y": 244
+      },
+      "boundingBox": {
+        "x": 247.6,
+        "y": 219.6,
+        "width": 36.8,
+        "height": 46.8
+      },
+      "transform": null
+    },
+    {
+      "id": "ramus_circumflexus_left_organs_heart_anterior",
+      "structureId": "ramus_circumflexus",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 278 260 C 310 260 342 268 366 286 C 374 294 378 304 380 318",
+      "fillHex": null,
+      "strokeHex": "#DC2838",
+      "strokeWidth": 2.7,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 33,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 346,
+        "y": 274
+      },
+      "boundingBox": {
+        "x": 271.6,
+        "y": 253.6,
+        "width": 114.8,
+        "height": 70.8
+      },
+      "transform": null
+    },
+    {
+      "id": "ramus_interventricularis_anterior_left_organs_heart_anterior",
+      "structureId": "ramus_interventricularis_anterior",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 278 260 C 286 312 298 374 316 446 C 320 462 324 472 330 482 M 288 318 C 308 336 324 352 338 372 M 298 366 C 316 384 330 400 344 416",
+      "fillHex": null,
+      "strokeHex": "#EB2639",
+      "strokeWidth": 2.9,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 304,
+        "y": 378
+      },
+      "boundingBox": {
+        "x": 271.6,
+        "y": 253.6,
+        "width": 78.8,
+        "height": 234.8
+      },
+      "transform": null
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" data-plate-id="nerves_cranial">
   <title>Hlavové nervy (I–XII)</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_nerves_cranial" d="M 200.0 46.8 C 309.2 21.6 368.0 135.0 368.0 240.0 C 368.0 370.2 304.2 458.4 200.0 429.0 C 95.8 458.4 32.0 370.2 32.0 240.0 C 32.0 135.0 90.8 21.6 200.0 46.8 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_nerves_cranial" d="M 200.0 46.8 C 309.2 21.6 368.0 135.0 368.0 240.0 C 368.0 370.2 304.2 458.4 200.0 429.0 C 95.8 458.4 32.0 370.2 32.0 240.0 C 32.0 135.0 90.8 21.6 200.0 46.8 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="n_olfactorius_right_nerves_cranial" data-structure-id="n_olfactorius" data-side="right" data-layer="superficial" d="M 182.0 118.0 Q 179.8 137.6 180.7 147.4 Q 181.6 157.2 182.8 165.6 L 184.0 174.0" fill="none" fill-rule="nonzero" stroke="#997200" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />

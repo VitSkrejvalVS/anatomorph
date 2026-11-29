@@ -101,19 +101,19 @@ public struct InteractiveIllustrationView: View {
                             layerCtx.draw(rasterImage, in: rect)
                         }
 
-                        // 1. Subtle anatomical silhouette / context layers
-                        for ctxItem in compiled.contextPaths {
+                        // 1. Subtle anatomical silhouette / under-layer context paths
+                        for ctxItem in compiled.contextPaths where ctxItem.context.aboveElements != true {
                             let path = Path(ctxItem.cgPath)
                             if let fillHex = ctxItem.context.fillHex {
                                 layerCtx.fill(
                                     path,
-                                    with: .color(Color(hex: fillHex).opacity(isDark ? ctxItem.context.opacity * 1.4 : ctxItem.context.opacity))
+                                    with: .color(Color(hex: fillHex).opacity(isDark ? min(1.0, ctxItem.context.opacity * 1.25) : ctxItem.context.opacity))
                                 )
                             }
                             if let strokeHex = ctxItem.context.strokeHex {
                                 layerCtx.stroke(
                                     path,
-                                    with: .color(Color(hex: strokeHex).opacity(isDark ? 0.35 : 0.25)),
+                                    with: .color(Color(hex: strokeHex).opacity(isDark ? max(0.35, ctxItem.context.opacity) : max(0.25, ctxItem.context.opacity))),
                                     lineWidth: ctxItem.context.strokeWidth / max(1, sqrt(transform.zoomScale))
                                 )
                             }
@@ -154,6 +154,28 @@ public struct InteractiveIllustrationView: View {
                                 with: .color(Color(hex: strokeColorHex)),
                                 style: strokeStyle
                             )
+                        }
+
+                        // 2b. Foreground non-interactive anatomical surface details (fibers, specular highlights, tracts)
+                        for ctxItem in compiled.contextPaths where ctxItem.context.aboveElements == true {
+                            let path = Path(ctxItem.cgPath)
+                            if let fillHex = ctxItem.context.fillHex {
+                                layerCtx.fill(
+                                    path,
+                                    with: .color(Color(hex: fillHex).opacity(ctxItem.context.opacity))
+                                )
+                            }
+                            if let strokeHex = ctxItem.context.strokeHex {
+                                layerCtx.stroke(
+                                    path,
+                                    with: .color(Color(hex: strokeHex).opacity(ctxItem.context.opacity)),
+                                    style: StrokeStyle(
+                                        lineWidth: ctxItem.context.strokeWidth / max(1, pow(transform.zoomScale, 0.45)),
+                                        lineCap: .round,
+                                        lineJoin: .round
+                                    )
+                                )
+                            }
                         }
                     }
 

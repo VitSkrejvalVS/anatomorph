@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" data-plate-id="brain_superior">
   <title>Mozek – shora</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_brain_superior" d="M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_brain_superior" d="M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="lobus_frontalis_left_brain_superior" data-structure-id="lobus_frontalis" data-side="left" data-layer="external" d="M 181.3 141.5 Q 181.3 92.3 164.2 90.7 Q 147.2 89.1 135.7 105.3 Q 124.2 121.5 123.9 142.0 Q 123.6 162.5 133.9 178.7 Q 144.1 194.9 162.7 192.8 Q 181.3 190.6 181.3 141.5 Z" fill="#C89AC9" fill-rule="nonzero" stroke="#6B4170" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

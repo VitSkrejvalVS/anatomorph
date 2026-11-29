@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" data-plate-id="brain_lateral">
   <title>Mozek – z levého boku</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_brain_lateral" d="M 46 226 C 42 126 112 58 214 58 C 304 58 358 118 356 208 C 356 254 334 288 308 302 C 312 340 280 374 238 368 C 214 364 198 346 190 326 L 182 376 L 154 374 L 158 312 C 104 306 50 282 46 226 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_brain_lateral" d="M 46 226 C 42 126 112 58 214 58 C 304 58 358 118 356 208 C 356 254 334 288 308 302 C 312 340 280 374 238 368 C 214 364 198 346 190 326 L 182 376 L 154 374 L 158 312 C 104 306 50 282 46 226 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="lobus_frontalis_left_brain_lateral" data-structure-id="lobus_frontalis" data-side="left" data-layer="external" d="M 83.1 226.9 Q 71.7 210.1 73.0 185.3 Q 74.4 160.5 93.8 141.1 Q 113.2 121.7 143.4 121.0 Q 173.5 120.3 186.9 134.4 Q 200.3 148.5 192.9 184.7 Q 185.6 220.8 164.8 234.2 Q 144.0 247.6 119.2 245.6 Q 94.5 243.6 83.1 226.9 Z" fill="#C89AC9" fill-rule="nonzero" stroke="#6B4170" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

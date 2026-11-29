@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" data-plate-id="organs_anterior_female">
   <title>Vnitřní orgány – žena (zepředu)</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_torso_organs_anterior_female" d="M 200 68 C 228 68 232 100 222 130 C 266 146 296 176 294 232 L 282 368 C 288 424 282 484 256 538 L 144 538 C 118 484 112 424 118 368 L 106 232 C 104 176 134 146 178 130 C 168 100 172 68 200 68 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_torso_organs_anterior_female" d="M 200 68 C 228 68 232 100 222 130 C 266 146 296 176 294 232 L 282 368 C 288 424 282 484 256 538 L 144 538 C 118 484 112 424 118 368 L 106 232 C 104 176 134 146 178 130 C 168 100 172 68 200 68 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.13" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="cor_midline_organs_anterior_female" data-structure-id="cor" data-side="midline" data-layer="external" d="M 210.0 201.6 C 223.2 196.4 236.4 213.1 234.7 230.2 C 232.9 244.3 225.4 251.0 219.7 250.5 C 206.5 247.4 193.8 235.4 192.4 220.4 C 191.6 206.3 201.2 199.0 210.0 201.6 Z" fill="#B83846" fill-rule="nonzero" stroke="#6E1D27" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

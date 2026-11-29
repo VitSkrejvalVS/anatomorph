@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" data-plate-id="brain_inferior">
   <title>Mozek – zdola</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_brain_inferior" d="M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_brain_inferior" d="M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="lobus_frontalis_right_brain_inferior" data-structure-id="lobus_frontalis" data-side="right" data-layer="external" d="M 181.5 137.5 Q 181.5 93.8 165.6 92.4 Q 149.6 91.0 138.9 105.4 Q 128.2 119.8 127.9 138.0 Q 127.6 156.2 137.2 170.6 Q 146.7 185.0 164.1 183.1 Q 181.5 181.2 181.5 137.5 Z" fill="#C89AC9" fill-rule="nonzero" stroke="#6B4170" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

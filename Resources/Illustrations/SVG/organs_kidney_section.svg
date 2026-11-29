@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" data-plate-id="organs_kidney_section">
   <title>Ledvina – frontální řez</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_frame_organs_kidney_section" d="M 138.4 26.0 L 261.6 26.0 Q 376.0 26.0 376.0 140.4 L 376.0 379.6 Q 376.0 494.0 261.6 494.0 L 138.4 494.0 Q 24.0 494.0 24.0 379.6 L 24.0 140.4 Q 24.0 26.0 138.4 26.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  <g id="context-under">
+    <path id="ctx_frame_organs_kidney_section" d="M 138.4 26.0 L 261.6 26.0 Q 376.0 26.0 376.0 140.4 L 376.0 379.6 Q 376.0 494.0 261.6 494.0 L 138.4 494.0 Q 24.0 494.0 24.0 379.6 L 24.0 140.4 Q 24.0 26.0 138.4 26.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" opacity="0.07" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="ren_right_organs_kidney_section" data-structure-id="ren" data-side="right" data-layer="internal" d="M 229.8 254.0 C 276.5 170.0 119.2 164.0 115.0 290.0 C 119.2 416.0 276.5 410.0 229.8 326.0 Q 208.5 290.0 229.8 254.0 Z" fill="#9C443B" fill-rule="nonzero" stroke="#57201A" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

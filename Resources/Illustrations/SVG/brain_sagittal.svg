@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" data-plate-id="brain_sagittal">
   <title>Mozek – sagittální řez</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_brain_sagittal" d="M 46 226 C 42 126 112 58 214 58 C 304 58 358 118 356 208 C 356 254 334 288 308 302 C 312 340 280 374 238 368 C 214 364 198 346 190 326 L 182 376 L 154 374 L 158 312 C 104 306 50 282 46 226 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_brain_sagittal" d="M 46 226 C 42 126 112 58 214 58 C 304 58 358 118 356 208 C 356 254 334 288 308 302 C 312 340 280 374 238 368 C 214 364 198 346 190 326 L 182 376 L 154 374 L 158 312 C 104 306 50 282 46 226 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="lobus_frontalis_right_brain_sagittal" data-structure-id="lobus_frontalis" data-side="right" data-layer="internal" d="M 83.4 214.0 Q 72.6 199.2 73.8 177.4 Q 75.1 155.6 93.7 138.5 Q 112.2 121.4 141.0 120.8 Q 169.8 120.2 182.6 132.6 Q 195.4 145.0 188.4 176.8 Q 181.4 208.7 161.5 220.5 Q 141.7 232.3 118.0 230.5 Q 94.3 228.7 83.4 214.0 Z" fill="#C89AC9" fill-rule="nonzero" stroke="#6B4170" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

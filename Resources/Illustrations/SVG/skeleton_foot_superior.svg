@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" data-plate-id="skeleton_foot_superior">
   <title>Kostra chodidla – shora</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_foot_skeleton_foot_superior" d="M 152 528 C 126 496 112 426 114 334 C 116 242 96 154 114 78 C 122 46 158 46 168 78 L 174 118 C 184 62 214 56 220 92 C 234 72 258 78 260 112 C 276 96 296 110 292 144 C 306 144 314 170 302 206 C 288 286 284 378 266 468 C 256 516 228 538 194 538 C 174 538 162 534 152 528 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.4" />
+  <g id="context-under">
+    <path id="ctx_foot_skeleton_foot_superior" d="M 152 528 C 126 496 112 426 114 334 C 116 242 96 154 114 78 C 122 46 158 46 168 78 L 174 118 C 184 62 214 56 220 92 C 234 72 258 78 260 112 C 276 96 296 110 292 144 C 306 144 314 170 302 206 C 288 286 284 378 266 468 C 256 516 228 538 194 538 C 174 538 162 534 152 528 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.4" opacity="0.11" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="calcaneus_right_skeleton_foot_superior" data-structure-id="calcaneus" data-side="right" data-layer="superficial" d="M 154.0 474.0 C 154.0 443.1 174.6 418.0 200.0 418.0 C 225.4 418.0 246.0 443.1 246.0 474.0 C 246.0 504.9 225.4 530.0 200.0 530.0 C 174.6 530.0 154.0 504.9 154.0 474.0 Z" fill="#EAE2CE" fill-rule="nonzero" stroke="#7E6F54" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

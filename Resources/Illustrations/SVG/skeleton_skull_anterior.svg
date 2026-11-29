@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" data-plate-id="skeleton_skull_anterior">
   <title>Lebka – zepředu</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_frame_skeleton_skull_anterior" d="M 138.4 22.0 L 261.6 22.0 Q 376.0 22.0 376.0 136.4 L 376.0 303.6 Q 376.0 418.0 261.6 418.0 L 138.4 418.0 Q 24.0 418.0 24.0 303.6 L 24.0 136.4 Q 24.0 22.0 138.4 22.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  <g id="context-under">
+    <path id="ctx_frame_skeleton_skull_anterior" d="M 138.4 22.0 L 261.6 22.0 Q 376.0 22.0 376.0 136.4 L 376.0 303.6 Q 376.0 418.0 261.6 418.0 L 138.4 418.0 Q 24.0 418.0 24.0 303.6 L 24.0 136.4 Q 24.0 22.0 138.4 22.0 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" opacity="0.07" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="os_temporale_right_skeleton_skull_anterior" data-structure-id="os_temporale" data-side="right" data-layer="superficial" d="M 126.8 183.6 Q 127.5 175.0 132.0 175.0 Q 136.5 175.0 137.2 183.6 Q 138.0 192.2 137.6 199.7 Q 137.1 207.2 136.2 214.1 Q 135.3 221.0 132.0 221.0 Q 128.7 221.0 127.8 214.1 Q 126.9 207.2 126.5 199.7 Q 126.0 192.2 126.8 183.6 Z" fill="#EAE2CE" fill-rule="nonzero" stroke="#7E6F54" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

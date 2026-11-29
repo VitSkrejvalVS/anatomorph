@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" data-plate-id="organs_posterior">
   <title>Vnitřní orgány – zezadu</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_torso_organs_posterior" d="M 200 68 C 228 68 232 100 222 130 C 266 146 296 176 294 232 L 282 368 C 288 424 282 484 256 538 L 144 538 C 118 484 112 424 118 368 L 106 232 C 104 176 134 146 178 130 C 168 100 172 68 200 68 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_torso_organs_posterior" d="M 200 68 C 228 68 232 100 222 130 C 266 146 296 176 294 232 L 282 368 C 288 424 282 484 256 538 L 144 538 C 118 484 112 424 118 368 L 106 232 C 104 176 134 146 178 130 C 168 100 172 68 200 68 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.13" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="ren_left_organs_posterior" data-structure-id="ren" data-side="left" data-layer="external" d="M 162.6 332.6 C 167.7 320.0 147.9 319.1 147.0 338.0 C 147.9 356.9 167.7 356.0 162.6 343.4 Q 159.1 338.0 162.6 332.6 Z" fill="#9C443B" fill-rule="nonzero" stroke="#57201A" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

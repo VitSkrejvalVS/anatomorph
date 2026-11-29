@@ -32,7 +32,12 @@ public struct PerspectiveControlsBar: View {
         "skeleton_hand_anterior": "Ruka",
         "skeleton_foot_superior": "Chodidlo",
         "skeleton_pelvis_anterior": "Pánev",
+        "organs_heart_anterior": "Srdce · Zepředu",
+        "organs_heart_posterior": "Srdce · Zezadu",
         "organs_heart_section": "Srdce · Řez",
+        "organs_heart_wall_layers": "Srdce · Vrstvy",
+        "organs_heart_conduction": "Srdce · Převodní",
+        "organs_heart_coronary": "Srdce · Věnčité",
         "organs_kidney_section": "Ledvina · Řez",
         "organs_digestive_section": "Trávicí soustava",
         "arteries_coronary": "Věnčité tepny",
@@ -75,17 +80,32 @@ public struct PerspectiveControlsBar: View {
         "micro_mol_division": "Mitóza & meióza"
     ]
 
+    private static let heartViewOrder: [String: Int] = [
+        "organs_heart_anterior": 0,
+        "organs_heart_posterior": 1,
+        "organs_heart_section": 2,
+        "organs_heart_wall_layers": 3,
+        "organs_heart_conduction": 4,
+        "organs_heart_coronary": 5,
+    ]
+
     private var orderedPlates: [IllustrationRepository.IllustrationIndexItem] {
         let perspOrder: [AnatomicalPerspective: Int] = [
             .anterior: 0, .posterior: 1, .lateralLeft: 2, .lateralRight: 3,
-            .superior: 4, .inferior: 5, .sagittalSection: 6, .coronalSection: 7, .horizontalSection: 8
+            .superior: 4, .inferior: 5, .sagittalSection: 6, .coronalSection: 7, .horizontalSection: 8,
+            .crossSection: 9, .diagram: 10
         ]
         return availablePlates.sorted { lhs, rhs in
             let lWhole = lhs.regionId == .wholeBody ? 0 : 1
             let rWhole = rhs.regionId == .wholeBody ? 0 : 1
             if lWhole != rWhole { return lWhole < rWhole }
-            let lP = perspOrder[lhs.perspective] ?? 9
-            let rP = perspOrder[rhs.perspective] ?? 9
+            if let lH = Self.heartViewOrder[lhs.id], let rH = Self.heartViewOrder[rhs.id] {
+                return lH < rH
+            }
+            if Self.heartViewOrder[lhs.id] != nil { return true }
+            if Self.heartViewOrder[rhs.id] != nil { return false }
+            let lP = perspOrder[lhs.perspective] ?? 12
+            let rP = perspOrder[rhs.perspective] ?? 12
             if lP != rP { return lP < rP }
             return lhs.id < rhs.id
         }

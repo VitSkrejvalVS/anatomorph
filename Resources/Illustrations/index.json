@@ -396,8 +396,80 @@
       ]
     },
     {
+      "id": "organs_heart_anterior",
+      "titleCs": "Srdce – přední pohled",
+      "moduleId": "organs",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_heart_anterior.json",
+      "structureIds": [
+        "a_coronaria_dextra",
+        "a_coronaria_sinistra",
+        "a_pulmonalis_dextra",
+        "a_pulmonalis_sinistra",
+        "aorta_ascendens",
+        "apex_cordis",
+        "arcus_aortae",
+        "atrium_dextrum",
+        "auricula_dextra",
+        "auricula_sinistra",
+        "basis_cordis",
+        "cor",
+        "ramus_circumflexus",
+        "ramus_interventricularis_anterior",
+        "sulcus_coronarius",
+        "sulcus_interventricularis_anterior",
+        "truncus_pulmonalis",
+        "v_cardiaca_magna",
+        "v_cava_inferior",
+        "v_cava_superior",
+        "ventriculus_dexter",
+        "ventriculus_sinister"
+      ]
+    },
+    {
+      "id": "organs_heart_posterior",
+      "titleCs": "Srdce – zadní pohled",
+      "moduleId": "organs",
+      "perspective": "posterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_heart_posterior.json",
+      "structureIds": [
+        "a_coronaria_dextra",
+        "a_pulmonalis_dextra",
+        "a_pulmonalis_sinistra",
+        "apex_cordis",
+        "arcus_aortae",
+        "atrium_dextrum",
+        "atrium_sinistrum",
+        "basis_cordis",
+        "cor",
+        "ramus_circumflexus",
+        "ramus_interventricularis_posterior",
+        "sinus_coronarius",
+        "sulcus_coronarius",
+        "sulcus_interventricularis_posterior",
+        "v_cardiaca_media",
+        "v_cava_inferior",
+        "v_cava_superior",
+        "ventriculus_dexter",
+        "ventriculus_sinister",
+        "vv_pulmonales"
+      ]
+    },
+    {
       "id": "organs_heart_section",
-      "titleCs": "Srdce – frontální řez",
+      "titleCs": "Srdce – vnitřní řez",
       "moduleId": "organs",
       "perspective": "coronal_section",
       "availableLayers": [
@@ -408,13 +480,106 @@
       "sexVariant": "neutral",
       "relativePath": "Organs/organs_heart_section.json",
       "structureIds": [
+        "a_pulmonalis_dextra",
+        "a_pulmonalis_sinistra",
+        "aorta_ascendens",
+        "apex_cordis",
+        "arcus_aortae",
+        "atrium_dextrum",
+        "atrium_sinistrum",
+        "chordae_tendineae",
+        "cor",
+        "fossa_ovalis",
+        "musculi_papillares",
+        "myocardium",
+        "septum_interatriale",
+        "septum_interventriculare",
+        "trabeculae_carneae",
+        "truncus_pulmonalis",
+        "v_cava_inferior",
+        "v_cava_superior",
+        "valva_aortae",
+        "valva_mitralis",
+        "valva_tricuspidalis",
+        "valva_trunci_pulmonalis",
+        "ventriculus_dexter",
+        "ventriculus_sinister",
+        "vv_pulmonales"
+      ]
+    },
+    {
+      "id": "organs_heart_wall_layers",
+      "titleCs": "Srdce – vrstvy stěny a osrdečník",
+      "moduleId": "organs",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_heart_wall_layers.json",
+      "structureIds": [
+        "endocardium",
+        "epicardium",
+        "myocardium",
+        "pericardium",
+        "trabeculae_carneae",
+        "ventriculus_sinister"
+      ]
+    },
+    {
+      "id": "organs_heart_conduction",
+      "titleCs": "Srdce – převodní systém",
+      "moduleId": "organs",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_heart_conduction.json",
+      "structureIds": [
         "atrium_dextrum",
         "atrium_sinistrum",
         "cor",
-        "pericardium",
+        "crura_fasciculi_atrioventricularis",
+        "fasciculus_atrioventricularis",
+        "nodus_atrioventricularis",
+        "nodus_sinuatrialis",
+        "rami_subendocardiales",
         "septum_interventriculare",
         "ventriculus_dexter",
         "ventriculus_sinister"
+      ]
+    },
+    {
+      "id": "organs_heart_coronary",
+      "titleCs": "Srdce – věnčité cévy",
+      "moduleId": "organs",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_heart_coronary.json",
+      "structureIds": [
+        "a_coronaria_dextra",
+        "a_coronaria_sinistra",
+        "aorta_ascendens",
+        "arcus_aortae",
+        "ramus_circumflexus",
+        "ramus_interventricularis_anterior",
+        "ramus_interventricularis_posterior",
+        "ramus_marginalis_dexter",
+        "sinus_coronarius",
+        "truncus_pulmonalis",
+        "v_cardiaca_magna",
+        "v_cardiaca_media",
+        "v_cava_superior"
       ]
     },
     {
@@ -568,7 +733,11 @@
         "ramus_interventricularis_anterior",
         "ramus_interventricularis_posterior",
         "ramus_marginalis_dexter",
-        "truncus_pulmonalis"
+        "sinus_coronarius",
+        "truncus_pulmonalis",
+        "v_cardiaca_magna",
+        "v_cardiaca_media",
+        "v_cava_superior"
       ]
     },
     {

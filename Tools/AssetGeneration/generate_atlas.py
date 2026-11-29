@@ -26,6 +26,14 @@ from catalog_data_part2 import (
     NERVES_STRUCTURES,
     VEINS_STRUCTURES,
 )
+from heart_atlas_geometry import (
+    HEART_CUSTOM_PLATE_IDS,
+    HEART_NEW_STRUCTURES,
+    HEART_PLATE_DEFINITIONS,
+    HEART_SHARED_VESSEL_MODULES,
+    HEART_VIEWBOX,
+    build_heart_plate_data,
+)
 from mikrosvet_catalog_part1 import (
     BACTERIOLOGY_ITEMS,
     CELL_BIOLOGY_ITEMS,
@@ -56,6 +64,7 @@ from vector_geometry import (
 ALL_ANATOMY_RAW = (
     SKELETAL_STRUCTURES
     + ORGANS_STRUCTURES
+    + HEART_NEW_STRUCTURES
     + ARTERIES_STRUCTURES
     + BRAIN_STRUCTURES
     + MUSCLES_STRUCTURES
@@ -75,7 +84,16 @@ ALL_MIKROSVET_RAW = (
     + MOLECULAR_BIOLOGY_ITEMS
 )
 
-ALL_PLATE_DEFINITIONS = PLATE_DEFINITIONS + MIKROSVET_PLATE_DEFINITIONS
+_BASE_PLATES = []
+for _p in PLATE_DEFINITIONS:
+    if _p[0] == "organs_heart_section":
+        _BASE_PLATES.extend(HEART_PLATE_DEFINITIONS)
+    elif _p[0] == "arteries_coronary":
+        _BASE_PLATES.append(_p[:9] + (HEART_VIEWBOX,))
+    else:
+        _BASE_PLATES.append(_p)
+
+ALL_PLATE_DEFINITIONS = _BASE_PLATES + MIKROSVET_PLATE_DEFINITIONS
 ALL_PLATE_MAP = {p[0]: p for p in ALL_PLATE_DEFINITIONS}
 MIKROSVET_PLATE_IDS = {p[0] for p in MIKROSVET_PLATE_DEFINITIONS}
 
@@ -107,9 +125,19 @@ def main() -> None:
     plate_elements: Dict[str, List[Dict]] = {p[0]: [] for p in ALL_PLATE_DEFINITIONS}
     plate_z_counter: Dict[str, int] = {p[0]: 10 for p in ALL_PLATE_DEFINITIONS}
 
+    # Pre-build all 6 anatomical Heart Detail views + upgraded arteries_coronary
+    heart_context_paths: Dict[str, List[Dict]] = {}
+    heart_reps_by_struct: Dict[str, Dict[str, List[str]]] = {}
+    for hpid in sorted(HEART_CUSTOM_PLATE_IDS):
+        hctx, hels = build_heart_plate_data(hpid)
+        heart_context_paths[hpid] = hctx
+        plate_elements[hpid].extend(hels)
+        for el in hels:
+            heart_reps_by_struct.setdefault(el["structureId"], {}).setdefault(hpid, []).append(el["id"])
+
     catalog_structures: List[Dict] = []
 
-    # 1. Existing Anatomie structures (100% preserved identifiers & behavior)
+    # 1. Existing Anatomie structures + upgraded Heart Detail structures
     for row in ALL_ANATOMY_RAW:
         (
             sid, modules, regions, cs_name, la_name, en_name,
@@ -118,9 +146,13 @@ def main() -> None:
             loc_cs, plates_spec,
         ) = row
 
+        resolved_modules = HEART_SHARED_VESSEL_MODULES.get(sid, modules)
+
         representations: List[Dict] = []
         for plate_id, layer, kind, coords_spec in plates_spec:
-            plate_def = PLATE_MAP[plate_id]
+            if plate_id in HEART_CUSTOM_PLATE_IDS:
+                continue
+            plate_def = ALL_PLATE_MAP[plate_id]
             module_id = plate_def[2]
             perspective = plate_def[4]
             is_container = sid in children_by_parent
@@ -145,18 +177,27 @@ def main() -> None:
                 "pathIds": [el["id"] for el in created],
             })
 
-        valid_related = [r for r in related_ids if r in all_ids and r != sid]
+        # Attach high-detail Heart Detail representations
+        if sid in heart_reps_by_struct:
+            for hpid, path_ids in heart_reps_by_struct[sid].items():
+                representations.append({
+                    "illustrationId": hpid,
+                    "pathIds": path_ids,
+                })
+
+        extra_related = ["valva_mitralis", "valva_tricuspidalis", "valva_aortae", "myocardium", "nodus_sinuatrialis"] if sid == "cor" else []
+        valid_related = list(dict.fromkeys([r for r in (list(related_ids) + extra_related) if r in all_ids and r != sid]))
         valid_parent = parent_id if (parent_id in all_ids) else None
         valid_children = children_by_parent.get(sid, [])
 
         refs = ["terminologia_anatomica"]
-        if "brain" in modules or "nerves" in modules:
+        if "brain" in resolved_modules or "nerves" in resolved_modules:
             refs.append("terminologia_neuroanatomica")
         refs.append("cihak_anatomie")
 
         entry = {
             "id": sid,
-            "modules": modules,
+            "modules": resolved_modules,
             "regionIds": regions,
             "names": {"cs": cs_name, "la": la_name, "en": en_name},
             "aliases": {"cs": aliases_cs, "la": aliases_la, "en": aliases_en},
@@ -302,7 +343,12 @@ def main() -> None:
         folder_path.mkdir(parents=True, exist_ok=True)
         elements = sorted(plate_elements[plate_id], key=lambda e: e["zIndex"])
         is_micro = plate_id in MIKROSVET_PLATE_IDS
-        ctx_paths = mikrosvet_context_paths(plate_id, vb) if is_micro else context_paths_for_plate(plate_id, region_id, perspective, vb)
+        if plate_id in heart_context_paths:
+            ctx_paths = heart_context_paths[plate_id]
+        elif is_micro:
+            ctx_paths = mikrosvet_context_paths(plate_id, vb)
+        else:
+            ctx_paths = context_paths_for_plate(plate_id, region_id, perspective, vb)
         present_layers = list(dict.fromkeys([default_layer] + avail_layers + [e["layer"] for e in elements]))
 
         plate_doc = {
@@ -326,15 +372,17 @@ def main() -> None:
             json.dumps(plate_doc, ensure_ascii=False, indent=2), encoding="utf-8"
         )
 
-        # Archival SVG export
+        # Archival SVG export (preserving under-layer and foreground surface shading)
+        under_ctx = [c for c in ctx_paths if not c.get("aboveElements")]
+        over_ctx = [c for c in ctx_paths if c.get("aboveElements")]
         svg_lines = [
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb[0]} {vb[1]} {vb[2]} {vb[3]}" data-plate-id="{plate_id}">',
             f'  <title>{title_cs}</title>',
-            '  <g id="context" opacity="0.18">',
+            '  <g id="context-under">',
         ]
-        for c in ctx_paths:
+        for c in under_ctx:
             svg_lines.append(
-                f'    <path id="{c["id"]}" d="{c["svgPath"]}" fill="{c["fillHex"] or "none"}" stroke="{c["strokeHex"] or "none"}" stroke-width="{c["strokeWidth"]}" />'
+                f'    <path id="{c["id"]}" d="{c["svgPath"]}" fill="{c["fillHex"] or "none"}" stroke="{c["strokeHex"] or "none"}" stroke-width="{c["strokeWidth"]}" opacity="{c["opacity"]}" stroke-linecap="round" stroke-linejoin="round" />'
             )
         svg_lines.append("  </g>")
         svg_lines.append('  <g id="structures">')
@@ -346,6 +394,13 @@ def main() -> None:
                 f'    <path id="{el["id"]}" data-structure-id="{el["structureId"]}" data-side="{el["side"]}" data-layer="{el["layer"]}" d="{el["svgPath"]}" fill="{fill_attr}" fill-rule="{fr_attr}" stroke="{stroke_attr}" stroke-width="{el["strokeWidth"]}" stroke-linecap="round" stroke-linejoin="round" />'
             )
         svg_lines.append("  </g>")
+        if over_ctx:
+            svg_lines.append('  <g id="context-over">')
+            for c in over_ctx:
+                svg_lines.append(
+                    f'    <path id="{c["id"]}" d="{c["svgPath"]}" fill="{c["fillHex"] or "none"}" stroke="{c["strokeHex"] or "none"}" stroke-width="{c["strokeWidth"]}" opacity="{c["opacity"]}" stroke-linecap="round" stroke-linejoin="round" />'
+                )
+            svg_lines.append("  </g>")
         svg_lines.append("</svg>")
         (svg_dir / f"{plate_id}.svg").write_text("\n".join(svg_lines), encoding="utf-8")
 

@@ -1,24 +1,24 @@
 # Anatomorf – Catalog & Asset Coverage Report
 
-- **Total unique canonical structures:** 817
-- **Total vector illustration plates:** 72
-- **Total selectable vector path elements:** 1267
-- **Difficulty distribution:** Lehká: 287, Střední: 318, Těžká: 212
+- **Total unique canonical structures:** 845
+- **Total vector illustration plates:** 77
+- **Total selectable vector path elements:** 1363
+- **Difficulty distribution:** Lehká: 292, Střední: 334, Těžká: 219
 - **Validation errors:** 0
 - **Validation warnings:** 0
-- **Structures awaiting independent medical/anatomical illustration review:** 817 *(transparently flagged; no unperformed expert validation claimed)*
+- **Structures awaiting independent medical/anatomical illustration review:** 845 *(transparently flagged; no unperformed expert validation claimed)*
 
 ## Per-Module Coverage
 
 | Module | Czech Name | Target | Actual in Catalog | Validated Quiz-Ready | Plates |
 |---|---|---:|---:|---:|---:|
 | `skeletal` | Kosterní soustava | 100 | 114 | 114 | 9 |
-| `organs` | Vnitřní orgány | 40 | 47 | 47 | 6 |
-| `arteries` | Tepenná soustava | 60 | 60 | 60 | 4 |
+| `organs` | Vnitřní orgány | 40 | 88 | 88 | 11 |
+| `arteries` | Tepenná soustava | 60 | 62 | 62 | 4 |
 | `brain` | Mozek | 40 | 40 | 40 | 6 |
 | `muscles` | Svalová soustava | 80 | 90 | 90 | 5 |
 | `nerves` | Nervová soustava | 50 | 50 | 50 | 4 |
-| `veins` | Žilní soustava | 50 | 50 | 50 | 4 |
+| `veins` | Žilní soustava | 50 | 52 | 52 | 4 |
 | `lymphatic` | Lymfatická soustava | 30 | 33 | 33 | 3 |
 | `cell_biology` | Buněčná biologie | 30 | 32 | 32 | 5 |
 | `bacteriology` | Bakteriologie | 60 | 63 | 63 | 4 |
@@ -35,7 +35,7 @@
 |---|---|---|---|---|---:|---|---|
 | `arteries_anterior` | `arteries` | `anterior` | `whole_body` | `neutral` | 61 | CC0-1.0 | pending_medical_review |
 | `arteries_cerebral` | `arteries` | `inferior` | `head_neck` | `neutral` | 15 | CC0-1.0 | pending_medical_review |
-| `arteries_coronary` | `arteries` | `anterior` | `thorax` | `neutral` | 9 | CC0-1.0 | pending_medical_review |
+| `arteries_coronary` | `arteries` | `anterior` | `thorax` | `neutral` | 13 | CC0-1.0 | pending_medical_review |
 | `arteries_posterior` | `arteries` | `posterior` | `whole_body` | `neutral` | 23 | CC0-1.0 | pending_medical_review |
 | `brain_coronal` | `brain` | `coronal_section` | `head_neck` | `neutral` | 26 | CC0-1.0 | pending_medical_review |
 | `brain_horizontal` | `brain` | `horizontal_section` | `head_neck` | `neutral` | 18 | CC0-1.0 | pending_medical_review |
@@ -89,7 +89,12 @@
 | `organs_anterior_female` | `organs` | `anterior` | `whole_body` | `female` | 24 | CC0-1.0 | pending_medical_review |
 | `organs_anterior_male` | `organs` | `anterior` | `whole_body` | `male` | 25 | CC0-1.0 | pending_medical_review |
 | `organs_digestive_section` | `organs` | `anterior` | `abdomen` | `neutral` | 16 | CC0-1.0 | pending_medical_review |
-| `organs_heart_section` | `organs` | `coronal_section` | `thorax` | `neutral` | 7 | CC0-1.0 | pending_medical_review |
+| `organs_heart_anterior` | `organs` | `anterior` | `thorax` | `neutral` | 22 | CC0-1.0 | pending_medical_review |
+| `organs_heart_conduction` | `organs` | `diagram` | `thorax` | `neutral` | 11 | CC0-1.0 | pending_medical_review |
+| `organs_heart_coronary` | `organs` | `anterior` | `thorax` | `neutral` | 13 | CC0-1.0 | pending_medical_review |
+| `organs_heart_posterior` | `organs` | `posterior` | `thorax` | `neutral` | 21 | CC0-1.0 | pending_medical_review |
+| `organs_heart_section` | `organs` | `coronal_section` | `thorax` | `neutral` | 26 | CC0-1.0 | pending_medical_review |
+| `organs_heart_wall_layers` | `organs` | `cross_section` | `thorax` | `neutral` | 6 | CC0-1.0 | pending_medical_review |
 | `organs_kidney_section` | `organs` | `coronal_section` | `abdomen` | `neutral` | 6 | CC0-1.0 | pending_medical_review |
 | `organs_posterior` | `organs` | `posterior` | `whole_body` | `neutral` | 12 | CC0-1.0 | pending_medical_review |
 | `skeleton_anterior` | `skeletal` | `anterior` | `whole_body` | `neutral` | 78 | CC0-1.0 | pending_medical_review |

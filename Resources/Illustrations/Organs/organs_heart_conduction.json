@@ -1,0 +1,339 @@
+{
+  "id": "organs_heart_conduction",
+  "titleCs": "Srdce – převodní systém",
+  "moduleId": "organs",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "thorax",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 500,
+    "height": 560
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_cond_svc_organs_heart_conduction",
+      "svgPath": "M 134 68 L 176 68 L 180 214 L 140 220 Z M 136 382 L 174 384 L 170 456 L 130 456 Z",
+      "fillHex": "#3B5C85",
+      "strokeHex": "#6488B5",
+      "strokeWidth": 1.4,
+      "opacity": 0.45
+    },
+    {
+      "id": "ctx_cond_aorta_organs_heart_conduction",
+      "svgPath": "M 212 122 C 216 94 226 76 238 68 L 234 34 C 242 28 254 28 260 36 L 262 64 C 268 62 272 62 276 62 L 278 32 C 284 28 292 28 296 34 L 294 66 C 300 68 304 72 308 76 L 316 40 C 322 36 332 38 334 46 L 322 92 C 326 108 324 128 318 148 L 284 146 C 288 128 286 112 276 106 C 266 100 258 108 256 122 Z M 214 228 L 214 120 L 258 120 L 258 228 Z",
+      "fillHex": "#9E303C",
+      "strokeHex": "#C95965",
+      "strokeWidth": 1.4,
+      "opacity": 0.42
+    },
+    {
+      "id": "ctx_cond_pulm_organs_heart_conduction",
+      "svgPath": "M 212 246 C 218 194 236 154 274 148 L 352 156 L 348 182 L 274 180 C 258 202 250 228 248 248 Z",
+      "fillHex": "#4A6D9C",
+      "strokeHex": "#7395C4",
+      "strokeWidth": 1.3,
+      "opacity": 0.42
+    },
+    {
+      "id": "ctx_node_glow_organs_heart_conduction",
+      "svgPath": "M 130.0 234.0 C 130.0 221.8 139.8 212.0 152.0 212.0 C 164.2 212.0 174.0 221.8 174.0 234.0 C 174.0 246.2 164.2 256.0 152.0 256.0 C 139.8 256.0 130.0 246.2 130.0 234.0 Z M 198.0 302.0 C 198.0 291.0 207.0 282.0 218.0 282.0 C 229.0 282.0 238.0 291.0 238.0 302.0 C 238.0 313.0 229.0 322.0 218.0 322.0 C 207.0 322.0 198.0 313.0 198.0 302.0 Z",
+      "fillHex": "#FACC15",
+      "strokeHex": null,
+      "strokeWidth": 0.5,
+      "opacity": 0.18,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_internodal_tracts_organs_heart_conduction",
+      "svgPath": "M 150 236 C 174 240 202 262 214 296 M 148 242 C 154 274 176 294 210 302 M 144 244 C 132 284 156 322 210 308 M 156 232 C 204 222 254 224 302 238",
+      "fillHex": null,
+      "strokeHex": "#F5C42F",
+      "strokeWidth": 2.0,
+      "opacity": 0.68,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "cor_midline_organs_heart_conduction",
+      "structureId": "cor",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 182 192 C 146 200 112 240 108 292 C 104 344 128 398 182 436 C 228 468 286 494 334 498 C 362 500 378 480 384 446 C 394 392 388 320 364 262 C 346 218 310 188 264 182 C 234 178 206 184 182 192 Z",
+      "fillHex": "#6B2632",
+      "strokeHex": "#9E4654",
+      "strokeWidth": 1.7,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 2,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 150,
+        "y": 444
+      },
+      "boundingBox": {
+        "x": 101.0,
+        "y": 175.0,
+        "width": 296.0,
+        "height": 328.0
+      },
+      "transform": null
+    },
+    {
+      "id": "atrium_dextrum_right_organs_heart_conduction",
+      "structureId": "atrium_dextrum",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 142 216 C 118 232 112 268 118 308 C 122 336 138 356 164 360 C 188 356 204 334 210 302 C 214 270 206 236 186 218 Z",
+      "fillHex": "#4A2D4A",
+      "strokeHex": "#7A4F7A",
+      "strokeWidth": 1.3,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 8,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 154,
+        "y": 294
+      },
+      "boundingBox": {
+        "x": 109.0,
+        "y": 213.0,
+        "width": 108.0,
+        "height": 150.0
+      },
+      "transform": null
+    },
+    {
+      "id": "atrium_sinistrum_left_organs_heart_conduction",
+      "structureId": "atrium_sinistrum",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 278 214 C 304 206 336 212 352 232 C 362 254 358 286 344 304 C 324 312 294 312 276 300 C 266 276 266 238 278 214 Z",
+      "fillHex": "#5E2736",
+      "strokeHex": "#8F4758",
+      "strokeWidth": 1.3,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 8,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 318,
+        "y": 256
+      },
+      "boundingBox": {
+        "x": 263.0,
+        "y": 203.0,
+        "width": 102.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_dexter_right_organs_heart_conduction",
+      "structureId": "ventriculus_dexter",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 164 344 C 194 334 222 310 230 278 C 242 296 248 334 256 376 C 262 406 272 432 282 448 C 244 446 196 426 162 396 C 148 380 150 356 164 344 Z",
+      "fillHex": "#4D2940",
+      "strokeHex": "#7D496A",
+      "strokeWidth": 1.3,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 8,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 200,
+        "y": 396
+      },
+      "boundingBox": {
+        "x": 145.0,
+        "y": 275.0,
+        "width": 140.0,
+        "height": 176.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_sinister_left_organs_heart_conduction",
+      "structureId": "ventriculus_sinister",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 278 308 C 304 306 332 308 346 322 C 354 356 352 404 340 444 C 332 458 320 464 310 456 C 296 422 284 374 276 332 Z",
+      "fillHex": "#5E2231",
+      "strokeHex": "#8F4253",
+      "strokeWidth": 1.3,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 8,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 320,
+        "y": 368
+      },
+      "boundingBox": {
+        "x": 273.0,
+        "y": 303.0,
+        "width": 84.0,
+        "height": 164.0
+      },
+      "transform": null
+    },
+    {
+      "id": "septum_interventriculare_midline_organs_heart_conduction",
+      "structureId": "septum_interventriculare",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 238 304 C 254 300 268 302 278 310 C 284 358 296 410 314 456 C 304 464 290 464 280 454 C 266 418 252 366 238 304 Z",
+      "fillHex": "#7D3240",
+      "strokeHex": "#A85260",
+      "strokeWidth": 1.3,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 272,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 235.0,
+        "y": 297.0,
+        "width": 82.0,
+        "height": 170.0
+      },
+      "transform": null
+    },
+    {
+      "id": "rami_subendocardiales_midline_organs_heart_conduction",
+      "structureId": "rami_subendocardiales",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 282 444 C 248 446 206 432 174 404 C 156 388 150 368 154 348 M 244 442 L 234 426 M 222 434 L 210 416 M 196 420 L 188 402 M 174 404 L 174 384 M 156 376 L 166 362 M 304 446 C 324 464 344 456 352 426 C 362 386 358 344 348 312 M 336 452 L 326 432 M 350 424 L 334 410 M 358 394 L 340 386 M 358 366 L 340 358 M 354 338 L 338 332",
+      "fillHex": null,
+      "strokeHex": "#FDE047",
+      "strokeWidth": 2.7,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 33,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 355,
+        "y": 396
+      },
+      "boundingBox": {
+        "x": 142.8,
+        "y": 304.8,
+        "width": 226.4,
+        "height": 166.4
+      },
+      "transform": null
+    },
+    {
+      "id": "crura_fasciculi_atrioventricularis_midline_organs_heart_conduction",
+      "structureId": "crura_fasciculi_atrioventricularis",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 258 338 C 262 372 270 408 282 444 M 258 338 C 272 356 286 392 304 446 M 268 362 C 282 376 296 402 312 436",
+      "fillHex": null,
+      "strokeHex": "#F5B800",
+      "strokeWidth": 3.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 278,
+        "y": 394
+      },
+      "boundingBox": {
+        "x": 250.8,
+        "y": 330.8,
+        "width": 68.4,
+        "height": 122.4
+      },
+      "transform": null
+    },
+    {
+      "id": "fasciculus_atrioventricularis_midline_organs_heart_conduction",
+      "structureId": "fasciculus_atrioventricularis",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 228 308 C 242 312 252 320 258 338",
+      "fillHex": null,
+      "strokeHex": "#FBBF24",
+      "strokeWidth": 5.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 35,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 246,
+        "y": 320
+      },
+      "boundingBox": {
+        "x": 220.8,
+        "y": 300.8,
+        "width": 44.4,
+        "height": 44.4
+      },
+      "transform": null
+    },
+    {
+      "id": "nodus_sinuatrialis_right_organs_heart_conduction",
+      "structureId": "nodus_sinuatrialis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 138 232 C 140 220 154 216 162 224 C 170 232 166 248 156 250 C 144 252 136 244 138 232 Z",
+      "fillHex": "#FACC15",
+      "strokeHex": "#FFF7B2",
+      "strokeWidth": 2.0,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 152,
+        "y": 234
+      },
+      "boundingBox": {
+        "x": 133.0,
+        "y": 213.0,
+        "width": 40.0,
+        "height": 42.0
+      },
+      "transform": null
+    },
+    {
+      "id": "nodus_atrioventricularis_midline_organs_heart_conduction",
+      "structureId": "nodus_atrioventricularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 206 300 C 208 288 222 286 230 294 C 236 302 232 316 222 318 C 210 320 204 310 206 300 Z",
+      "fillHex": "#F59E0B",
+      "strokeHex": "#FEF08A",
+      "strokeWidth": 2.0,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 218,
+        "y": 302
+      },
+      "boundingBox": {
+        "x": 201.0,
+        "y": 283.0,
+        "width": 38.0,
+        "height": 40.0
+      },
+      "transform": null
+    }
+  ]
+}

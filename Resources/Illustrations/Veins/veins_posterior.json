@@ -28,6 +28,31 @@
   ],
   "elements": [
     {
+      "id": "sinus_coronarius_midline_veins_posterior",
+      "structureId": "sinus_coronarius",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 184.0 224.0 Q 200.0 232.0 209.0 229.0 L 218.0 226.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 200,
+        "y": 232
+      },
+      "boundingBox": {
+        "x": 178.0,
+        "y": 218.0,
+        "width": 46.0,
+        "height": 20.0
+      },
+      "transform": null
+    },
+    {
       "id": "v_azygos_right_veins_posterior",
       "structureId": "v_azygos",
       "side": "right",
@@ -149,31 +174,6 @@
         "y": 200,
         "width": 48,
         "height": 88
-      },
-      "transform": null
-    },
-    {
-      "id": "sinus_coronarius_midline_veins_posterior",
-      "structureId": "sinus_coronarius",
-      "side": "midline",
-      "kind": "vessel_stroke",
-      "svgPath": "M 184.0 224.0 Q 200.0 232.0 209.0 229.0 L 218.0 226.0",
-      "fillHex": null,
-      "strokeHex": "#184A80",
-      "strokeWidth": 2.8,
-      "hitWidth": 18.0,
-      "fillRule": "non_zero",
-      "zIndex": 18,
-      "layer": "deep",
-      "labelAnchor": {
-        "x": 200,
-        "y": 232
-      },
-      "boundingBox": {
-        "x": 178.0,
-        "y": 218.0,
-        "width": 46.0,
-        "height": 20.0
       },
       "transform": null
     },

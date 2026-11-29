@@ -6,7 +6,30 @@ Immunology, Histology, Molecular Biology).
 
 import math
 from typing import Dict, List, Tuple
+from mikrosvet_ultrastructure import mikrosvet_ultrastructure_paths
 from vector_geometry import capsule_path, closed_smooth_poly, ellipse_path, fmt, ring_path, smooth_curve_path
+
+
+def _mini_y_antibody(cx: float, cy: float, scale: float = 1.0, angle_deg: float = 0.0) -> str:
+    """Draws a crisp Y-shaped immunoglobulin rotated by angle_deg around (cx, cy)."""
+    raw = [
+        (-4, 16), (4, 16), (4, 2), (16, -12), (10, -17), (0, -5),
+        (-10, -17), (-16, -12), (-4, 2),
+    ]
+    rad = math.radians(angle_deg)
+    ca, sa = math.cos(rad), math.sin(rad)
+    pts = []
+    for x, y in raw:
+        xs, ys = x * scale, y * scale
+        rx = cx + xs * ca - ys * sa
+        ry = cy + xs * sa + ys * ca
+        pts.append((rx, ry))
+    return "M " + " L ".join(f"{fmt(x)} {fmt(y)}" for x, y in pts) + " Z"
+
+
+def _hex_poly(cx: float, cy: float, rx: float, ry: float, rot: float = 0.0) -> str:
+    pts = [(cx + math.cos(rot + i * math.pi / 3) * rx, cy + math.sin(rot + i * math.pi / 3) * ry) for i in range(6)]
+    return "M " + " L ".join(f"{fmt(x)} {fmt(y)}" for x, y in pts) + " Z"
 
 MIKROSVET_PLATE_DEFINITIONS = [
     # Cell Biology (5 plates)
@@ -242,16 +265,37 @@ def build_mikrosvet_element(
 
     elif st == "mitochondrion_cristae":
         _, cx, cy, rx, ry = spec
-        # Folded inner membrane cristae baffles
-        pts = [
-            (cx - rx * 0.88, cy), (cx - rx * 0.65, cy - ry * 0.82), (cx - rx * 0.44, cy - ry * 0.16),
-            (cx - rx * 0.26, cy - ry * 0.86), (cx - rx * 0.06, cy - ry * 0.12), (cx + rx * 0.18, cy - ry * 0.86),
-            (cx + rx * 0.36, cy - ry * 0.14), (cx + rx * 0.62, cy - ry * 0.78), (cx + rx * 0.88, cy),
-            (cx + rx * 0.62, cy + ry * 0.78), (cx + rx * 0.38, cy + ry * 0.18), (cx + rx * 0.16, cy + ry * 0.84),
-            (cx - rx * 0.08, cy + ry * 0.14), (cx - rx * 0.30, cy + ry * 0.84), (cx - rx * 0.52, cy + ry * 0.18),
-            (cx - rx * 0.72, cy + ry * 0.76),
-        ]
-        d, bb, anc = closed_smooth_poly(pts)
+        # Smooth textbook hairpin-invaginated inner mitochondrial membrane cristae baffles
+        d = (
+            f"M {fmt(cx - rx * 0.90)} {fmt(cy)} "
+            f"C {fmt(cx - rx * 0.90)} {fmt(cy - ry * 0.78)} {fmt(cx - rx * 0.68)} {fmt(cy - ry * 0.92)} {fmt(cx - rx * 0.56)} {fmt(cy - ry * 0.88)} "
+            f"C {fmt(cx - rx * 0.50)} {fmt(cy - ry * 0.35)} {fmt(cx - rx * 0.38)} {fmt(cy - ry * 0.35)} {fmt(cx - rx * 0.34)} {fmt(cy - ry * 0.90)} "
+            f"C {fmt(cx - rx * 0.24)} {fmt(cy - ry * 0.94)} {fmt(cx - rx * 0.14)} {fmt(cy - ry * 0.94)} {fmt(cx - rx * 0.08)} {fmt(cy - ry * 0.90)} "
+            f"C {fmt(cx - rx * 0.04)} {fmt(cy - ry * 0.30)} {fmt(cx + rx * 0.10)} {fmt(cy - ry * 0.30)} {fmt(cx + rx * 0.14)} {fmt(cy - ry * 0.90)} "
+            f"C {fmt(cx + rx * 0.26)} {fmt(cy - ry * 0.92)} {fmt(cx + rx * 0.38)} {fmt(cy - ry * 0.90)} {fmt(cx + rx * 0.44)} {fmt(cy - ry * 0.84)} "
+            f"C {fmt(cx + rx * 0.48)} {fmt(cy - ry * 0.32)} {fmt(cx + rx * 0.60)} {fmt(cy - ry * 0.32)} {fmt(cx + rx * 0.66)} {fmt(cy - ry * 0.74)} "
+            f"C {fmt(cx + rx * 0.84)} {fmt(cy - ry * 0.62)} {fmt(cx + rx * 0.92)} {fmt(cy - ry * 0.26)} {fmt(cx + rx * 0.92)} {fmt(cy)} "
+            f"C {fmt(cx + rx * 0.92)} {fmt(cy + ry * 0.36)} {fmt(cx + rx * 0.82)} {fmt(cy + ry * 0.72)} {fmt(cx + rx * 0.62)} {fmt(cy + ry * 0.80)} "
+            f"C {fmt(cx + rx * 0.56)} {fmt(cy + ry * 0.28)} {fmt(cx + rx * 0.44)} {fmt(cy + ry * 0.28)} {fmt(cx + rx * 0.38)} {fmt(cy + ry * 0.86)} "
+            f"C {fmt(cx + rx * 0.26)} {fmt(cy + ry * 0.92)} {fmt(cx + rx * 0.12)} {fmt(cy + ry * 0.92)} {fmt(cx + rx * 0.04)} {fmt(cy + ry * 0.88)} "
+            f"C {fmt(cx)} {fmt(cy + ry * 0.28)} {fmt(cx - rx * 0.12)} {fmt(cy + ry * 0.28)} {fmt(cx - rx * 0.18)} {fmt(cy + ry * 0.88)} "
+            f"C {fmt(cx - rx * 0.32)} {fmt(cy + ry * 0.92)} {fmt(cx - rx * 0.44)} {fmt(cy + ry * 0.88)} {fmt(cx - rx * 0.52)} {fmt(cy + ry * 0.82)} "
+            f"C {fmt(cx - rx * 0.56)} {fmt(cy + ry * 0.30)} {fmt(cx - rx * 0.68)} {fmt(cy + ry * 0.30)} {fmt(cx - rx * 0.74)} {fmt(cy + ry * 0.68)} "
+            f"C {fmt(cx - rx * 0.88)} {fmt(cy + ry * 0.52)} {fmt(cx - rx * 0.90)} {fmt(cy + ry * 0.22)} {fmt(cx - rx * 0.90)} {fmt(cy)} Z"
+        )
+        bb = (cx - rx, cy - ry, rx * 2, ry * 2)
+        anc = (cx, cy - ry * 0.62)
+
+    elif st == "mol_atp_rotor":
+        _, cx, cy, w, h = spec
+        # Authentic F0F1 ATP synthase: membrane F0 rotor base + central gamma stalk + spherical F1 catalytic head
+        d = (
+            f"{capsule_path(cx, cy - h * 0.34, w * 0.85, h * 0.28)} "
+            f"{capsule_path(cx, cy, w * 0.28, h * 0.44)} "
+            f"{ellipse_path(cx, cy + h * 0.34, w * 0.48, h * 0.32)}"
+        )
+        bb = (cx - w * 0.55, cy - h * 0.55, w * 1.1, h * 1.1)
+        anc = (cx, cy)
 
     elif st == "mitochondrion_matrix_core":
         _, cx, cy, rx, ry = spec
@@ -329,13 +373,22 @@ def build_mikrosvet_element(
 
     elif st == "centrosome_star":
         _, cx, cy, rx, ry = spec
-        d = ellipse_path(cx, cy, rx, ry)
-        bb = (cx - rx, cy - ry, rx * 2, ry * 2)
-        anc = (cx, cy)
+        # Radiating pericentriolar material starburst
+        pts = []
+        for i in range(16):
+            ang = i * (2 * math.pi / 16)
+            rad_x = rx * (1.15 if i % 2 == 0 else 0.62)
+            rad_y = ry * (1.15 if i % 2 == 0 else 0.62)
+            pts.append((cx + math.cos(ang) * rad_x, cy + math.sin(ang) * rad_y))
+        d, bb, anc = closed_smooth_poly(pts)
 
     elif st == "centriole_pair":
         _, cx, cy, w, h = spec
-        d = f"{capsule_path(cx - 5, cy, 8, 18)} {capsule_path(cx + 6, cy + 4, 18, 8)}"
+        # Orthogonal 9-triplet barrel pair (vertical + horizontal triplet cylinders)
+        d = (
+            f"{capsule_path(cx - 6, cy - 1, 9, 19)} {capsule_path(cx - 6, cy - 1, 3, 17)} "
+            f"{capsule_path(cx + 7, cy + 5, 19, 9)} {capsule_path(cx + 7, cy + 5, 17, 3)}"
+        )
         bb = (cx - 14, cy - 12, 32, 26)
         anc = (cx, cy)
 
@@ -463,8 +516,13 @@ def build_mikrosvet_element(
 
     elif st == "nucleoid_tangle":
         _, cx, cy, rx, ry = spec
-        pts = [(cx - rx * 0.8 + i * (rx * 1.6 / 7), cy + math.sin(i * 1.7) * ry * 0.65) for i in range(8)]
-        d, bb, anc = smooth_curve_path(pts)
+        # Dense multi-loop supercoiled circular bacterial chromosome
+        pts1 = [(cx + math.cos(i * 0.72) * rx * (0.45 + 0.45 * math.sin(i * 1.3)),
+                 cy + math.sin(i * 0.95) * ry * (0.50 + 0.42 * math.cos(i * 1.1))) for i in range(14)]
+        pts2 = [(cx - rx * 0.78 + i * (rx * 1.56 / 8), cy + math.sin(i * 1.8) * ry * 0.68) for i in range(9)]
+        d = f"{smooth_curve_path(pts1)[0]} {smooth_curve_path(pts2)[0]}"
+        bb = (cx - rx, cy - ry, rx * 2, ry * 2)
+        anc = (cx, cy)
 
     elif st == "plasmid_ring":
         _, cx, cy, rx, ry = spec
@@ -589,13 +647,22 @@ def build_mikrosvet_element(
 
     elif st == "viral_spikes_ring":
         _, cx, cy, rad, count = spec
+        # Authentic club/crown-shaped trimeric spike glycoproteins (stalk + bulbous trilobed RBD head)
         paths = []
         for i in range(count):
             ang = i * (2 * math.pi / count)
-            x1, y1 = cx + math.cos(ang) * rad, cy + math.sin(ang) * rad
-            x2, y2 = cx + math.cos(ang) * (rad + 22), cy + math.sin(ang) * (rad + 22)
-            paths.append(f"M {fmt(x1)} {fmt(y1)} L {fmt(x2)} {fmt(y2)}")
-            paths.append(ellipse_path(x2, y2, 7.5, 7.5))
+            ca, sa = math.cos(ang), math.sin(ang)
+            px, py = -sa, ca
+            x0, y0 = cx + ca * (rad - 2), cy + sa * (rad - 2)
+            x1, y1 = cx + ca * (rad + 14), cy + sa * (rad + 14)
+            x2, y2 = cx + ca * (rad + 26), cy + sa * (rad + 26)
+            paths.append(
+                f"M {fmt(x0 - px * 2.2)} {fmt(y0 - py * 2.2)} "
+                f"L {fmt(x1 - px * 2.6)} {fmt(y1 - py * 2.6)} "
+                f"C {fmt(x1 - px * 9.5)} {fmt(y1 - py * 9.5)} {fmt(x2 - px * 8.0)} {fmt(y2 - py * 8.0)} {fmt(x2)} {fmt(y2)} "
+                f"C {fmt(x2 + px * 8.0)} {fmt(y2 + py * 8.0)} {fmt(x1 + px * 9.5)} {fmt(y1 + py * 9.5)} {fmt(x1 + px * 2.6)} {fmt(y1 + py * 2.6)} "
+                f"L {fmt(x0 + px * 2.2)} {fmt(y0 + py * 2.2)} Z"
+            )
         d = " ".join(paths)
         bb = (cx - rad - 30, cy - rad - 30, (rad + 30) * 2, (rad + 30) * 2)
         anc = (cx + rad + 14, cy - rad * 0.4)
@@ -614,7 +681,19 @@ def build_mikrosvet_element(
         bb = (cx - hw, cy - hh, w, h)
         anc = (cx, cy)
 
-    elif st in ("phage_sheath_col", "phage_collar", "phage_baseplate_hex", "vir_core_accent"):
+    elif st == "phage_baseplate_hex":
+        _, cx, cy, w, h = spec
+        hw, hh = w * 0.5, h * 0.5
+        # True spiked hexagonal T4 baseplate
+        d = (
+            f"M {fmt(cx - hw * 0.72)} {fmt(cy - hh)} L {fmt(cx + hw * 0.72)} {fmt(cy - hh)} "
+            f"L {fmt(cx + hw)} {fmt(cy)} L {fmt(cx + hw * 0.76)} {fmt(cy + hh)} "
+            f"L {fmt(cx - hw * 0.76)} {fmt(cy + hh)} L {fmt(cx - hw)} {fmt(cy)} Z"
+        )
+        bb = (cx - hw, cy - hh, w, h)
+        anc = (cx, cy)
+
+    elif st in ("phage_sheath_col", "phage_collar", "vir_core_accent"):
         _, cx, cy, w, h = spec
         d = capsule_path(cx, cy, w, h)
         bb = (cx - w * 0.5, cy - h * 0.5, w, h)
@@ -668,7 +747,19 @@ def build_mikrosvet_element(
         bb = (cx - span * 0.4, cy - h * 0.5, span * 0.8, h)
         anc = (cx, cy)
 
-    elif st in ("conidiophore_stalk", "sporangium_globe", "yeast_bud_lobe"):
+    elif st == "yeast_bud_lobe":
+        _, cx, cy, w, h = spec
+        # Attached budding daughter blastospore with chitinous constriction neck meeting mother cell wall
+        bx, by = cx - 18, cy + 12
+        d = (
+            f"{ellipse_path(bx, by, w * 0.52, h * 0.52)} "
+            f"M {fmt(bx - 22)} {fmt(by + 16)} Q {fmt(bx - 12)} {fmt(by + 6)} {fmt(bx - 8)} {fmt(by + 20)} "
+            f"L {fmt(bx - 16)} {fmt(by + 26)} Z"
+        )
+        bb = (bx - w * 0.55, by - h * 0.55, w * 1.1, h * 1.1)
+        anc = (bx, by)
+
+    elif st in ("conidiophore_stalk", "sporangium_globe"):
         _, cx, cy, w, h = spec
         d = ellipse_path(cx, cy, w * 0.5, h * 0.5) if st != "conidiophore_stalk" else f"{capsule_path(cx, cy, w, h)} {ellipse_path(cx, cy - h * 0.52, 24, 24)}"
         bb = (cx - max(24, w * 0.5), cy - h * 0.6, max(48, w), h * 1.2)
@@ -728,11 +819,36 @@ def build_mikrosvet_element(
         _, cx, cy, w, h = spec
         hw, hh = w * 0.5, h * 0.5
         if st == "par_suckers_pair":
-            d = f"{ellipse_path(cx - hw * 0.55, cy, 12, 12)} {ellipse_path(cx + hw * 0.55, cy, 12, 12)}"
+            # 4 muscular acetabular cup suckers (2 prominent anterior + 2 lateral)
+            d = (
+                f"{ring_path(cx - hw * 0.52, cy, 12, 12, 0.45)} "
+                f"{ring_path(cx + hw * 0.52, cy, 12, 12, 0.45)}"
+            )
+            fill_rule = "even_odd"
+        elif st == "par_rostellum_crown":
+            # Conical rostellum dome above scolex
+            d = f"M {fmt(cx - hw)} {fmt(cy + hh)} C {fmt(cx - hw * 0.7)} {fmt(cy - hh)} {fmt(cx + hw * 0.7)} {fmt(cy - hh)} {fmt(cx + hw)} {fmt(cy + hh)} Z"
         elif st == "par_proglottid_chain":
-            d = " ".join(capsule_path(cx, cy - hh + 24 + i * 44, w * (0.65 + i * 0.12), 36) for i in range(4))
+            # Expanding trapezoid proglottid segments
+            segs = []
+            for i in range(4):
+                tw = w * (0.58 + i * 0.13)
+                bw = w * (0.68 + i * 0.13)
+                y0 = cy - hh + 8 + i * 44
+                y1 = y0 + 38
+                segs.append(f"M {fmt(cx - tw * 0.5)} {fmt(y0)} L {fmt(cx + tw * 0.5)} {fmt(y0)} L {fmt(cx + bw * 0.5)} {fmt(y1)} L {fmt(cx - bw * 0.5)} {fmt(y1)} Z")
+            d = " ".join(segs)
         elif st == "par_nematode_worm":
             d = closed_smooth_poly([(cx - hw, cy + 8), (cx - hw * 0.4, cy - hh * 0.6), (cx + hw * 0.3, cy + hh * 0.5), (cx + hw, cy - 6), (cx + hw * 0.3, cy + hh * 0.9), (cx - hw * 0.4, cy - hh * 0.1)])[0]
+        elif st == "par_schistosoma_pair":
+            # Coupled broad flat male embracing slender cylindrical female
+            male = closed_smooth_poly([
+                (cx - hw * 0.2, cy - hh * 0.9), (cx + hw * 0.55, cy - hh * 0.5),
+                (cx + hw * 0.48, cy + hh * 0.65), (cx - hw * 0.1, cy + hh * 0.95),
+                (cx - hw * 0.62, cy + hh * 0.5), (cx - hw * 0.55, cy - hh * 0.55),
+            ])[0]
+            female = f"M {fmt(cx + hw * 0.08)} {fmt(cy - hh * 0.98)} C {fmt(cx + hw * 0.28)} {fmt(cy - hh * 0.2)} {fmt(cx + hw * 0.22)} {fmt(cy + hh * 0.4)} {fmt(cx + hw * 0.04)} {fmt(cy + hh * 0.98)} L {fmt(cx + hw * 0.22)} {fmt(cy + hh * 0.98)} C {fmt(cx + hw * 0.42)} {fmt(cy + hh * 0.4)} {fmt(cx + hw * 0.44)} {fmt(cy - hh * 0.2)} {fmt(cx + hw * 0.26)} {fmt(cy - hh * 0.98)} Z"
+            d = f"{male} {female}"
         else:
             d = ellipse_path(cx, cy, hw, hh)
         bb = (cx - hw, cy - hh, w, h)
@@ -745,12 +861,32 @@ def build_mikrosvet_element(
             # Crescent/banana gametocyte of P. falciparum
             pts = [(cx - hw, cy + hh * 0.3), (cx - hw * 0.2, cy - hh), (cx + hw * 0.4, cy - hh * 0.7), (cx + hw, cy + hh * 0.4), (cx + hw * 0.2, cy + hh * 0.2), (cx - hw * 0.3, cy + hh * 0.5)]
             d, bb, anc = closed_smooth_poly(pts)
+        elif st == "stage_sporozoite":
+            # Slender curved crescentic apicomplexan sporozoite tapering at both poles
+            d = (
+                f"M {fmt(cx - hw)} {fmt(cy + hh * 0.35)} "
+                f"C {fmt(cx - hw * 0.35)} {fmt(cy - hh * 1.1)} {fmt(cx + hw * 0.35)} {fmt(cy - hh * 1.1)} {fmt(cx + hw)} {fmt(cy + hh * 0.35)} "
+                f"C {fmt(cx + hw * 0.35)} {fmt(cy - hh * 0.15)} {fmt(cx - hw * 0.35)} {fmt(cy - hh * 0.15)} {fmt(cx - hw)} {fmt(cy + hh * 0.35)} Z"
+            )
+            bb = (cx - hw, cy - hh, w, h)
+            anc = (cx, cy)
         elif st == "stage_cercaria":
-            body = ellipse_path(cx, cy - hh * 0.3, hw * 0.42, hh * 0.52)
-            tail = f"M {fmt(cx)} {fmt(cy + hh * 0.15)} L {fmt(cx)} {fmt(cy + hh * 0.65)} L {fmt(cx - 16)} {fmt(cy + hh)} M {fmt(cx)} {fmt(cy + hh * 0.65)} L {fmt(cx + 16)} {fmt(cy + hh)}"
+            # Furcocercous fork-tailed Schistosoma cercaria
+            body = ellipse_path(cx, cy - hh * 0.36, hw * 0.36, hh * 0.48)
+            tail = (
+                f"M {fmt(cx - 4)} {fmt(cy + hh * 0.08)} L {fmt(cx + 4)} {fmt(cy + hh * 0.08)} "
+                f"L {fmt(cx + 4)} {fmt(cy + hh * 0.58)} L {fmt(cx + 22)} {fmt(cy + hh)} L {fmt(cx + 14)} {fmt(cy + hh)} "
+                f"L {fmt(cx)} {fmt(cy + hh * 0.70)} L {fmt(cx - 14)} {fmt(cy + hh)} L {fmt(cx - 22)} {fmt(cy + hh)} "
+                f"L {fmt(cx - 4)} {fmt(cy + hh * 0.58)} Z"
+            )
             d = f"{body} {tail}"
             bb = (cx - hw, cy - hh, w, h)
             anc = (cx, cy)
+        elif st == "stage_trophozoite":
+            # Organic ameboid trophozoite with blunt pseudopodia
+            pts = [(cx - hw * 0.85, cy - hh * 0.25), (cx - hw * 0.25, cy - hh * 0.92), (cx + hw * 0.48, cy - hh * 0.65),
+                   (cx + hw * 0.92, cy + hh * 0.08), (cx + hw * 0.45, cy + hh * 0.88), (cx - hw * 0.35, cy + hh * 0.78)]
+            d, bb, anc = closed_smooth_poly(pts)
         else:
             d = ellipse_path(cx, cy, hw, hh)
             bb = (cx - hw, cy - hh, w, h)
@@ -795,13 +931,55 @@ def build_mikrosvet_element(
         _, cx, cy, w, h = spec
         hw, hh = w * 0.5, h * 0.5
         if st == "imm_igm_pentamer":
-            # 5-pointed radial pentamer!
-            paths = [ellipse_path(cx + math.cos(i * 2 * math.pi / 5) * 20, cy + math.sin(i * 2 * math.pi / 5) * 20, 12, 12) for i in range(5)]
-            d = " ".join(paths)
+            # Authentic 5-pointed star of 5 complete Y-antibodies radiating from central J-chain!
+            parts = []
+            for i in range(5):
+                deg = i * 72.0
+                rad = math.radians(deg - 90.0)
+                parts.append(_mini_y_antibody(cx + math.cos(rad) * 20, cy + math.sin(rad) * 20, scale=0.72, angle_deg=deg))
+            d = " ".join(parts)
         elif st == "imm_iga_dimer":
-            d = f"{ellipse_path(cx - 20, cy, 18, 16)} {ellipse_path(cx + 20, cy, 18, 16)}"
+            # Authentic tail-to-tail double-Y secretory IgA dimer!
+            d = f"{_mini_y_antibody(cx - 21, cy, scale=0.95, angle_deg=-90)} {_mini_y_antibody(cx + 21, cy, scale=0.95, angle_deg=90)}"
+        elif st == "imm_igg_mini":
+            d = _mini_y_antibody(cx, cy, scale=1.22, angle_deg=0)
+        elif st == "imm_fab_arm":
+            # Exact-fit sculpted Fab heavy+light chain arm matching the upper-left arm of imm_antibody_y
+            d = "M 198 228 L 216 208 L 160 121 L 132 154 Z"
+        elif st == "imm_antigen_shape":
+            # Organic pathogen antigen with protruding epitope dock
+            pts = [(cx - hw, cy - hh * 0.2), (cx - hw * 0.35, cy - hh), (cx + hw * 0.5, cy - hh * 0.8),
+                   (cx + hw, cy), (cx + hw * 0.45, cy + hh), (cx - hw * 0.55, cy + hh * 0.85)]
+            d, _, _ = closed_smooth_poly(pts)
+        elif st == "mhc_dock":
+            # Transmembrane MHC peptide-binding U-cradle facing rightward toward TCR
+            d = (
+                f"M {fmt(cx - hw)} {fmt(cy - 6)} L {fmt(cx + hw * 0.2)} {fmt(cy - 6)} "
+                f"L {fmt(cx + hw * 0.2)} {fmt(cy - hh)} L {fmt(cx + hw)} {fmt(cy - hh)} "
+                f"L {fmt(cx + hw)} {fmt(cy - 5)} L {fmt(cx + hw * 0.45)} {fmt(cy - 5)} "
+                f"L {fmt(cx + hw * 0.45)} {fmt(cy + 5)} L {fmt(cx + hw)} {fmt(cy + 5)} "
+                f"L {fmt(cx + hw)} {fmt(cy + hh)} L {fmt(cx + hw * 0.2)} {fmt(cy + hh)} "
+                f"L {fmt(cx + hw * 0.2)} {fmt(cy + 6)} L {fmt(cx - hw)} {fmt(cy + 6)} Z"
+            )
+        elif st == "tcr_dock":
+            # Transmembrane alpha/beta TCR facing leftward toward MHC
+            d = (
+                f"M {fmt(cx + hw)} {fmt(cy - 6)} L {fmt(cx - hw * 0.2)} {fmt(cy - 6)} "
+                f"L {fmt(cx - hw * 0.2)} {fmt(cy - hh)} L {fmt(cx - hw)} {fmt(cy - hh)} "
+                f"L {fmt(cx - hw)} {fmt(cy - 4)} L {fmt(cx - hw * 0.45)} {fmt(cy - 4)} "
+                f"L {fmt(cx - hw * 0.45)} {fmt(cy + 4)} L {fmt(cx - hw)} {fmt(cy + 4)} "
+                f"L {fmt(cx - hw)} {fmt(cy + hh)} L {fmt(cx - hw * 0.2)} {fmt(cy + hh)} "
+                f"L {fmt(cx - hw * 0.2)} {fmt(cy + 6)} L {fmt(cx + hw)} {fmt(cy + 6)} Z"
+            )
+        elif st == "receptor_y_dock":
+            d = _mini_y_antibody(cx, cy, scale=1.18, angle_deg=0)
         elif st == "complement_mac_ring":
-            d = ring_path(cx, cy, hw, hh, 0.48)
+            # Multi-subunit C5b-9 barrel pore (8 transmembrane subunits arranged around central lytic lumen!)
+            subunits = [
+                ellipse_path(cx + math.cos(i * math.pi / 4) * (hw * 0.68), cy + math.sin(i * math.pi / 4) * (hh * 0.68), hw * 0.26, hh * 0.26)
+                for i in range(8)
+            ]
+            d = f"{ring_path(cx, cy, hw * 0.85, hh * 0.85, 0.48)} " + " ".join(subunits)
             fill_rule = "even_odd"
         else:
             d = capsule_path(cx, cy, w, h)
@@ -814,18 +992,31 @@ def build_mikrosvet_element(
             _, cx, cy, w, h = spec
             hw, hh = w * 0.5, h * 0.5
             if st == "epi_simple_squamous":
-                d = " ".join(ellipse_path(cx - hw * 0.65 + i * (w * 0.325), cy, w * 0.16, hh * 0.42) for i in range(4))
+                d = " ".join(ellipse_path(cx - 58.5 + i * 39.0, cy, 19.0, hh * 0.42) for i in range(4))
             elif st == "epi_simple_cuboidal":
-                d = " ".join(capsule_path(cx - hw * 0.65 + i * (w * 0.325), cy, w * 0.28, h * 0.85) for i in range(4))
+                d = " ".join(capsule_path(cx - 58.5 + i * 39.0, cy, 35.0, h * 0.82) for i in range(4))
             elif st == "epi_simple_columnar":
-                d = " ".join(capsule_path(cx - hw * 0.72 + i * (w * 0.29), cy, w * 0.24, h) for i in range(5))
+                d = " ".join(capsule_path(cx - 62.4 + i * 31.2, cy, 28.0, h) for i in range(5))
             elif st == "epi_stratified_squamous":
-                rows = [capsule_path(cx - hw * 0.65 + c * (w * 0.32), cy + hh * 0.55 - r * (h * 0.34), w * 0.28, h * (0.28 - r * 0.05)) for r in range(3) for c in range(4)]
+                rows = [capsule_path(cx - 58.5 + c * 39.0, cy + hh * 0.55 - r * (h * 0.34), 35.0, h * (0.28 - r * 0.05)) for r in range(3) for c in range(4)]
                 d = " ".join(rows)
             elif st == "epi_pseudostratified":
-                d = " ".join(capsule_path(cx - hw * 0.7 + i * (w * 0.28), cy + (6 if i % 2 else -4), w * 0.23, h * (0.78 if i % 2 else 0.96)) for i in range(5))
+                d = " ".join(capsule_path(cx - 62.4 + i * 31.2, cy + (6 if i % 2 else -4), 27.5, h * (0.78 if i % 2 else 0.96)) for i in range(5))
             elif st == "epi_urothelium":
-                d = " ".join(ellipse_path(cx - hw * 0.55 + i * (w * 0.55), cy - hh * 0.3, w * 0.28, hh * 0.48) for i in range(3)) + " " + capsule_path(cx, cy + hh * 0.42, w * 0.92, hh * 0.58)
+                d = " ".join(ellipse_path(cx - 52.0 + i * 52.0, cy - hh * 0.28, 25.0, hh * 0.46) for i in range(3)) + " " + capsule_path(cx, cy + hh * 0.42, 154.0, hh * 0.56)
+            elif st == "epi_goblet_cell":
+                # Authentic chalice / wine-glass Goblet cell (swollen apical mucin theca + narrow basal stem)
+                d = (
+                    f"M {fmt(cx - hw * 0.88)} {fmt(cy - hh)} "
+                    f"C {fmt(cx - hw * 1.05)} {fmt(cy - hh * 0.15)} {fmt(cx - hw * 0.45)} {fmt(cy + hh * 0.25)} {fmt(cx - hw * 0.34)} {fmt(cy + hh)} "
+                    f"L {fmt(cx + hw * 0.34)} {fmt(cy + hh)} "
+                    f"C {fmt(cx + hw * 0.45)} {fmt(cy + hh * 0.25)} {fmt(cx + hw * 1.05)} {fmt(cy - hh * 0.15)} {fmt(cx + hw * 0.88)} {fmt(cy - hh)} Z"
+                )
+            elif st == "hist_synapse_cleft":
+                # Swollen presynaptic axon bouton + synaptic cleft + curved postsynaptic receptor density!
+                pre = f"M {fmt(cx - hw * 0.35)} {fmt(cy - hh)} L {fmt(cx + hw * 0.35)} {fmt(cy - hh)} C {fmt(cx + hw)} {fmt(cy - hh * 0.2)} {fmt(cx + hw * 0.9)} {fmt(cy + hh * 0.18)} {fmt(cx)} {fmt(cy + hh * 0.18)} C {fmt(cx - hw * 0.9)} {fmt(cy + hh * 0.18)} {fmt(cx - hw)} {fmt(cy - hh * 0.2)} {fmt(cx - hw * 0.35)} {fmt(cy - hh)} Z"
+                post = f"M {fmt(cx - hw * 0.85)} {fmt(cy + hh * 0.56)} Q {fmt(cx)} {fmt(cy + hh * 0.32)} {fmt(cx + hw * 0.85)} {fmt(cy + hh * 0.56)} L {fmt(cx + hw * 0.72)} {fmt(cy + hh)} L {fmt(cx - hw * 0.72)} {fmt(cy + hh)} Z"
+                d = f"{pre} {post}"
             elif st == "org_villus":
                 d = f"M {fmt(cx - hw)} {fmt(cy + hh)} C {fmt(cx - hw * 0.8)} {fmt(cy - hh)} {fmt(cx + hw * 0.8)} {fmt(cy - hh)} {fmt(cx + hw)} {fmt(cy + hh)} Z"
             elif st == "hist_myelin_segs":
@@ -837,8 +1028,23 @@ def build_mikrosvet_element(
         elif len(spec) == 4:
             _, cx, cy, rad = spec
             if st in ("hist_intercalated_lines", "hist_sarcomere_bands"):
-                d = " ".join(f"M {fmt(cx - rad * 0.4 + i * rad * 0.28)} {fmt(cy - 36)} L {fmt(cx - rad * 0.4 + i * rad * 0.28)} {fmt(cy + 36)}" for i in range(4))
-                bb = (cx - rad * 0.5, cy - 38, rad, 76)
+                if st == "hist_intercalated_lines":
+                    # Stepped staircase intercalated discs
+                    d = " ".join(
+                        f"M {fmt(cx - rad * 0.38 + i * rad * 0.28)} {fmt(cy - 34)} L {fmt(cx - rad * 0.38 + i * rad * 0.28)} {fmt(cy - 10)} "
+                        f"L {fmt(cx - rad * 0.34 + i * rad * 0.28)} {fmt(cy - 10)} L {fmt(cx - rad * 0.34 + i * rad * 0.28)} {fmt(cy + 14)} "
+                        f"L {fmt(cx - rad * 0.38 + i * rad * 0.28)} {fmt(cy + 14)} L {fmt(cx - rad * 0.38 + i * rad * 0.28)} {fmt(cy + 36)}"
+                        for i in range(4)
+                    )
+                else:
+                    d = " ".join(f"M {fmt(cx - rad * 0.45 + i * rad * 0.16)} {fmt(cy - 42)} L {fmt(cx - rad * 0.45 + i * rad * 0.16)} {fmt(cy + 42)}" for i in range(7))
+                bb = (cx - rad * 0.5, cy - 42, rad, 84)
+                anc = (cx, cy)
+            elif st == "org_glomerulus":
+                # C-shaped Bowman's capsule ring enclosing glomerular capillary knot
+                d = f"{ring_path(cx, cy, rad * 0.92, rad * 0.92, 0.72)} {ellipse_path(cx, cy, rad * 0.48, rad * 0.46)}"
+                fill_rule = "even_odd"
+                bb = (cx - rad, cy - rad, rad * 2, rad * 2)
                 anc = (cx, cy)
             elif st == "org_hepatic_hex":
                 pts = [(cx + math.cos(i * math.pi / 3) * rad, cy + math.sin(i * math.pi / 3) * rad) for i in range(6)]
@@ -917,6 +1123,69 @@ def build_mikrosvet_element(
         bb = (cx - w * 0.5, cy - h * 0.5, w, h)
         anc = (cx, cy)
 
+    elif st == "mol_base_bar":
+        _, cx, cy, w, h = spec
+        hw, hh = w * 0.5, h * 0.5
+        if structure_id in ("mol_adenine", "mol_guanine"):
+            # Purine = fused bicyclic 6-ring + 5-ring
+            d = f"{_hex_poly(cx - hw * 0.25, cy, hw * 0.62, hh * 0.88)} {_hex_poly(cx + hw * 0.42, cy, hw * 0.45, hh * 0.72)}"
+        else:
+            # Pyrimidine = monocyclic hexagonal ring
+            d = _hex_poly(cx, cy, hw * 0.85, hh * 0.88)
+        bb = (cx - hw, cy - hh, w, h)
+        anc = (cx, cy)
+
+    elif st == "mol_atp_chain":
+        _, cx, cy, w, h = spec
+        hw, hh = w * 0.5, h * 0.5
+        # Authentic ATP: Adenine bicyclic + Ribose pentose + 3 high-energy linked phosphate spheres (P~P~P)!
+        d = (
+            f"{_hex_poly(cx - hw * 0.68, cy, 16, 14)} "
+            f"{ellipse_path(cx + 12, cy, 11, 11)} "
+            f"{ellipse_path(cx + 38, cy, 11, 11)} "
+            f"{ellipse_path(cx + 64, cy, 11, 11)}"
+        )
+        bb = (cx - hw, cy - hh, w, h)
+        anc = (cx + 38, cy)
+
+    elif st == "mol_nucleosome_beads":
+        _, cx, cy, w, h = spec
+        hw, hh = w * 0.5, h * 0.5
+        # 3 histone octamer spools connected as beads-on-a-string
+        d = " ".join(ellipse_path(cx - 36 + i * 36, cy, 15, 19) for i in range(3))
+        bb = (cx - hw, cy - hh, w, h)
+        anc = (cx, cy)
+
+    elif st == "mol_telomere_caps":
+        _, cx, cy, w, h = spec
+        hw = w * 0.5
+        # All 4 chromosome arm telomere end-caps (top & bottom of both sister chromatids)
+        d = (
+            f"{capsule_path(cx - hw * 0.84, cy, 24, 14)} {capsule_path(cx + hw * 0.84, cy, 24, 14)} "
+            f"{capsule_path(cx - hw * 0.84, cy + 236, 24, 14)} {capsule_path(cx + hw * 0.84, cy + 236, 24, 14)}"
+        )
+        bb = (cx - hw - 12, cy - 10, w + 24, 256)
+        anc = (cx, cy)
+
+    elif st == "mol_folded_protein":
+        _, cx, cy, w, h = spec
+        hw, hh = w * 0.5, h * 0.5
+        # Globular tertiary protein fold silhouette
+        pts = [
+            (cx - hw * 0.85, cy - hh * 0.1), (cx - hw * 0.45, cy - hh * 0.92), (cx + hw * 0.25, cy - hh * 0.72),
+            (cx + hw * 0.92, cy - hh * 0.25), (cx + hw * 0.75, cy + hh * 0.72), (cx + hw * 0.05, cy + hh * 0.95),
+            (cx - hw * 0.68, cy + hh * 0.65),
+        ]
+        d, bb, anc = closed_smooth_poly(pts)
+
+    elif st in ("mol_mitosis_stage", "mol_meiosis_stage"):
+        _, cx, cy, w, h = spec
+        hw, hh = w * 0.5, h * 0.5
+        # Dividing cell oval envelope enclosing condensed metaphase chromosomes
+        d = f"{ellipse_path(cx, cy, hw, hh * 0.82)} {capsule_path(cx - 8, cy - 18, 12, 26)} {capsule_path(cx + 8, cy + 16, 12, 26)}"
+        bb = (cx - hw, cy - hh, w, h)
+        anc = (cx, cy)
+
     else:
         if len(spec) >= 5:
             _, cx, cy, w, h = spec[:5]
@@ -954,16 +1223,7 @@ def build_mikrosvet_element(
 
 
 def mikrosvet_context_paths(plate_id: str, vb: Tuple[int, int, int, int]) -> List[Dict]:
-    _, _, vw, vh = vb
-    frame = capsule_path(vw * 0.5, vh * 0.5, vw * 0.92, vh * 0.92)
-    return [{
-        "id": f"ctx_micro_{plate_id}",
-        "svgPath": frame,
-        "fillHex": "#94A3B8",
-        "strokeHex": "#64748B",
-        "strokeWidth": 1.1,
-        "opacity": 0.06,
-    }]
+    return mikrosvet_ultrastructure_paths(plate_id, vb)
 
 
 def microscopy_metadata_for_plate(plate_id: str, module_id: str) -> Dict:

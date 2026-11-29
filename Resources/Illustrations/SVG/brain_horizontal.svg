@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" data-plate-id="brain_horizontal">
   <title>Mozek – příčný řez</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_brain_horizontal" d="M 200.0 43.1 C 309.2 19.9 368.0 124.2 368.0 220.8 C 368.0 340.6 304.2 421.7 200.0 394.7 C 95.8 421.7 32.0 340.6 32.0 220.8 C 32.0 124.2 90.8 19.9 200.0 43.1 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_brain_horizontal" d="M 200.0 43.1 C 309.2 19.9 368.0 124.2 368.0 220.8 C 368.0 340.6 304.2 421.7 200.0 394.7 C 95.8 421.7 32.0 340.6 32.0 220.8 C 32.0 124.2 90.8 19.9 200.0 43.1 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="insula_left_brain_horizontal" data-structure-id="insula" data-side="left" data-layer="internal" d="M 86.0 236.0 C 86.0 211.7 93.2 192.0 102.0 192.0 C 110.8 192.0 118.0 211.7 118.0 236.0 C 118.0 260.3 110.8 280.0 102.0 280.0 C 93.2 280.0 86.0 260.3 86.0 236.0 Z" fill="#D494B2" fill-rule="nonzero" stroke="#783F5B" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

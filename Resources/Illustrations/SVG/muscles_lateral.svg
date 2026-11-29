@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 840" data-plate-id="muscles_lateral">
   <title>Svaly – z boku</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_body_muscles_lateral" d="M 200 26 C 234 26 244 68 232 106 L 222 138 C 246 164 252 246 242 336 C 254 388 256 446 238 504 L 234 612 C 240 666 238 724 228 764 L 236 806 L 172 808 L 186 764 L 184 612 L 176 472 C 166 404 168 320 174 234 C 170 184 176 144 184 126 L 174 104 C 162 70 168 26 200 26 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_body_muscles_lateral" d="M 200 26 C 234 26 244 68 232 106 L 222 138 C 246 164 252 246 242 336 C 254 388 256 446 238 504 L 234 612 C 240 666 238 724 228 764 L 236 806 L 172 808 L 186 764 L 184 612 L 176 472 C 166 404 168 320 174 234 C 170 184 176 144 184 126 L 174 104 C 162 70 168 26 200 26 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.13" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="m_quadriceps_femoris_left_muscles_lateral" data-structure-id="m_quadriceps_femoris" data-side="left" data-layer="superficial" d="M 168.0 514.0 C 168.0 476.4 176.1 446.0 186.0 446.0 C 195.9 446.0 204.0 476.4 204.0 514.0 C 204.0 551.6 195.9 582.0 186.0 582.0 C 176.1 582.0 168.0 551.6 168.0 514.0 Z" fill="#BA5543" fill-rule="nonzero" stroke="#732A1F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />

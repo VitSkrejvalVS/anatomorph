@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-11-29T00:14:07Z",
+  "generatedAt": "2026-11-29T12:10:01Z",
   "references": [
     {
       "id": "terminologia_anatomica",
@@ -6632,7 +6632,12 @@
         "pulmo_dexter",
         "pulmo_sinister",
         "aorta",
-        "pericardium"
+        "pericardium",
+        "valva_mitralis",
+        "valva_tricuspidalis",
+        "valva_aortae",
+        "myocardium",
+        "nodus_sinuatrialis"
       ],
       "childStructureIds": [
         "atrium_dextrum",
@@ -6640,7 +6645,28 @@
         "ventriculus_dexter",
         "ventriculus_sinister",
         "septum_interventriculare",
-        "pericardium"
+        "pericardium",
+        "apex_cordis",
+        "basis_cordis",
+        "sulcus_coronarius",
+        "sulcus_interventricularis_anterior",
+        "sulcus_interventricularis_posterior",
+        "septum_interatriale",
+        "trabeculae_carneae",
+        "musculi_papillares",
+        "chordae_tendineae",
+        "valva_tricuspidalis",
+        "valva_mitralis",
+        "valva_aortae",
+        "valva_trunci_pulmonalis",
+        "endocardium",
+        "myocardium",
+        "epicardium",
+        "nodus_sinuatrialis",
+        "nodus_atrioventricularis",
+        "fasciculus_atrioventricularis",
+        "crura_fasciculi_atrioventricularis",
+        "rami_subendocardiales"
       ],
       "representations": [
         {
@@ -6653,6 +6679,24 @@
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "cor_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "cor_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "cor_midline_organs_heart_conduction"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "cor_midline_organs_heart_posterior"
           ]
         },
         {
@@ -6705,8 +6749,28 @@
         "ventriculus_dexter",
         "v_cava_superior"
       ],
-      "childStructureIds": [],
+      "childStructureIds": [
+        "auricula_dextra"
+      ],
       "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "atrium_dextrum_right_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "atrium_dextrum_right_organs_heart_conduction"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "atrium_dextrum_right_organs_heart_posterior"
+          ]
+        },
         {
           "illustrationId": "organs_heart_section",
           "pathIds": [
@@ -6756,8 +6820,22 @@
         "cor",
         "ventriculus_sinister"
       ],
-      "childStructureIds": [],
+      "childStructureIds": [
+        "auricula_sinistra"
+      ],
       "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "atrium_sinistrum_left_organs_heart_conduction"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "atrium_sinistrum_left_organs_heart_posterior"
+          ]
+        },
         {
           "illustrationId": "organs_heart_section",
           "pathIds": [
@@ -6811,6 +6889,24 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "ventriculus_dexter_right_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "ventriculus_dexter_right_organs_heart_conduction"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "ventriculus_dexter_right_organs_heart_posterior"
+          ]
+        },
+        {
           "illustrationId": "organs_heart_section",
           "pathIds": [
             "ventriculus_dexter_right_organs_heart_section"
@@ -6863,9 +6959,33 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "ventriculus_sinister_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "ventriculus_sinister_left_organs_heart_conduction"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "ventriculus_sinister_left_organs_heart_posterior"
+          ]
+        },
+        {
           "illustrationId": "organs_heart_section",
           "pathIds": [
             "ventriculus_sinister_left_organs_heart_section"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_wall_layers",
+          "pathIds": [
+            "ventriculus_sinister_left_organs_heart_wall_layers"
           ]
         }
       ],
@@ -6913,6 +7033,12 @@
       ],
       "childStructureIds": [],
       "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "septum_interventriculare_midline_organs_heart_conduction"
+          ]
+        },
         {
           "illustrationId": "organs_heart_section",
           "pathIds": [
@@ -6964,9 +7090,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_heart_section",
+          "illustrationId": "organs_heart_wall_layers",
           "pathIds": [
-            "pericardium_midline_organs_heart_section"
+            "pericardium_midline_organs_heart_wall_layers"
           ]
         }
       ],
@@ -9295,6 +9421,1690 @@
       "reviewStatus": "pending_medical_review"
     },
     {
+      "id": "apex_cordis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Hrot srdce",
+        "la": "Apex cordis",
+        "en": "Apex of heart"
+      },
+      "aliases": {
+        "cs": [
+          "Srdeční hrot"
+        ],
+        "la": [],
+        "en": [
+          "Cardiac apex"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Hrot srdce (apex cordis) je kuželovitý dolní levý okraj srdce tvořený především silnou svalovinou levé komory (ventriculus sinister)."
+      },
+      "function": {
+        "cs": "Tvoří dolní konec srdeční osy; v 5. levém mezižebří v medioklavikulární čáře je hmatný hrotový úder (ictus cordis)."
+      },
+      "location": {
+        "cs": "Směřuje dolů, dopředu a doleva nad bránici."
+      },
+      "laterality": "left_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "cor",
+        "ventriculus_sinister",
+        "sulcus_interventricularis_anterior"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "apex_cordis_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "apex_cordis_left_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "apex_cordis_left_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "basis_cordis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Báze srdce",
+        "la": "Basis cordis",
+        "en": "Base of heart"
+      },
+      "aliases": {
+        "cs": [
+          "Srdeční báze"
+        ],
+        "la": [],
+        "en": [
+          "Cardiac base"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Báze srdce (basis cordis) je horní zadní plocha srdce tvořená zejména levou srdeční síní (atrium sinistrum) a částí pravé síně, kudy vstupují a vystupují velké cévy."
+      },
+      "function": {
+        "cs": "Ukotevuje srdce k velkým cévám zadního mezihrudí a směřuje k páteři."
+      },
+      "location": {
+        "cs": "Horní zadní část srdce obrácená doprava, nahoru a dozadu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "cor",
+        "atrium_sinistrum",
+        "atrium_dextrum",
+        "vv_pulmonales"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "basis_cordis_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "basis_cordis_midline_organs_heart_posterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "auricula_dextra",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Pravé ouško srdeční",
+        "la": "Auricula dextra",
+        "en": "Right auricle"
+      },
+      "aliases": {
+        "cs": [
+          "Pravé ouško"
+        ],
+        "la": [],
+        "en": [
+          "Right atrial appendage"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Pravé ouško (auricula dextra) je trojúhelníkovitá svalnatá výchlipka pravé srdeční síně (atrium dextrum) s hřebenovitými svaly (musculi pectinati)."
+      },
+      "function": {
+        "cs": "Zvyšuje objemovou rezervu pravé síně a obklopuje kořen vzestupné aorty."
+      },
+      "location": {
+        "cs": "Vybíhá vpřed a doleva nad začátkem vzestupné aorty a pravé věnčité tepny."
+      },
+      "laterality": "right_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "atrium_dextrum",
+      "relatedStructureIds": [
+        "atrium_dextrum",
+        "aorta_ascendens",
+        "sulcus_coronarius"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "auricula_dextra_right_organs_heart_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "auricula_sinistra",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Levé ouško srdeční",
+        "la": "Auricula sinistra",
+        "en": "Left auricle"
+      },
+      "aliases": {
+        "cs": [
+          "Levé ouško"
+        ],
+        "la": [],
+        "en": [
+          "Left atrial appendage"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Levé ouško (auricula sinistra) je úzká vroubkovaná výchlipka levé srdeční síně (atrium sinistrum) vyklenující se na přední levý okraj srdce."
+      },
+      "function": {
+        "cs": "Slouží jako objemová rezerva levé síně a produkuje natriuretický peptid."
+      },
+      "location": {
+        "cs": "Vybíhá dopředu podél levého okraje plicního kmene (truncus pulmonalis)."
+      },
+      "laterality": "left_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "atrium_sinistrum",
+      "relatedStructureIds": [
+        "atrium_sinistrum",
+        "truncus_pulmonalis",
+        "ramus_circumflexus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "auricula_sinistra_left_organs_heart_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "sulcus_coronarius",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Věnčitá brázda",
+        "la": "Sulcus coronarius",
+        "en": "Coronary sulcus"
+      },
+      "aliases": {
+        "cs": [
+          "Atrioventrikulární brázda"
+        ],
+        "la": [
+          "Sulcus atrioventricularis"
+        ],
+        "en": [
+          "Atrioventricular groove"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Věnčitá brázda (sulcus coronarius) je okružní žlábek na povrchu srdce zevně oddělující srdeční síně od komor."
+      },
+      "function": {
+        "cs": "Vede hlavní kmeny věnčitých tepen (arteria coronaria dextra, ramus circumflexus) a vzadu věnčitý splav (sinus coronarius)."
+      },
+      "location": {
+        "cs": "Obkružuje srdce šikmo mezi síněmi a komorami, přerušená vpředu výstupem velkých tepen."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "a_coronaria_dextra",
+        "ramus_circumflexus",
+        "sinus_coronarius"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "sulcus_coronarius_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "sulcus_coronarius_midline_organs_heart_posterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "sulcus_interventricularis_anterior",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Přední mezikomorová brázda",
+        "la": "Sulcus interventricularis anterior",
+        "en": "Anterior interventricular sulcus"
+      },
+      "aliases": {
+        "cs": [
+          "Přední mezikomorový žlábek"
+        ],
+        "la": [],
+        "en": [
+          "Anterior interventricular groove"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Přední mezikomorová brázda (sulcus interventricularis anterior) je podélný žlábek na přední ploše srdce odpovídající uložení mezikomorové přepážky."
+      },
+      "function": {
+        "cs": "Vymezuje hranici mezi pravou a levou komorou a vede přední mezikomorovou větev (RIA/LAD) s velkou srdeční žílou."
+      },
+      "location": {
+        "cs": "Sestupuje šikmo po sternokostální ploše srdce směrem k zářezu u srdečního hrotu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "ventriculus_dexter",
+        "ventriculus_sinister",
+        "ramus_interventricularis_anterior",
+        "v_cardiaca_magna"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "sulcus_interventricularis_anterior_midline_organs_heart_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "sulcus_interventricularis_posterior",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Zadní mezikomorová brázda",
+        "la": "Sulcus interventricularis posterior",
+        "en": "Posterior interventricular sulcus"
+      },
+      "aliases": {
+        "cs": [
+          "Zadní mezikomorový žlábek"
+        ],
+        "la": [],
+        "en": [
+          "Posterior interventricular groove"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Zadní mezikomorová brázda (sulcus interventricularis posterior) je žlábek na spodní brániční ploše srdce oddělující zadní stěny obou komor."
+      },
+      "function": {
+        "cs": "Vede zadní mezikomorovou větev (ramus interventricularis posterior) a střední srdeční žílu (vena cardiaca media)."
+      },
+      "location": {
+        "cs": "Probíhá po brániční ploše srdce od věnčité brázdy směrem k srdečnímu hrotu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "ventriculus_dexter",
+        "ventriculus_sinister",
+        "ramus_interventricularis_posterior",
+        "v_cardiaca_media"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "sulcus_interventricularis_posterior_midline_organs_heart_posterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "a_pulmonalis_dextra",
+      "modules": [
+        "arteries",
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Pravá plicní tepna",
+        "la": "Arteria pulmonalis dextra",
+        "en": "Right pulmonary artery"
+      },
+      "aliases": {
+        "cs": [
+          "Pravá plicnice"
+        ],
+        "la": [],
+        "en": []
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Pravá plicní tepna (arteria pulmonalis dextra) je delší pravá větev plicního kmene (truncus pulmonalis) probíhající za vzestupnou aortou a horní dutou žílou."
+      },
+      "function": {
+        "cs": "Přivádí odkysličenou krev z pravé komory do pravé plíce k okysličení."
+      },
+      "location": {
+        "cs": "Vystupuje z rozdvojení plicního kmene pod obloukem aorty směrem k pravému plicnímu hilu."
+      },
+      "laterality": "right_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "truncus_pulmonalis",
+      "relatedStructureIds": [
+        "truncus_pulmonalis",
+        "a_pulmonalis_sinistra",
+        "pulmo_dexter"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "a_pulmonalis_dextra_right_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "a_pulmonalis_dextra_right_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "a_pulmonalis_dextra_right_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "a_pulmonalis_sinistra",
+      "modules": [
+        "arteries",
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Levá plicní tepna",
+        "la": "Arteria pulmonalis sinistra",
+        "en": "Left pulmonary artery"
+      },
+      "aliases": {
+        "cs": [
+          "Levá plicnice"
+        ],
+        "la": [],
+        "en": []
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Levá plicní tepna (arteria pulmonalis sinistra) je kratší levá větev plicního kmene (truncus pulmonalis) spojená s obloukem aorty vazem ligamentum arteriosum."
+      },
+      "function": {
+        "cs": "Přivádí odkysličenou krev z pravé komory do levé plíce."
+      },
+      "location": {
+        "cs": "Směřuje z rozdvojení plicního kmene šikmo doleva k levému plicnímu hilu."
+      },
+      "laterality": "left_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "truncus_pulmonalis",
+      "relatedStructureIds": [
+        "truncus_pulmonalis",
+        "a_pulmonalis_dextra",
+        "pulmo_sinister"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "a_pulmonalis_sinistra_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "a_pulmonalis_sinistra_left_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "a_pulmonalis_sinistra_left_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "septum_interatriale",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Mezisíňová přepážka",
+        "la": "Septum interatriale",
+        "en": "Interatrial septum"
+      },
+      "aliases": {
+        "cs": [
+          "Síňová přepážka"
+        ],
+        "la": [],
+        "en": [
+          "Atrial septum"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Mezisíňová přepážka (septum interatriale) je tenká svalově vazivová stěna oddělující pravou a levou srdeční síň; na její pravé straně leží oválná jáma (fossa ovalis)."
+      },
+      "function": {
+        "cs": "Odděluje odkysličenou krev pravé síně od okysličené krve levé síně."
+      },
+      "location": {
+        "cs": "Mezi pravou a levou srdeční síní v horní části srdce."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "atrium_dextrum",
+        "atrium_sinistrum",
+        "fossa_ovalis"
+      ],
+      "childStructureIds": [
+        "fossa_ovalis"
+      ],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "septum_interatriale_midline_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "fossa_ovalis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Oválná jáma",
+        "la": "Fossa ovalis",
+        "en": "Oval fossa"
+      },
+      "aliases": {
+        "cs": [
+          "Fossa ovalis"
+        ],
+        "la": [],
+        "en": [
+          "Fossa ovalis"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Oválná jáma (fossa ovalis) je oválná vkleslina v mezisíňové přepážce (septum interatriale), která je pozůstatkem fetálního oválného okénka (foramen ovale)."
+      },
+      "function": {
+        "cs": "Dokumentuje fetální zkrat, jímž krev před narozením obcházela nefunkční plicní oběh."
+      },
+      "location": {
+        "cs": "Na pravé straně mezisíňové přepážky uvnitř pravé srdeční síně."
+      },
+      "laterality": "right_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "septum_interatriale",
+      "relatedStructureIds": [
+        "septum_interatriale",
+        "atrium_dextrum"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "fossa_ovalis_right_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "trabeculae_carneae",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Svalové trámce komor",
+        "la": "Trabeculae carneae",
+        "en": "Trabeculae carneae"
+      },
+      "aliases": {
+        "cs": [
+          "Trabekuly komor"
+        ],
+        "la": [],
+        "en": [
+          "Fleshy trabeculae"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Svalové trámce (trabeculae carneae) jsou nepravidelné svalové valy a můstky vystupující z vnitřní plochy svaloviny pravé i levé srdeční komory."
+      },
+      "function": {
+        "cs": "Zpevňují stěnu komor, zabraňují přisátí stěn při systole a optimalizují proudění krve."
+      },
+      "location": {
+        "cs": "Vnitřní povrch obou srdečních komor pod endokardem, nejvýrazněji směrem k hrotu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "ventriculus_dexter",
+        "ventriculus_sinister",
+        "myocardium",
+        "endocardium"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "trabeculae_carneae_midline_organs_heart_section"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_wall_layers",
+          "pathIds": [
+            "trabeculae_carneae_midline_organs_heart_wall_layers"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "musculi_papillares",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Papilární svaly",
+        "la": "Musculi papillares",
+        "en": "Papillary muscles"
+      },
+      "aliases": {
+        "cs": [
+          "Bradavkovité svaly"
+        ],
+        "la": [],
+        "en": [
+          "Papillary muscles"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Papilární svaly (musculi papillares) jsou kuželovité výběžky komorového myokardu vyčnívající do dutiny obou komor a napojené šlašinkami na cípy chlopní."
+      },
+      "function": {
+        "cs": "Svým stahem při systole napínají šlašinky a brání překlopení cípatých chlopní zpět do síní."
+      },
+      "location": {
+        "cs": "Vyrůstají ze stěn a hrotové oblasti pravé i levé srdeční komory."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "chordae_tendineae",
+        "valva_tricuspidalis",
+        "valva_mitralis",
+        "ventriculus_sinister"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "musculi_papillares_midline_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "chordae_tendineae",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Šlašinky srdeční",
+        "la": "Chordae tendineae",
+        "en": "Chordae tendineae"
+      },
+      "aliases": {
+        "cs": [
+          "Šlašinky"
+        ],
+        "la": [],
+        "en": [
+          "Tendinous cords"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Šlašinky (chordae tendineae) jsou pevné kolagenní provazce spojující vrcholy papilárních svalů (musculi papillares) s okraji cípů trojcípé a mitrální chlopně."
+      },
+      "function": {
+        "cs": "Mechanicky ukotvují cípaté chlopně a zamezují zpětnému toku (regurgitaci) krve do síní během systoly."
+      },
+      "location": {
+        "cs": "Rozpínají se uvnitř pravé a levé komory mezi papilárními svaly a cípy atrioventrikulárních chlopní."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "musculi_papillares",
+        "valva_tricuspidalis",
+        "valva_mitralis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "chordae_tendineae_midline_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "valva_tricuspidalis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Trojcípá chlopeň",
+        "la": "Valva tricuspidalis",
+        "en": "Tricuspid valve"
+      },
+      "aliases": {
+        "cs": [
+          "Pravá atrioventrikulární chlopeň"
+        ],
+        "la": [
+          "Valva atrioventricularis dextra"
+        ],
+        "en": [
+          "Right atrioventricular valve"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Trojcípá chlopeň (valva tricuspidalis) je pravá síňokomorová chlopeň složená ze tří cípů (předního, zadního a septálního) ukotvených šlašinkami."
+      },
+      "function": {
+        "cs": "Propouští odkysličenou krev z pravé síně do pravé komory a při systole brání jejímu návratu."
+      },
+      "location": {
+        "cs": "V pravém síňokomorovém ústí (ostium atrioventriculare dextrum) mezi pravou síní a komorou."
+      },
+      "laterality": "right_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "atrium_dextrum",
+        "ventriculus_dexter",
+        "chordae_tendineae",
+        "musculi_papillares"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "valva_tricuspidalis_right_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "valva_mitralis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Mitrální (dvojcípá) chlopeň",
+        "la": "Valva mitralis",
+        "en": "Mitral valve"
+      },
+      "aliases": {
+        "cs": [
+          "Dvojcípá chlopeň",
+          "Mitrální chlopeň"
+        ],
+        "la": [
+          "Valva bicuspidalis",
+          "Valva atrioventricularis sinistra"
+        ],
+        "en": [
+          "Bicuspid valve"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Mitrální neboli dvojcípá chlopeň (valva mitralis, valva bicuspidalis) je levá síňokomorová chlopeň tvořená předním a zadním cípem."
+      },
+      "function": {
+        "cs": "Usměrňuje průtok okysličené krve z levé síně do levé komory a odolává vysokému systolickému tlaku."
+      },
+      "location": {
+        "cs": "V levém síňokomorovém ústí mezi levou síní a levou komorou."
+      },
+      "laterality": "left_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "atrium_sinistrum",
+        "ventriculus_sinister",
+        "chordae_tendineae",
+        "musculi_papillares"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "valva_mitralis_left_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "valva_aortae",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Aortální chlopeň",
+        "la": "Valva aortae",
+        "en": "Aortic valve"
+      },
+      "aliases": {
+        "cs": [
+          "Poloměsíčitá chlopeň aorty"
+        ],
+        "la": [],
+        "en": [
+          "Aortic semilunar valve"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Aortální chlopeň (valva aortae) je poloměsíčitá chlopeň tvořená třemi kapsovitými cípy (valvulae semilunares) na začátku vzestupné aorty."
+      },
+      "function": {
+        "cs": "Otevírá se při vypuzování krve z levé komory do aorty a v diastole brání zpětnému toku do komory."
+      },
+      "location": {
+        "cs": "Na rozhraní výtokového traktu levé komory a kořene vzestupné aorty."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "ventriculus_sinister",
+        "aorta_ascendens",
+        "a_coronaria_dextra",
+        "a_coronaria_sinistra"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "valva_aortae_midline_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "valva_trunci_pulmonalis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Plicnicová chlopeň",
+        "la": "Valva trunci pulmonalis",
+        "en": "Pulmonary valve"
+      },
+      "aliases": {
+        "cs": [
+          "Pulmonální chlopeň"
+        ],
+        "la": [
+          "Valva pulmonalis"
+        ],
+        "en": [
+          "Pulmonary semilunar valve"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Plicnicová chlopeň (valva trunci pulmonalis) je poloměsíčitá chlopeň tvořená třemi kapsovitými cípy v ústí plicního kmene."
+      },
+      "function": {
+        "cs": "Propouští odkysličenou krev z pravé komory do plicního kmene a brání zpětnému toku během diastoly."
+      },
+      "location": {
+        "cs": "V horním výtokovém traktu pravé komory (conus arteriosus) na začátku plicního kmene."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "ventriculus_dexter",
+        "truncus_pulmonalis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "valva_trunci_pulmonalis_midline_organs_heart_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "endocardium",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Endokard",
+        "la": "Endocardium",
+        "en": "Endocardium"
+      },
+      "aliases": {
+        "cs": [
+          "Vnitřní výstelka srdce"
+        ],
+        "la": [],
+        "en": []
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Endokard (endocardium) je nejvnitřnější hladká vrstva srdeční stěny tvořená endotelem a tenkým subendoteliálním vazivem; pokrývá i srdeční chlopně."
+      },
+      "function": {
+        "cs": "Vytváří hladký nesmáčivý povrch pro proudící krev a snižuje riziko srážení krve v srdečních dutinách."
+      },
+      "location": {
+        "cs": "Vystýlá všechny čtyři dutiny srdce, chlopně i svalové trámce."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "myocardium",
+        "epicardium",
+        "pericardium",
+        "trabeculae_carneae"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_wall_layers",
+          "pathIds": [
+            "endocardium_midline_organs_heart_wall_layers"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "myocardium",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Myokard",
+        "la": "Myocardium",
+        "en": "Myocardium"
+      },
+      "aliases": {
+        "cs": [
+          "Srdeční svalovina"
+        ],
+        "la": [],
+        "en": [
+          "Heart muscle layer"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Myokard (myocardium) je nejmohutnější střední svalová vrstva srdeční stěny tvořená spirálně uspořádanou příčně pruhovanou srdeční svalovinou (kardiomyocyty)."
+      },
+      "function": {
+        "cs": "Generuje mechanickou stahovou sílu srdeční pumpy; v levé komoře je zhruba třikrát silnější než v pravé."
+      },
+      "location": {
+        "cs": "Střední vrstva stěny srdce mezi endokardem a epikardem."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "endocardium",
+        "epicardium",
+        "ventriculus_sinister",
+        "septum_interventriculare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "myocardium_midline_organs_heart_section"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_wall_layers",
+          "pathIds": [
+            "myocardium_midline_organs_heart_wall_layers"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "epicardium",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Epikard",
+        "la": "Epicardium",
+        "en": "Epicardium"
+      },
+      "aliases": {
+        "cs": [
+          "Viscerální list osrdečníku"
+        ],
+        "la": [
+          "Lamina visceralis pericardii serosi"
+        ],
+        "en": [
+          "Visceral pericardium"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Epikard (epicardium) je zevní serózní vrstva srdeční stěny odpovídající viscerálnímu listu osrdečníku (pericardium), pod níž leží subepikardiální tuk a věnčité cévy."
+      },
+      "function": {
+        "cs": "Chrání zevní povrch myokardu, tvoří kluzkou plochu v perikardiální dutině a obklopuje věnčité tepny."
+      },
+      "location": {
+        "cs": "Na vnějším povrchu myokardu pod perikardiální dutinou."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "pericardium",
+        "myocardium",
+        "a_coronaria_dextra",
+        "a_coronaria_sinistra"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_wall_layers",
+          "pathIds": [
+            "epicardium_midline_organs_heart_wall_layers"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "v_cardiaca_magna",
+      "modules": [
+        "veins",
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Velká srdeční žíla",
+        "la": "Vena cardiaca magna",
+        "en": "Great cardiac vein"
+      },
+      "aliases": {
+        "cs": [
+          "Velká věnčitá žíla"
+        ],
+        "la": [
+          "Vena interventricularis anterior"
+        ],
+        "en": []
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Velká srdeční žíla (vena cardiaca magna) je hlavní přítok věnčitého splavu (sinus coronarius), která vystupuje v přední mezikomorové brázdě vedle tepny RIA/LAD."
+      },
+      "function": {
+        "cs": "Odvádí odkysličenou krev z přední stěny obou komor a levé síně do věnčitého splavu."
+      },
+      "location": {
+        "cs": "Stoupá po přední ploše srdce v sulcus interventricularis anterior a stáčí se doleva do věnčité brázdy."
+      },
+      "laterality": "left_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "sinus_coronarius",
+      "relatedStructureIds": [
+        "sinus_coronarius",
+        "ramus_interventricularis_anterior",
+        "sulcus_interventricularis_anterior"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "arteries_coronary",
+          "pathIds": [
+            "v_cardiaca_magna_left_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "v_cardiaca_magna_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "v_cardiaca_magna_left_organs_heart_coronary"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "v_cardiaca_media",
+      "modules": [
+        "veins",
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Střední srdeční žíla",
+        "la": "Vena cardiaca media",
+        "en": "Middle cardiac vein"
+      },
+      "aliases": {
+        "cs": [
+          "Zadní mezikomorová žíla"
+        ],
+        "la": [
+          "Vena interventricularis posterior"
+        ],
+        "en": []
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Střední srdeční žíla (vena cardiaca media) probíhá v zadní mezikomorové brázdě po brániční ploše srdce a vlévá se do věnčitého splavu."
+      },
+      "function": {
+        "cs": "Odvádí žilní krev ze zadní stěny komor a zadní části mezikomorové přepážky."
+      },
+      "location": {
+        "cs": "Na zadní brániční ploše srdce v sulcus interventricularis posterior."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "sinus_coronarius",
+      "relatedStructureIds": [
+        "sinus_coronarius",
+        "ramus_interventricularis_posterior",
+        "sulcus_interventricularis_posterior"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "arteries_coronary",
+          "pathIds": [
+            "v_cardiaca_media_midline_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "v_cardiaca_media_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "v_cardiaca_media_midline_organs_heart_posterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "nodus_sinuatrialis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Sinoatriální uzel (SA uzel)",
+        "la": "Nodus sinuatrialis",
+        "en": "Sinoatrial node"
+      },
+      "aliases": {
+        "cs": [
+          "SA uzel",
+          "Keithův-Flackův uzel"
+        ],
+        "la": [
+          "Nodus sinoatrialis"
+        ],
+        "en": [
+          "SA node",
+          "Sinus node"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Sinoatriální uzel (nodus sinuatrialis) je primární udavatel srdečního rytmu (pacemaker) složený ze specializovaných buněk převodního systému v horní stěně pravé síně."
+      },
+      "function": {
+        "cs": "Spontánně generuje elektrické vzruchy (obvykle 60–80/min), které zahajují každou srdeční revoluci."
+      },
+      "location": {
+        "cs": "V horní zadní stěně pravé srdeční síně těsně pod ústím horní duté žíly."
+      },
+      "laterality": "right_only",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "atrium_dextrum",
+        "v_cava_superior",
+        "nodus_atrioventricularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "nodus_sinuatrialis_right_organs_heart_conduction"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "nodus_atrioventricularis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Atrioventrikulární uzel (AV uzel)",
+        "la": "Nodus atrioventricularis",
+        "en": "Atrioventricular node"
+      },
+      "aliases": {
+        "cs": [
+          "AV uzel",
+          "Aschoffův-Tawarův uzel"
+        ],
+        "la": [],
+        "en": [
+          "AV node"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Atrioventrikulární uzel (nodus atrioventricularis) je převodní uzel uložený v dolní části mezisíňové přepážky nad úponem trojcípé chlopně."
+      },
+      "function": {
+        "cs": "Krátce zpomaluje převod vzruchu ze síní na komory, aby se komory stihly dokonale naplnit krví."
+      },
+      "location": {
+        "cs": "V dolní části pravé strany mezisíňové přepážky (Kochův trojúhelník) poblíž ústí věnčitého splavu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "nodus_sinuatrialis",
+        "fasciculus_atrioventricularis",
+        "septum_interatriale"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "nodus_atrioventricularis_midline_organs_heart_conduction"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "fasciculus_atrioventricularis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Hisův svazek",
+        "la": "Fasciculus atrioventricularis",
+        "en": "Atrioventricular bundle (Bundle of His)"
+      },
+      "aliases": {
+        "cs": [
+          "Atrioventrikulární svazek"
+        ],
+        "la": [
+          "Truncus fasciculi atrioventricularis"
+        ],
+        "en": [
+          "Bundle of His"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Hisův svazek (fasciculus atrioventricularis) je jediný fyziologický elektrický můstek vedoucí vzruch přes vazivový srdeční skelet ze síní do komor."
+      },
+      "function": {
+        "cs": "Převádí elektrický impuls z AV uzlu do horní části mezikomorové přepážky, kde se dělí na Tawarova raménka."
+      },
+      "location": {
+        "cs": "Prochází blanitou částí mezikomorové přepážky těsně pod AV uzlem."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "nodus_atrioventricularis",
+        "crura_fasciculi_atrioventricularis",
+        "septum_interventriculare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "fasciculus_atrioventricularis_midline_organs_heart_conduction"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "crura_fasciculi_atrioventricularis",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Tawarova raménka",
+        "la": "Crura fasciculi atrioventricularis",
+        "en": "Bundle branches"
+      },
+      "aliases": {
+        "cs": [
+          "Pravé a levé Tawarovo raménko"
+        ],
+        "la": [
+          "Crus dextrum et sinistrum"
+        ],
+        "en": [
+          "Right and left bundle branches"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Tawarova raménka (crura fasciculi atrioventricularis) jsou pravá a levá větev Hisova svazku sestupující po obou stranách mezikomorové přepážky směrem k hrotu."
+      },
+      "function": {
+        "cs": "Rychle a synchronně rozvádějí elektrický vzruch k oběma srdečním komorám."
+      },
+      "location": {
+        "cs": "Pod endokardem na pravé a levé ploše mezikomorové přepážky (septum interventriculare)."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "fasciculus_atrioventricularis",
+        "rami_subendocardiales",
+        "septum_interventriculare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "crura_fasciculi_atrioventricularis_midline_organs_heart_conduction"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "rami_subendocardiales",
+      "modules": [
+        "organs"
+      ],
+      "regionIds": [
+        "thorax"
+      ],
+      "names": {
+        "cs": "Purkyňova vlákna",
+        "la": "Rami subendocardiales",
+        "en": "Purkinje fibers"
+      },
+      "aliases": {
+        "cs": [
+          "Subendokardiální větve"
+        ],
+        "la": [
+          "Fibrae Purkinjenses"
+        ],
+        "en": [
+          "Subendocardial conducting network"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Purkyňova vlákna (rami subendocardiales) tvoří rozsáhlou síť silných vodivých kardiomyocytů pod endokardem stěn obou komor."
+      },
+      "function": {
+        "cs": "Zajišťují bleskovou a koordinovanou depolarizaci komorového myokardu od hrotu směrem k bázi."
+      },
+      "location": {
+        "cs": "Pod endokardem vnitřních stěn pravé i levé srdeční komory."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "cor",
+      "relatedStructureIds": [
+        "crura_fasciculi_atrioventricularis",
+        "myocardium",
+        "endocardium"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "organs_heart_conduction",
+          "pathIds": [
+            "rami_subendocardiales_midline_organs_heart_conduction"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
       "id": "aorta",
       "modules": [
         "arteries"
@@ -9357,7 +11167,8 @@
     {
       "id": "aorta_ascendens",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -9393,15 +11204,33 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "arteries_anterior",
+          "pathIds": [
+            "aorta_ascendens_midline_arteries_anterior"
+          ]
+        },
+        {
           "illustrationId": "arteries_coronary",
           "pathIds": [
             "aorta_ascendens_midline_arteries_coronary"
           ]
         },
         {
-          "illustrationId": "arteries_anterior",
+          "illustrationId": "organs_heart_anterior",
           "pathIds": [
-            "aorta_ascendens_midline_arteries_anterior"
+            "aorta_ascendens_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "aorta_ascendens_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "aorta_ascendens_midline_organs_heart_section"
           ]
         }
       ],
@@ -9415,7 +11244,8 @@
     {
       "id": "arcus_aortae",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -9462,6 +11292,30 @@
           "illustrationId": "arteries_coronary",
           "pathIds": [
             "arcus_aortae_midline_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "arcus_aortae_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "arcus_aortae_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "arcus_aortae_midline_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "arcus_aortae_midline_organs_heart_section"
           ]
         }
       ],
@@ -9582,7 +11436,8 @@
     {
       "id": "truncus_pulmonalis",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -9616,12 +11471,33 @@
         "ventriculus_dexter",
         "a_pulmonalis"
       ],
-      "childStructureIds": [],
+      "childStructureIds": [
+        "a_pulmonalis_dextra",
+        "a_pulmonalis_sinistra"
+      ],
       "representations": [
         {
           "illustrationId": "arteries_coronary",
           "pathIds": [
             "truncus_pulmonalis_midline_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "truncus_pulmonalis_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "truncus_pulmonalis_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "truncus_pulmonalis_midline_organs_heart_section"
           ]
         }
       ],
@@ -9854,7 +11730,8 @@
     {
       "id": "a_coronaria_sinistra",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -9904,6 +11781,18 @@
           "pathIds": [
             "a_coronaria_sinistra_left_arteries_coronary"
           ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "a_coronaria_sinistra_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "a_coronaria_sinistra_left_organs_heart_coronary"
+          ]
         }
       ],
       "referenceIds": [
@@ -9916,7 +11805,8 @@
     {
       "id": "ramus_interventricularis_anterior",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -9962,6 +11852,18 @@
           "pathIds": [
             "ramus_interventricularis_anterior_left_arteries_coronary"
           ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "ramus_interventricularis_anterior_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "ramus_interventricularis_anterior_left_organs_heart_coronary"
+          ]
         }
       ],
       "referenceIds": [
@@ -9974,7 +11876,8 @@
     {
       "id": "ramus_circumflexus",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -10019,6 +11922,24 @@
           "pathIds": [
             "ramus_circumflexus_left_arteries_coronary"
           ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "ramus_circumflexus_left_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "ramus_circumflexus_left_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "ramus_circumflexus_left_organs_heart_posterior"
+          ]
         }
       ],
       "referenceIds": [
@@ -10031,7 +11952,8 @@
     {
       "id": "a_coronaria_dextra",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -10079,6 +12001,24 @@
           "pathIds": [
             "a_coronaria_dextra_right_arteries_coronary"
           ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "a_coronaria_dextra_right_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "a_coronaria_dextra_right_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "a_coronaria_dextra_right_organs_heart_posterior"
+          ]
         }
       ],
       "referenceIds": [
@@ -10091,7 +12031,8 @@
     {
       "id": "ramus_marginalis_dexter",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -10129,6 +12070,12 @@
           "pathIds": [
             "ramus_marginalis_dexter_right_arteries_coronary"
           ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "ramus_marginalis_dexter_right_organs_heart_coronary"
+          ]
         }
       ],
       "referenceIds": [
@@ -10141,7 +12088,8 @@
     {
       "id": "ramus_interventricularis_posterior",
       "modules": [
-        "arteries"
+        "arteries",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -10185,6 +12133,18 @@
           "illustrationId": "arteries_coronary",
           "pathIds": [
             "ramus_interventricularis_posterior_midline_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "ramus_interventricularis_posterior_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "ramus_interventricularis_posterior_midline_organs_heart_posterior"
           ]
         }
       ],
@@ -23190,7 +25150,8 @@
     {
       "id": "v_cava_superior",
       "modules": [
-        "veins"
+        "veins",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -23241,6 +25202,36 @@
           "pathIds": [
             "v_cava_superior_right_veins_anterior_superficial"
           ]
+        },
+        {
+          "illustrationId": "arteries_coronary",
+          "pathIds": [
+            "v_cava_superior_midline_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "v_cava_superior_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "v_cava_superior_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "v_cava_superior_midline_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "v_cava_superior_midline_organs_heart_section"
+          ]
         }
       ],
       "referenceIds": [
@@ -23253,7 +25244,8 @@
     {
       "id": "v_cava_inferior",
       "modules": [
-        "veins"
+        "veins",
+        "organs"
       ],
       "regionIds": [
         "abdomen",
@@ -23311,6 +25303,24 @@
           "illustrationId": "veins_portal",
           "pathIds": [
             "v_cava_inferior_right_veins_portal"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_anterior",
+          "pathIds": [
+            "v_cava_inferior_midline_organs_heart_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "v_cava_inferior_midline_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "v_cava_inferior_midline_organs_heart_section"
           ]
         }
       ],
@@ -23387,7 +25397,8 @@
     {
       "id": "vv_pulmonales",
       "modules": [
-        "veins"
+        "veins",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -23427,6 +25438,20 @@
           "pathIds": [
             "vv_pulmonales_right_veins_anterior_deep",
             "vv_pulmonales_left_veins_anterior_deep"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "vv_pulmonales_left_organs_heart_posterior",
+            "vv_pulmonales_right_organs_heart_posterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_section",
+          "pathIds": [
+            "vv_pulmonales_left_organs_heart_section",
+            "vv_pulmonales_right_organs_heart_section"
           ]
         }
       ],
@@ -23696,7 +25721,8 @@
     {
       "id": "sinus_coronarius",
       "modules": [
-        "veins"
+        "veins",
+        "organs"
       ],
       "regionIds": [
         "thorax"
@@ -23728,12 +25754,33 @@
         "atrium_dextrum",
         "cor"
       ],
-      "childStructureIds": [],
+      "childStructureIds": [
+        "v_cardiaca_magna",
+        "v_cardiaca_media"
+      ],
       "representations": [
         {
           "illustrationId": "veins_posterior",
           "pathIds": [
             "sinus_coronarius_midline_veins_posterior"
+          ]
+        },
+        {
+          "illustrationId": "arteries_coronary",
+          "pathIds": [
+            "sinus_coronarius_midline_arteries_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_coronary",
+          "pathIds": [
+            "sinus_coronarius_midline_organs_heart_coronary"
+          ]
+        },
+        {
+          "illustrationId": "organs_heart_posterior",
+          "pathIds": [
+            "sinus_coronarius_midline_organs_heart_posterior"
           ]
         }
       ],

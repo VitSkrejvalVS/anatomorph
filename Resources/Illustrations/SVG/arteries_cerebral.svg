@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" data-plate-id="arteries_cerebral">
   <title>Mozkové tepny a Willisův okruh</title>
-  <g id="context" opacity="0.18">
-    <path id="ctx_brain_arteries_cerebral" d="M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" />
+  <g id="context-under">
+    <path id="ctx_brain_arteries_cerebral" d="M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.5" opacity="0.12" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g id="structures">
     <path id="a_carotis_interna_right_arteries_cerebral" data-structure-id="a_carotis_interna" data-side="right" data-layer="superficial" d="M 150.0 232.0 C 150.0 225.4 155.4 220.0 162.0 220.0 C 168.6 220.0 174.0 225.4 174.0 232.0 C 174.0 238.6 168.6 244.0 162.0 244.0 C 155.4 244.0 150.0 238.6 150.0 232.0 Z" fill="#C92F36" fill-rule="nonzero" stroke="#B52028" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
