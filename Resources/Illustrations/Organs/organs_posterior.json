@@ -17,63 +17,68 @@
   },
   "contextPaths": [
     {
-      "id": "ctx_torso_organs_posterior",
+      "id": "ctx_torso_org_post",
       "svgPath": "M 200 68 C 228 68 232 100 222 130 C 266 146 296 176 294 232 L 282 368 C 288 424 282 484 256 538 L 144 538 C 118 484 112 424 118 368 L 106 232 C 104 176 134 146 178 130 C 168 100 172 68 200 68 Z",
       "fillHex": "#94A3B8",
       "strokeHex": "#64748B",
       "strokeWidth": 1.5,
-      "opacity": 0.13
+      "opacity": 0.13,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_post_spine_bg",
+      "svgPath": "M 197.2 136.0 L 202.8 136.0 Q 208.0 136.0 208.0 141.2 L 208.0 430.8 Q 208.0 436.0 202.8 436.0 L 197.2 436.0 Q 192.0 436.0 192.0 430.8 L 192.0 141.2 Q 192.0 136.0 197.2 136.0 Z",
+      "fillHex": "#CBD5E1",
+      "strokeHex": "#64748B",
+      "strokeWidth": 0.9,
+      "opacity": 0.14,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_post_ribs_bg",
+      "svgPath": "M 192 166 C 154 166 126 180 128 194 M 208 166 C 246 166 274 180 272 194 M 192 182 C 154 182 126 196 128 210 M 208 182 C 246 182 274 196 272 210 M 192 198 C 154 198 126 212 128 226 M 208 198 C 246 198 274 212 272 226 M 192 214 C 154 214 126 228 128 242 M 208 214 C 246 214 274 228 272 242 M 192 230 C 154 230 126 244 128 258 M 208 230 C 246 230 274 244 272 258 M 192 246 C 154 246 126 260 128 274 M 208 246 C 246 246 274 260 272 274 M 192 262 C 154 262 126 276 128 290 M 208 262 C 246 262 274 276 272 290",
+      "fillHex": null,
+      "strokeHex": "#CBD5E1",
+      "strokeWidth": 2.0,
+      "opacity": 0.15,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_post_fissures",
+      "svgPath": "M 130 206 Q 154 222 178 232 M 270 206 Q 246 222 222 232",
+      "fillHex": null,
+      "strokeHex": "#6B2A30",
+      "strokeWidth": 1.1,
+      "opacity": 0.5,
+      "aboveElements": true
     }
   ],
   "elements": [
     {
-      "id": "ren_left_organs_posterior",
-      "structureId": "ren",
+      "id": "pulmo_sinister_left_organs_posterior",
+      "structureId": "pulmo_sinister",
       "side": "left",
       "kind": "filled_region",
-      "svgPath": "M 162.6 332.6 C 167.7 320.0 147.9 319.1 147.0 338.0 C 147.9 356.9 167.7 356.0 162.6 343.4 Q 159.1 338.0 162.6 332.6 Z",
-      "fillHex": "#9C443B",
-      "strokeHex": "#57201A",
-      "strokeWidth": 1.45,
+      "svgPath": "M 156.8 157.0 Q 163.5 156.0 169.7 165.2 Q 175.8 174.4 177.5 189.2 Q 179.2 204.0 178.6 221.8 Q 178.1 239.7 172.2 244.8 Q 166.3 249.9 155.7 248.3 Q 145.0 246.8 136.1 251.4 Q 127.1 256.0 126.6 236.6 Q 126.0 217.2 129.9 198.3 Q 133.8 179.5 142.0 168.8 Q 150.1 158.1 156.8 157.0 Z",
+      "fillHex": "#DC9297",
+      "strokeHex": "#8A4A50",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 11,
+      "layer": "external",
+      "boundingBox": {
+        "x": 126.0,
+        "y": 156.0,
+        "width": 53.2,
+        "height": 100.0
+      },
+      "labelAnchor": {
+        "x": 152,
+        "y": 206
+      },
+      "hitPriority": 12,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 1,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 158.0,
-        "y": 338
-      },
-      "boundingBox": {
-        "x": 147.0,
-        "y": 320.0,
-        "width": 22,
-        "height": 36
-      },
-      "transform": null
-    },
-    {
-      "id": "ren_right_organs_posterior",
-      "structureId": "ren",
-      "side": "right",
-      "kind": "filled_region",
-      "svgPath": "M 237.4 332.6 C 232.3 320.0 252.1 319.1 253.0 338.0 C 252.1 356.9 232.3 356.0 237.4 343.4 Q 240.9 338.0 237.4 332.6 Z",
-      "fillHex": "#9C443B",
-      "strokeHex": "#57201A",
-      "strokeWidth": 1.45,
-      "hitWidth": 0.0,
-      "fillRule": "non_zero",
-      "zIndex": 1,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 242.0,
-        "y": 338
-      },
-      "boundingBox": {
-        "x": 231.0,
-        "y": 320.0,
-        "width": 22,
-        "height": 36
-      },
       "transform": null
     },
     {
@@ -81,49 +86,26 @@
       "structureId": "pulmo_dexter",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 239.9 158.0 C 252.3 158.0 263.8 173.4 266.1 201.2 C 267.9 227.1 266.5 246.3 263.3 254.0 Q 248.1 242.5 234.3 252.1 C 238.5 241.5 241.7 230.0 238.9 219.4 C 233.0 211.8 224.7 207.0 224.7 193.5 C 224.7 171.4 231.6 158.0 239.9 158.0 Z",
-      "fillHex": "#D98F93",
-      "strokeHex": "#8A4B50",
-      "strokeWidth": 1.45,
-      "hitWidth": 0.0,
-      "fillRule": "non_zero",
-      "zIndex": 10,
+      "svgPath": "M 230.6 163.7 Q 236.5 156.0 243.2 157.0 Q 249.9 158.1 258.0 168.8 Q 266.2 179.5 270.1 198.3 Q 274.0 217.2 273.4 236.6 Q 272.9 256.0 262.8 252.4 Q 252.7 248.8 244.3 249.4 Q 235.9 249.9 238.4 240.7 Q 241.0 231.5 237.6 220.8 Q 234.2 210.1 228.6 201.4 Q 223.0 192.7 223.9 182.0 Q 224.7 171.3 230.6 163.7 Z",
+      "fillHex": "#DC9297",
+      "strokeHex": "#8A4A50",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 11,
       "layer": "external",
+      "boundingBox": {
+        "x": 223.0,
+        "y": 156.0,
+        "width": 51.0,
+        "height": 100.0
+      },
       "labelAnchor": {
-        "x": 244,
+        "x": 248,
         "y": 206
       },
-      "boundingBox": {
-        "x": 221.0,
-        "y": 158.0,
-        "width": 46,
-        "height": 96
-      },
-      "transform": null
-    },
-    {
-      "id": "pulmo_sinister_left_organs_posterior",
-      "structureId": "pulmo_sinister",
-      "side": "left",
-      "kind": "filled_region",
-      "svgPath": "M 160.0 159.0 C 173.2 172.2 176.7 202.2 174.5 228.6 C 173.2 242.7 171.0 249.2 166.6 248.3 Q 153.8 239.8 137.1 253.0 C 133.1 225.7 134.4 200.4 137.1 190.0 C 140.2 170.3 149.0 159.0 160.0 159.0 Z",
-      "fillHex": "#D98F93",
-      "strokeHex": "#8A4B50",
-      "strokeWidth": 1.45,
+      "hitPriority": 12,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 12,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 156,
-        "y": 206
-      },
-      "boundingBox": {
-        "x": 134.0,
-        "y": 159.0,
-        "width": 44,
-        "height": 94
-      },
       "transform": null
     },
     {
@@ -131,24 +113,26 @@
       "structureId": "oesophagus",
       "side": "midline",
       "kind": "filled_region",
-      "svgPath": "M 197.9 141.0 L 202.1 141.0 Q 206.0 141.0 206.0 144.9 L 206.0 223.1 Q 206.0 227.0 202.1 227.0 L 197.9 227.0 Q 194.0 227.0 194.0 223.1 L 194.0 144.9 Q 194.0 141.0 197.9 141.0 Z",
-      "fillHex": "#B8555F",
-      "strokeHex": "#6B222B",
-      "strokeWidth": 1.45,
-      "hitWidth": 0.0,
-      "fillRule": "non_zero",
-      "zIndex": 14,
+      "svgPath": "M 197.7 135.0 L 202.3 135.0 Q 206.5 135.0 206.5 139.2 L 206.5 232.8 Q 206.5 237.0 202.3 237.0 L 197.7 237.0 Q 193.5 237.0 193.5 232.8 L 193.5 139.2 Q 193.5 135.0 197.7 135.0 Z",
+      "fillHex": "#C87373",
+      "strokeHex": "#783838",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 13,
       "layer": "external",
+      "boundingBox": {
+        "x": 193,
+        "y": 135,
+        "width": 14,
+        "height": 102
+      },
       "labelAnchor": {
         "x": 200,
-        "y": 184
+        "y": 186
       },
-      "boundingBox": {
-        "x": 194.0,
-        "y": 141.0,
-        "width": 12,
-        "height": 86
-      },
+      "hitPriority": 15,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
       "transform": null
     },
     {
@@ -156,49 +140,26 @@
       "structureId": "pancreas",
       "side": "midline",
       "kind": "filled_region",
-      "svgPath": "M 169.0 324.0 C 168.4 314.2 183.9 311.4 195.0 314.4 C 208.7 315.1 222.3 311.7 231.0 315.0 C 226.0 319.6 207.4 323.8 193.2 327.0 C 181.4 329.4 169.6 328.3 169.0 324.0 Z",
-      "fillHex": "#E0B86A",
-      "strokeHex": "#8A6B2C",
-      "strokeWidth": 1.45,
+      "svgPath": "M 152.0 308.0 Q 154.0 304.0 170.0 302.0 Q 186.0 300.0 204.0 298.0 Q 222.0 296.0 228.0 302.0 Q 234.0 308.0 230.0 316.0 Q 226.0 324.0 217.0 323.0 Q 208.0 322.0 192.0 319.0 Q 176.0 316.0 163.0 314.0 Q 150.0 312.0 152.0 308.0 Z",
+      "fillHex": "#E3BB6D",
+      "strokeHex": "#8A6A2A",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 13,
+      "layer": "external",
+      "boundingBox": {
+        "x": 150,
+        "y": 296,
+        "width": 84,
+        "height": 28
+      },
+      "labelAnchor": {
+        "x": 198,
+        "y": 310
+      },
+      "hitPriority": 16,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 16,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 200,
-        "y": 320
-      },
-      "boundingBox": {
-        "x": 169.0,
-        "y": 311.0,
-        "width": 62,
-        "height": 18
-      },
-      "transform": null
-    },
-    {
-      "id": "rectum_midline_organs_posterior",
-      "structureId": "rectum",
-      "side": "midline",
-      "kind": "filled_region",
-      "svgPath": "M 197.2 426.0 L 202.8 426.0 Q 208.0 426.0 208.0 431.2 L 208.0 456.8 Q 208.0 462.0 202.8 462.0 L 197.2 462.0 Q 192.0 462.0 192.0 456.8 L 192.0 431.2 Q 192.0 426.0 197.2 426.0 Z",
-      "fillHex": "#B86F5E",
-      "strokeHex": "#69372B",
-      "strokeWidth": 1.45,
-      "hitWidth": 0.0,
-      "fillRule": "non_zero",
-      "zIndex": 18,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 200,
-        "y": 444
-      },
-      "boundingBox": {
-        "x": 192.0,
-        "y": 426.0,
-        "width": 16,
-        "height": 36
-      },
       "transform": null
     },
     {
@@ -206,24 +167,26 @@
       "structureId": "splen",
       "side": "left",
       "kind": "filled_region",
-      "svgPath": "M 140.0 287.5 Q 142.0 274.0 153.5 280.8 Q 165.0 287.5 166.5 301.0 Q 168.0 314.5 161.0 324.2 Q 154.0 334.0 143.5 327.2 Q 133.0 320.5 135.5 310.8 Q 138.0 301.0 140.0 287.5 Z",
-      "fillHex": "#7A3554",
-      "strokeHex": "#451A2D",
-      "strokeWidth": 1.45,
+      "svgPath": "M 131.0 285.0 Q 134.0 278.0 144.0 276.0 Q 154.0 274.0 157.0 286.0 Q 160.0 298.0 154.0 310.0 Q 148.0 322.0 140.0 316.0 Q 132.0 310.0 130.0 301.0 Q 128.0 292.0 131.0 285.0 Z",
+      "fillHex": "#7E3556",
+      "strokeHex": "#45192E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 14,
+      "layer": "external",
+      "boundingBox": {
+        "x": 128,
+        "y": 274,
+        "width": 32,
+        "height": 48
+      },
+      "labelAnchor": {
+        "x": 144,
+        "y": 298
+      },
+      "hitPriority": 16,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 20,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 150.0,
-        "y": 305.2
-      },
-      "boundingBox": {
-        "x": 133.0,
-        "y": 274,
-        "width": 35.0,
-        "height": 60
-      },
       "transform": null
     },
     {
@@ -231,24 +194,26 @@
       "structureId": "ureter",
       "side": "left",
       "kind": "vessel_stroke",
-      "svgPath": "M 166.0 354.0 Q 171.0 399.0 177.5 421.5 L 184.0 444.0",
+      "svgPath": "M 172.0 332.0 C 176.0 374.0 184.0 416.0 188.0 458",
       "fillHex": null,
-      "strokeHex": "#877140",
-      "strokeWidth": 2.8,
-      "hitWidth": 18.0,
-      "fillRule": "non_zero",
-      "zIndex": 24,
+      "strokeHex": "#DEC488",
+      "strokeWidth": 3.2,
+      "opacity": 0.94,
+      "zIndex": 15,
       "layer": "external",
-      "labelAnchor": {
-        "x": 171.0,
-        "y": 399.0
-      },
       "boundingBox": {
-        "x": 160.0,
-        "y": 348.0,
-        "width": 30.0,
-        "height": 102.0
+        "x": 168.0,
+        "y": 330.0,
+        "width": 28.0,
+        "height": 130.0
       },
+      "labelAnchor": {
+        "x": 180.0,
+        "y": 404
+      },
+      "hitPriority": 19,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
       "transform": null
     },
     {
@@ -256,24 +221,107 @@
       "structureId": "ureter",
       "side": "right",
       "kind": "vessel_stroke",
-      "svgPath": "M 234.0 354.0 Q 229.0 399.0 222.5 421.5 L 216.0 444.0",
+      "svgPath": "M 228.0 344.0 C 224.0 386.0 216.0 428.0 212.0 458",
       "fillHex": null,
-      "strokeHex": "#877140",
-      "strokeWidth": 2.8,
-      "hitWidth": 18.0,
-      "fillRule": "non_zero",
-      "zIndex": 24,
+      "strokeHex": "#DEC488",
+      "strokeWidth": 3.2,
+      "opacity": 0.94,
+      "zIndex": 15,
       "layer": "external",
-      "labelAnchor": {
-        "x": 229.0,
-        "y": 399.0
-      },
       "boundingBox": {
-        "x": 210.0,
-        "y": 348.0,
-        "width": 30.0,
-        "height": 102.0
+        "x": 208.0,
+        "y": 342.0,
+        "width": 28.0,
+        "height": 118.0
       },
+      "labelAnchor": {
+        "x": 220.0,
+        "y": 404
+      },
+      "hitPriority": 19,
+      "hitWidth": 16.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "ren_left_organs_posterior",
+      "structureId": "ren",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 154.5 310.0 Q 162.0 306.0 169.0 308.0 Q 176.0 310.0 174.0 317.0 Q 172.0 324.0 171.0 330.0 Q 170.0 336.0 173.0 343.0 Q 176.0 350.0 169.0 352.0 Q 162.0 354.0 154.5 350.0 Q 147.0 346.0 145.5 338.0 Q 144.0 330.0 145.5 322.0 Q 147.0 314.0 154.5 310.0 Z",
+      "fillHex": "#A2463D",
+      "strokeHex": "#581F19",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 16,
+      "layer": "external",
+      "boundingBox": {
+        "x": 144.0,
+        "y": 306.0,
+        "width": 32.0,
+        "height": 48.0
+      },
+      "labelAnchor": {
+        "x": 162.0,
+        "y": 330.0
+      },
+      "hitPriority": 16,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "ren_right_organs_posterior",
+      "structureId": "ren",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 245.5 322.0 Q 238.0 318.0 231.0 320.0 Q 224.0 322.0 226.0 329.0 Q 228.0 336.0 229.0 342.0 Q 230.0 348.0 227.0 355.0 Q 224.0 362.0 231.0 364.0 Q 238.0 366.0 245.5 362.0 Q 253.0 358.0 254.5 350.0 Q 256.0 342.0 254.5 334.0 Q 253.0 326.0 245.5 322.0 Z",
+      "fillHex": "#A2463D",
+      "strokeHex": "#581F19",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 16,
+      "layer": "external",
+      "boundingBox": {
+        "x": 224.0,
+        "y": 318.0,
+        "width": 32.0,
+        "height": 48.0
+      },
+      "labelAnchor": {
+        "x": 238.0,
+        "y": 342.0
+      },
+      "hitPriority": 16,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "rectum_midline_organs_posterior",
+      "structureId": "rectum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 200.0 434.0 Q 191.5 435.2 190.1 437.8 Q 188.7 440.4 188.8 442.7 Q 188.9 445.1 189.5 447.4 Q 190.0 449.7 190.9 452.0 Q 191.8 454.2 191.6 456.6 Q 191.4 459.0 191.4 460.5 Q 191.5 462.0 191.4 463.7 Q 191.4 465.4 191.6 468.0 Q 191.8 470.5 190.9 473.0 Q 190.0 475.4 189.5 477.9 Q 188.9 480.3 188.8 482.9 Q 188.7 485.4 190.1 488.1 Q 191.5 490.9 200.0 492.0 Q 208.5 493.1 210.6 490.9 Q 212.6 488.6 213.2 486.1 Q 213.8 483.7 213.9 481.1 Q 214.0 478.6 213.8 476.0 Q 213.6 473.5 214.4 471.0 Q 215.3 468.6 215.9 465.3 Q 216.5 462.0 215.9 458.8 Q 215.3 455.6 214.4 453.4 Q 213.6 451.1 213.8 448.7 Q 214.0 446.3 213.9 443.9 Q 213.7 441.6 213.2 439.3 Q 212.6 437.0 210.6 434.9 Q 208.5 432.8 200.0 434.0 Z",
+      "fillHex": "#BA705F",
+      "strokeHex": "#6B362A",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 16,
+      "layer": "external",
+      "boundingBox": {
+        "x": 188.7,
+        "y": 432.8,
+        "width": 27.9,
+        "height": 60.3
+      },
+      "labelAnchor": {
+        "x": 200,
+        "y": 464
+      },
+      "hitPriority": 17,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
       "transform": null
     },
     {
@@ -281,24 +329,26 @@
       "structureId": "glandula_suprarenalis",
       "side": "left",
       "kind": "filled_region",
-      "svgPath": "M 166.9 310.2 Q 160.8 299.7 152.6 310.0 Q 160.0 307.0 166.9 310.2 Z",
-      "fillHex": "#E3B652",
+      "svgPath": "M 156.0 309.0 Q 150.0 308.0 156.0 301.0 Q 162.0 294.0 168.0 301.0 Q 174.0 308.0 168.0 309.0 Q 162.0 310.0 156.0 309.0 Z",
+      "fillHex": "#E5B855",
       "strokeHex": "#8C6921",
-      "strokeWidth": 1.45,
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 18,
+      "layer": "external",
+      "boundingBox": {
+        "x": 150.0,
+        "y": 294.0,
+        "width": 24.0,
+        "height": 16.0
+      },
+      "labelAnchor": {
+        "x": 162.0,
+        "y": 303.0
+      },
+      "hitPriority": 20,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 26,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 160.0,
-        "y": 306
-      },
-      "boundingBox": {
-        "x": 152.0,
-        "y": 300.5,
-        "width": 16,
-        "height": 11
-      },
       "transform": null
     },
     {
@@ -306,24 +356,26 @@
       "structureId": "glandula_suprarenalis",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 233.1 310.2 Q 239.2 299.7 247.4 310.0 Q 240.0 307.0 233.1 310.2 Z",
-      "fillHex": "#E3B652",
+      "svgPath": "M 232.0 321.0 Q 226.0 320.0 232.0 313.0 Q 238.0 306.0 244.0 313.0 Q 250.0 320.0 244.0 321.0 Q 238.0 322.0 232.0 321.0 Z",
+      "fillHex": "#E5B855",
       "strokeHex": "#8C6921",
-      "strokeWidth": 1.45,
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 18,
+      "layer": "external",
+      "boundingBox": {
+        "x": 226.0,
+        "y": 306.0,
+        "width": 24.0,
+        "height": 16.0
+      },
+      "labelAnchor": {
+        "x": 238.0,
+        "y": 315.0
+      },
+      "hitPriority": 20,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 26,
-      "layer": "external",
-      "labelAnchor": {
-        "x": 240.0,
-        "y": 306
-      },
-      "boundingBox": {
-        "x": 232.0,
-        "y": 300.5,
-        "width": 16,
-        "height": 11
-      },
       "transform": null
     }
   ]

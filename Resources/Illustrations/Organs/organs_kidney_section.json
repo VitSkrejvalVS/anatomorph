@@ -17,12 +17,49 @@
   },
   "contextPaths": [
     {
-      "id": "ctx_frame_organs_kidney_section",
-      "svgPath": "M 138.4 26.0 L 261.6 26.0 Q 376.0 26.0 376.0 140.4 L 376.0 379.6 Q 376.0 494.0 261.6 494.0 L 138.4 494.0 Q 24.0 494.0 24.0 379.6 L 24.0 140.4 Q 24.0 26.0 138.4 26.0 Z",
+      "id": "ctx_kidney_frame",
+      "svgPath": "M 137.7 22.0 L 262.3 22.0 Q 378.0 22.0 378.0 137.7 L 378.0 382.3 Q 378.0 498.0 262.3 498.0 L 137.7 498.0 Q 22.0 498.0 22.0 382.3 L 22.0 137.7 Q 22.0 22.0 137.7 22.0 Z",
       "fillHex": "#94A3B8",
       "strokeHex": "#64748B",
       "strokeWidth": 1.1,
-      "opacity": 0.07
+      "opacity": 0.07,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_kidney_striations",
+      "svgPath": "M 208.0 215.3 L 217.5 186.2 M 208.0 215.3 L 223.0 189.3 M 208.0 215.3 L 228.4 192.5 M 177.0 216.0 L 172.2 185.7 M 177.0 216.0 L 178.5 186.0 M 177.0 216.0 L 184.8 186.3 M 151.4 234.4 L 129.1 213.4 M 151.4 234.4 L 134.3 209.8 M 151.4 234.4 L 139.4 206.2 M 143.2 269.7 L 112.6 267.2 M 143.2 269.7 L 114.4 261.1 M 143.2 269.7 L 116.2 255.1 M 144.5 308.4 L 119.2 325.6 M 144.5 308.4 L 116.8 319.8 M 144.5 308.4 L 114.4 314.0 M 158.9 345.3 L 147.8 373.8 M 158.9 345.3 L 142.5 370.4 M 158.9 345.3 L 137.3 366.9 M 192.2 358.1 L 201.2 387.4 M 192.2 358.1 L 194.9 388.0 M 192.2 358.1 L 188.6 388.5",
+      "fillHex": null,
+      "strokeHex": "#F7C6BC",
+      "strokeWidth": 0.9,
+      "opacity": 0.45,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_adrenal_medulla",
+      "svgPath": "M 164 146 L 190 124 L 216 146 Q 190 142 164 146 Z",
+      "fillHex": "#B45309",
+      "strokeHex": "#78350F",
+      "strokeWidth": 0.9,
+      "opacity": 0.45,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_renal_artery",
+      "svgPath": "M 340 248 L 266 254 L 234 242 M 266 254 L 236 270",
+      "fillHex": null,
+      "strokeHex": "#DC2626",
+      "strokeWidth": 5.5,
+      "opacity": 0.86,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_renal_vein",
+      "svgPath": "M 340 274 L 270 276 L 236 266 M 270 276 L 240 296",
+      "fillHex": null,
+      "strokeHex": "#2563EB",
+      "strokeWidth": 6.2,
+      "opacity": 0.82,
+      "aboveElements": true
     }
   ],
   "elements": [
@@ -31,24 +68,26 @@
       "structureId": "ren",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 229.8 254.0 C 276.5 170.0 119.2 164.0 115.0 290.0 C 119.2 416.0 276.5 410.0 229.8 326.0 Q 208.5 290.0 229.8 254.0 Z",
-      "fillHex": "#9C443B",
-      "strokeHex": "#57201A",
-      "strokeWidth": 1.45,
+      "svgPath": "M 164.0 156.0 Q 184.0 152.0 203.0 153.0 Q 222.0 154.0 238.0 166.0 Q 254.0 178.0 258.0 195.0 Q 262.0 212.0 253.0 226.0 Q 244.0 240.0 240.0 254.0 Q 236.0 268.0 238.0 286.0 Q 240.0 304.0 249.0 320.0 Q 258.0 336.0 256.0 359.0 Q 254.0 382.0 240.0 397.0 Q 226.0 412.0 206.0 414.0 Q 186.0 416.0 163.0 410.0 Q 140.0 404.0 123.0 385.0 Q 106.0 366.0 99.0 337.0 Q 92.0 308.0 93.0 277.0 Q 94.0 246.0 103.0 219.0 Q 112.0 192.0 128.0 176.0 Q 144.0 160.0 164.0 156.0 Z",
+      "fillHex": "#8F3C34",
+      "strokeHex": "#4F1A15",
+      "strokeWidth": 2.0,
+      "opacity": 0.94,
+      "zIndex": 8,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 92,
+        "y": 152,
+        "width": 170,
+        "height": 264
+      },
+      "labelAnchor": {
+        "x": 164,
+        "y": 286
+      },
+      "hitPriority": 8,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 1,
-      "layer": "internal",
-      "labelAnchor": {
-        "x": 178.8,
-        "y": 290
-      },
-      "boundingBox": {
-        "x": 115.0,
-        "y": 170.0,
-        "width": 170,
-        "height": 240
-      },
       "transform": null
     },
     {
@@ -56,24 +95,26 @@
       "structureId": "cortex_renalis",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 225.9 257.9 C 266.6 183.0 129.7 177.6 126.0 290.0 C 129.7 402.4 266.6 397.0 225.9 322.1 Q 207.4 290.0 225.9 257.9 Z",
-      "fillHex": "#C46A5E",
-      "strokeHex": "#75352C",
-      "strokeWidth": 1.45,
+      "svgPath": "M 167.0 166.0 Q 184.0 162.0 201.0 163.0 Q 218.0 164.0 232.0 175.0 Q 246.0 186.0 248.0 200.0 Q 250.0 214.0 241.0 227.0 Q 232.0 240.0 228.0 254.0 Q 224.0 268.0 226.0 286.0 Q 228.0 304.0 237.0 320.0 Q 246.0 336.0 245.0 356.0 Q 244.0 376.0 232.0 389.0 Q 220.0 402.0 202.0 403.0 Q 184.0 404.0 165.0 399.0 Q 146.0 394.0 131.0 376.0 Q 116.0 358.0 110.0 332.0 Q 104.0 306.0 105.0 278.0 Q 106.0 250.0 114.0 225.0 Q 122.0 200.0 136.0 185.0 Q 150.0 170.0 167.0 166.0 Z",
+      "fillHex": "#C97264",
+      "strokeHex": "#7A342B",
+      "strokeWidth": 1.3,
+      "opacity": 0.94,
+      "zIndex": 10,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 104,
+        "y": 162,
+        "width": 146,
+        "height": 242
+      },
+      "labelAnchor": {
+        "x": 124,
+        "y": 236
+      },
+      "hitPriority": 12,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 12,
-      "layer": "internal",
-      "labelAnchor": {
-        "x": 181.5,
-        "y": 290
-      },
-      "boundingBox": {
-        "x": 126.0,
-        "y": 183.0,
-        "width": 148,
-        "height": 214
-      },
       "transform": null
     },
     {
@@ -81,49 +122,26 @@
       "structureId": "medulla_renalis",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 178.7 318.5 L 157.9 359.9 Q 167.7 371.6 182.6 368.1 Z M 171.7 310.4 L 143.2 333.7 Q 146.2 348.6 160.9 352.7 Z M 167.7 297.4 L 138.5 296.7 Q 133.9 311.3 144.9 321.9 Z M 167.7 282.6 L 144.9 258.1 Q 133.9 268.7 138.5 283.3 Z M 171.7 269.6 L 160.9 227.3 Q 146.2 231.4 143.2 246.3 Z M 178.7 261.5 L 182.6 211.9 Q 167.7 208.4 157.9 220.1 Z",
-      "fillHex": "#8C352E",
-      "strokeHex": "#4C1915",
-      "strokeWidth": 1.45,
-      "hitWidth": 0.0,
-      "fillRule": "non_zero",
+      "svgPath": "M 206.1 218.8 L 235.9 199.0 Q 225.5 185.0 208.1 183.1 Z M 176.8 220.0 L 194.4 188.8 Q 178.8 181.0 162.4 187.2 Z M 153.7 237.7 L 148.5 202.3 Q 131.4 205.7 122.3 220.6 Z M 147.0 270.9 L 120.9 246.4 Q 109.6 259.7 111.7 277.0 Z M 148.2 306.8 L 112.5 304.3 Q 112.1 321.7 124.7 333.8 Z M 161.1 341.9 L 130.2 359.9 Q 139.8 374.6 157.0 377.5 Z M 191.8 354.1 L 178.8 387.4 Q 195.4 392.9 210.7 384.5 Z",
+      "fillHex": "#8E342D",
+      "strokeHex": "#4D1712",
+      "strokeWidth": 1.25,
+      "opacity": 0.94,
       "zIndex": 14,
       "layer": "internal",
-      "labelAnchor": {
-        "x": 184,
-        "y": 290
-      },
       "boundingBox": {
-        "x": 129.4,
-        "y": 203.0,
-        "width": 109.2,
-        "height": 174.0
+        "x": 108,
+        "y": 178,
+        "width": 124,
+        "height": 218
       },
-      "transform": null
-    },
-    {
-      "id": "pelvis_renalis_right_organs_kidney_section",
-      "structureId": "pelvis_renalis",
-      "side": "right",
-      "kind": "filled_region",
-      "svgPath": "M 190.0 294.0 C 190.0 268.6 208.8 248.0 232.0 248.0 C 255.2 248.0 274.0 268.6 274.0 294.0 C 274.0 319.4 255.2 340.0 232.0 340.0 C 208.8 340.0 190.0 319.4 190.0 294.0 Z",
-      "fillHex": "#E5CE9A",
-      "strokeHex": "#917B49",
-      "strokeWidth": 1.45,
+      "labelAnchor": {
+        "x": 154,
+        "y": 282
+      },
+      "hitPriority": 16,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 16,
-      "layer": "internal",
-      "labelAnchor": {
-        "x": 232,
-        "y": 294
-      },
-      "boundingBox": {
-        "x": 190,
-        "y": 248,
-        "width": 84,
-        "height": 92
-      },
       "transform": null
     },
     {
@@ -131,24 +149,53 @@
       "structureId": "ureter",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 248.5 334.0 L 255.5 334.0 Q 262.0 334.0 262.0 340.5 L 262.0 483.5 Q 262.0 490.0 255.5 490.0 L 248.5 490.0 Q 242.0 490.0 242.0 483.5 L 242.0 340.5 Q 242.0 334.0 248.5 334.0 Z",
-      "fillHex": "#D9C086",
-      "strokeHex": "#877140",
-      "strokeWidth": 1.45,
+      "svgPath": "M 255.0 304.0 Q 256.0 294.0 266.0 299.0 Q 276.0 304.0 280.0 324.0 Q 284.0 344.0 283.0 378.0 Q 282.0 412.0 281.0 446.0 Q 280.0 480.0 272.0 480.0 Q 264.0 480.0 264.0 446.0 Q 264.0 412.0 265.0 379.0 Q 266.0 346.0 260.0 330.0 Q 254.0 314.0 255.0 304.0 Z",
+      "fillHex": "#DEC588",
+      "strokeHex": "#87703D",
+      "strokeWidth": 1.3,
+      "opacity": 0.94,
+      "zIndex": 15,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 254,
+        "y": 294,
+        "width": 30,
+        "height": 186
+      },
+      "labelAnchor": {
+        "x": 274,
+        "y": 404
+      },
+      "hitPriority": 18,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 18,
+      "transform": null
+    },
+    {
+      "id": "pelvis_renalis_right_organs_kidney_section",
+      "structureId": "pelvis_renalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 197.0 266.0 Q 194.0 246.0 206.0 248.0 Q 218.0 250.0 232.0 258.0 Q 246.0 266.0 260.0 280.0 Q 274.0 294.0 274.0 306.0 Q 274.0 318.0 258.0 316.0 Q 242.0 314.0 228.0 319.0 Q 214.0 324.0 203.0 321.0 Q 192.0 318.0 196.0 302.0 Q 200.0 286.0 197.0 266.0 Z M 220.5 285.3 L 214.4 223.7 Q 206.2 219.8 199.5 225.9 L 211.5 286.7 Z M 219.9 283.7 L 186.3 221.3 Q 177.3 220.8 173.4 229.0 L 212.1 288.3 Z M 218.8 282.4 L 163.1 235.4 Q 154.5 238.3 153.9 247.3 L 213.2 289.6 Z M 217.0 281.6 L 154.5 264.9 Q 148.0 271.1 151.2 279.5 L 215.0 290.4 Z M 214.7 281.7 L 151.7 297.9 Q 149.1 306.5 156.1 312.2 L 217.3 290.3 Z M 212.8 282.8 L 160.0 332.4 Q 161.8 341.2 170.7 342.9 L 219.2 289.2 Z M 211.8 284.5 L 186.8 345.9 Q 192.2 353.2 200.9 351.0 L 220.2 287.5 Z",
+      "fillHex": "#E7D19A",
+      "strokeHex": "#8F7744",
+      "strokeWidth": 1.2,
+      "opacity": 0.94,
+      "zIndex": 16,
       "layer": "internal",
-      "labelAnchor": {
-        "x": 252,
-        "y": 412
-      },
       "boundingBox": {
-        "x": 242.0,
-        "y": 334.0,
-        "width": 20,
-        "height": 156
+        "x": 154,
+        "y": 210,
+        "width": 122,
+        "height": 160
       },
+      "labelAnchor": {
+        "x": 222,
+        "y": 288
+      },
+      "hitPriority": 18,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
       "transform": null
     },
     {
@@ -156,24 +203,26 @@
       "structureId": "glandula_suprarenalis",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 196.0 116.0 Q 216.4 137.6 230.0 152.0 Q 196.0 146.6 162.0 152.0 Q 175.6 137.6 196.0 116.0 Z",
-      "fillHex": "#E3B652",
-      "strokeHex": "#8C6921",
-      "strokeWidth": 1.45,
+      "svgPath": "M 149.0 157.0 Q 134.0 160.0 151.0 143.0 Q 168.0 126.0 180.0 116.0 Q 192.0 106.0 208.0 120.0 Q 224.0 134.0 233.0 147.0 Q 242.0 160.0 224.0 156.0 Q 206.0 152.0 185.0 153.0 Q 164.0 154.0 149.0 157.0 Z",
+      "fillHex": "#E8BA54",
+      "strokeHex": "#8F6A1E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 18,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 134,
+        "y": 106,
+        "width": 108,
+        "height": 54
+      },
+      "labelAnchor": {
+        "x": 188,
+        "y": 138
+      },
+      "hitPriority": 20,
       "hitWidth": 0.0,
       "fillRule": "non_zero",
-      "zIndex": 20,
-      "layer": "internal",
-      "labelAnchor": {
-        "x": 196,
-        "y": 134
-      },
-      "boundingBox": {
-        "x": 162.0,
-        "y": 116.0,
-        "width": 68,
-        "height": 36
-      },
       "transform": null
     }
   ]

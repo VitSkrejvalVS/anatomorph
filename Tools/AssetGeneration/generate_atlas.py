@@ -54,6 +54,14 @@ from mikrosvet_vector_geometry import (
     mikrosvet_context_paths,
 )
 from muscle_heads_data import MUSCLE_HEADS_BY_ID
+from muscles_atlas_geometry import MUSCLE_CUSTOM_PLATE_IDS, build_muscle_plate_data
+from organs_atlas_geometry import ORGANS_CUSTOM_PLATE_IDS, build_organ_plate_data
+from skeleton_atlas_geometry import (
+    SKELETON_CUSTOM_PLATE_IDS,
+    build_skeleton_plate_data,
+    refine_whole_body_skeleton_element,
+    skeleton_whole_body_overlays,
+)
 from vector_geometry import (
     PLATE_DEFINITIONS,
     PLATE_MAP,
@@ -125,19 +133,29 @@ def main() -> None:
     plate_elements: Dict[str, List[Dict]] = {p[0]: [] for p in ALL_PLATE_DEFINITIONS}
     plate_z_counter: Dict[str, int] = {p[0]: 10 for p in ALL_PLATE_DEFINITIONS}
 
-    # Pre-build all 6 anatomical Heart Detail views + upgraded arteries_coronary
-    heart_context_paths: Dict[str, List[Dict]] = {}
-    heart_reps_by_struct: Dict[str, Dict[str, List[str]]] = {}
-    for hpid in sorted(HEART_CUSTOM_PLATE_IDS):
-        hctx, hels = build_heart_plate_data(hpid)
-        heart_context_paths[hpid] = hctx
-        plate_elements[hpid].extend(hels)
-        for el in hels:
-            heart_reps_by_struct.setdefault(el["structureId"], {}).setdefault(hpid, []).append(el["id"])
+    # Pre-build all custom high-detail anatomical plates (Heart 6 + Coronary, Skeleton 6, Muscles 5, Organs 5)
+    custom_plate_builders = {}
+    for hpid in HEART_CUSTOM_PLATE_IDS:
+        custom_plate_builders[hpid] = build_heart_plate_data
+    for spid in SKELETON_CUSTOM_PLATE_IDS:
+        custom_plate_builders[spid] = build_skeleton_plate_data
+    for mpid in MUSCLE_CUSTOM_PLATE_IDS:
+        custom_plate_builders[mpid] = build_muscle_plate_data
+    for opid in ORGANS_CUSTOM_PLATE_IDS:
+        custom_plate_builders[opid] = build_organ_plate_data
+
+    custom_context_paths: Dict[str, List[Dict]] = {}
+    custom_reps_by_struct: Dict[str, Dict[str, List[str]]] = {}
+    for cpid in sorted(custom_plate_builders):
+        cctx, cels = custom_plate_builders[cpid](cpid)
+        custom_context_paths[cpid] = cctx
+        plate_elements[cpid].extend(cels)
+        for el in cels:
+            custom_reps_by_struct.setdefault(el["structureId"], {}).setdefault(cpid, []).append(el["id"])
 
     catalog_structures: List[Dict] = []
 
-    # 1. Existing Anatomie structures + upgraded Heart Detail structures
+    # 1. Existing Anatomie structures + upgraded Heart/Skeleton/Muscle/Organ Detail structures
     for row in ALL_ANATOMY_RAW:
         (
             sid, modules, regions, cs_name, la_name, en_name,
@@ -150,7 +168,7 @@ def main() -> None:
 
         representations: List[Dict] = []
         for plate_id, layer, kind, coords_spec in plates_spec:
-            if plate_id in HEART_CUSTOM_PLATE_IDS:
+            if plate_id in custom_plate_builders:
                 continue
             plate_def = ALL_PLATE_MAP[plate_id]
             module_id = plate_def[2]
@@ -160,28 +178,31 @@ def main() -> None:
             plate_z_counter[plate_id] += 2
             z_idx = max(1, base_z - 100) if is_container else base_z
 
-            created = build_elements_for_spec(
-                structure_id=sid,
-                plate_id=plate_id,
-                layer=layer,
-                kind=kind,
-                spec=coords_spec,
-                laterality=laterality,
-                z_index=z_idx,
-                module_id=module_id,
-                perspective=perspective,
-            )
+            created = [
+                refine_whole_body_skeleton_element(plate_id, el)
+                for el in build_elements_for_spec(
+                    structure_id=sid,
+                    plate_id=plate_id,
+                    layer=layer,
+                    kind=kind,
+                    spec=coords_spec,
+                    laterality=laterality,
+                    z_index=z_idx,
+                    module_id=module_id,
+                    perspective=perspective,
+                )
+            ]
             plate_elements[plate_id].extend(created)
             representations.append({
                 "illustrationId": plate_id,
                 "pathIds": [el["id"] for el in created],
             })
 
-        # Attach high-detail Heart Detail representations
-        if sid in heart_reps_by_struct:
-            for hpid, path_ids in heart_reps_by_struct[sid].items():
+        # Attach high-detail custom plate representations
+        if sid in custom_reps_by_struct:
+            for cpid, path_ids in custom_reps_by_struct[sid].items():
                 representations.append({
-                    "illustrationId": hpid,
+                    "illustrationId": cpid,
                     "pathIds": path_ids,
                 })
 
@@ -343,12 +364,12 @@ def main() -> None:
         folder_path.mkdir(parents=True, exist_ok=True)
         elements = sorted(plate_elements[plate_id], key=lambda e: e["zIndex"])
         is_micro = plate_id in MIKROSVET_PLATE_IDS
-        if plate_id in heart_context_paths:
-            ctx_paths = heart_context_paths[plate_id]
+        if plate_id in custom_context_paths:
+            ctx_paths = custom_context_paths[plate_id]
         elif is_micro:
             ctx_paths = mikrosvet_context_paths(plate_id, vb)
         else:
-            ctx_paths = context_paths_for_plate(plate_id, region_id, perspective, vb)
+            ctx_paths = context_paths_for_plate(plate_id, region_id, perspective, vb) + skeleton_whole_body_overlays(plate_id)
         present_layers = list(dict.fromkeys([default_layer] + avail_layers + [e["layer"] for e in elements]))
 
         plate_doc = {

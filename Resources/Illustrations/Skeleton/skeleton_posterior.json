@@ -23,6 +23,15 @@
       "strokeHex": "#64748B",
       "strokeWidth": 1.5,
       "opacity": 0.13
+    },
+    {
+      "id": "ctx_skel_post_relief",
+      "svgPath": "M 200 30 L 200 66 M 200 66 L 172 90 M 200 66 L 228 90 M 176 96 Q 200 90 224 96 M 197 138 L 203 138 M 197 149 L 203 149 M 197 160 L 203 160 M 197 171 L 203 171 M 197 182 L 203 182 M 197 193 L 203 193 M 197 204 L 203 204 M 197 215 L 203 215 M 197 226 L 203 226 M 197 237 L 203 237 M 197 248 L 203 248 M 197 259 L 203 259 M 197 270 L 203 270 M 197 281 L 203 281 M 197 292 L 203 292 M 197 303 L 203 303 M 197 314 L 203 314 M 197 325 L 203 325 M 197 336 L 203 336 M 197 347 L 203 347 M 197 358 L 203 358",
+      "fillHex": null,
+      "strokeHex": "#8B795E",
+      "strokeWidth": 1.1,
+      "opacity": 0.78,
+      "aboveElements": true
     }
   ],
   "elements": [
@@ -56,8 +65,8 @@
       "structureId": "os_occipitale",
       "side": "midline",
       "kind": "filled_region",
-      "svgPath": "M 174.0 82.0 C 174.0 73.2 185.6 66.0 200.0 66.0 C 214.4 66.0 226.0 73.2 226.0 82.0 C 226.0 90.8 214.4 98.0 200.0 98.0 C 185.6 98.0 174.0 90.8 174.0 82.0 Z",
-      "fillHex": "#EAE2CE",
+      "svgPath": "M 186.0 70.0 Q 200.0 64.0 214.0 70.0 Q 228.0 76.0 230.0 87.0 Q 232.0 98.0 225.0 106.0 Q 218.0 114.0 209.0 116.0 Q 200.0 118.0 191.0 116.0 Q 182.0 114.0 175.0 106.0 Q 168.0 98.0 170.0 87.0 Q 172.0 76.0 186.0 70.0 Z",
+      "fillHex": "#E6DCC6",
       "strokeHex": "#7E6F54",
       "strokeWidth": 1.45,
       "hitWidth": 0.0,
@@ -65,14 +74,14 @@
       "zIndex": 1,
       "layer": "superficial",
       "labelAnchor": {
-        "x": 200,
-        "y": 82
+        "x": 200.0,
+        "y": 94.8
       },
       "boundingBox": {
-        "x": 174,
-        "y": 66,
-        "width": 52,
-        "height": 32
+        "x": 168,
+        "y": 64,
+        "width": 64,
+        "height": 54
       },
       "transform": null
     },
@@ -631,8 +640,8 @@
       "structureId": "os_parietale",
       "side": "left",
       "kind": "filled_region",
-      "svgPath": "M 170.0 56.0 C 170.0 48.3 176.3 42.0 184.0 42.0 C 191.7 42.0 198.0 48.3 198.0 56.0 C 198.0 63.7 191.7 70.0 184.0 70.0 C 176.3 70.0 170.0 63.7 170.0 56.0 Z",
-      "fillHex": "#EAE2CE",
+      "svgPath": "M 199.0 47.0 Q 199.0 30.0 186.5 32.0 Q 174.0 34.0 168.0 44.0 Q 162.0 54.0 163.0 65.0 Q 164.0 76.0 175.0 74.0 Q 186.0 72.0 192.5 68.0 Q 199.0 64.0 199.0 47.0 Z",
+      "fillHex": "#F2ECDC",
       "strokeHex": "#7E6F54",
       "strokeWidth": 1.45,
       "hitWidth": 0.0,
@@ -640,14 +649,14 @@
       "zIndex": 12,
       "layer": "superficial",
       "labelAnchor": {
-        "x": 184.0,
-        "y": 56
+        "x": 180.7,
+        "y": 55.0
       },
       "boundingBox": {
-        "x": 170.0,
-        "y": 42,
-        "width": 28,
-        "height": 28
+        "x": 162,
+        "y": 30,
+        "width": 37,
+        "height": 46
       },
       "transform": null
     },
@@ -656,8 +665,8 @@
       "structureId": "os_parietale",
       "side": "right",
       "kind": "filled_region",
-      "svgPath": "M 202.0 56.0 C 202.0 48.3 208.3 42.0 216.0 42.0 C 223.7 42.0 230.0 48.3 230.0 56.0 C 230.0 63.7 223.7 70.0 216.0 70.0 C 208.3 70.0 202.0 63.7 202.0 56.0 Z",
-      "fillHex": "#EAE2CE",
+      "svgPath": "M 201.0 47.0 Q 201.0 30.0 213.5 32.0 Q 226.0 34.0 232.0 44.0 Q 238.0 54.0 237.0 65.0 Q 236.0 76.0 225.0 74.0 Q 214.0 72.0 207.5 68.0 Q 201.0 64.0 201.0 47.0 Z",
+      "fillHex": "#F2ECDC",
       "strokeHex": "#7E6F54",
       "strokeWidth": 1.45,
       "hitWidth": 0.0,
@@ -665,14 +674,14 @@
       "zIndex": 12,
       "layer": "superficial",
       "labelAnchor": {
-        "x": 216.0,
-        "y": 56
+        "x": 219.3,
+        "y": 55.0
       },
       "boundingBox": {
-        "x": 202.0,
-        "y": 42,
-        "width": 28,
-        "height": 28
+        "x": 201.0,
+        "y": 30,
+        "width": 37.0,
+        "height": 46
       },
       "transform": null
     },

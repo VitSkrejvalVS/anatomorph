@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-11-29T12:10:01Z",
+  "generatedAt": "2026-11-29T12:43:52Z",
   "references": [
     {
       "id": "terminologia_anatomica",
@@ -196,6 +196,12 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "skeleton_anterior",
+          "pathIds": [
+            "os_frontale_midline_skeleton_anterior"
+          ]
+        },
+        {
           "illustrationId": "skeleton_skull_anterior",
           "pathIds": [
             "os_frontale_midline_skeleton_skull_anterior"
@@ -205,12 +211,6 @@
           "illustrationId": "skeleton_skull_lateral",
           "pathIds": [
             "os_frontale_midline_skeleton_skull_lateral"
-          ]
-        },
-        {
-          "illustrationId": "skeleton_anterior",
-          "pathIds": [
-            "os_frontale_midline_skeleton_anterior"
           ]
         }
       ],
@@ -260,6 +260,13 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "skeleton_posterior",
+          "pathIds": [
+            "os_parietale_left_skeleton_posterior",
+            "os_parietale_right_skeleton_posterior"
+          ]
+        },
+        {
           "illustrationId": "skeleton_skull_anterior",
           "pathIds": [
             "os_parietale_right_skeleton_skull_anterior",
@@ -270,13 +277,6 @@
           "illustrationId": "skeleton_skull_lateral",
           "pathIds": [
             "os_parietale_left_skeleton_skull_lateral"
-          ]
-        },
-        {
-          "illustrationId": "skeleton_posterior",
-          "pathIds": [
-            "os_parietale_left_skeleton_posterior",
-            "os_parietale_right_skeleton_posterior"
           ]
         }
       ],
@@ -328,15 +328,15 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_skull_lateral",
-          "pathIds": [
-            "os_occipitale_midline_skeleton_skull_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_posterior",
           "pathIds": [
             "os_occipitale_midline_skeleton_posterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_skull_lateral",
+          "pathIds": [
+            "os_occipitale_midline_skeleton_skull_lateral"
           ]
         }
       ],
@@ -388,16 +388,16 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_skull_lateral",
-          "pathIds": [
-            "os_temporale_left_skeleton_skull_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_skull_anterior",
           "pathIds": [
             "os_temporale_right_skeleton_skull_anterior",
             "os_temporale_left_skeleton_skull_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_skull_lateral",
+          "pathIds": [
+            "os_temporale_left_skeleton_skull_lateral"
           ]
         }
       ],
@@ -449,16 +449,16 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_skull_lateral",
-          "pathIds": [
-            "os_sphenoidale_midline_skeleton_skull_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_skull_anterior",
           "pathIds": [
             "os_sphenoidale_right_skeleton_skull_anterior",
             "os_sphenoidale_left_skeleton_skull_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_skull_lateral",
+          "pathIds": [
+            "os_sphenoidale_midline_skeleton_skull_lateral"
           ]
         }
       ],
@@ -626,6 +626,12 @@
       ],
       "representations": [
         {
+          "illustrationId": "skeleton_anterior",
+          "pathIds": [
+            "mandibula_midline_skeleton_anterior"
+          ]
+        },
+        {
           "illustrationId": "skeleton_skull_anterior",
           "pathIds": [
             "mandibula_midline_skeleton_skull_anterior"
@@ -635,12 +641,6 @@
           "illustrationId": "skeleton_skull_lateral",
           "pathIds": [
             "mandibula_midline_skeleton_skull_lateral"
-          ]
-        },
-        {
-          "illustrationId": "skeleton_anterior",
-          "pathIds": [
-            "mandibula_midline_skeleton_anterior"
           ]
         }
       ],
@@ -1027,15 +1027,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "skeleton_skull_lateral",
-          "pathIds": [
-            "os_hyoideum_midline_skeleton_skull_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "os_hyoideum_midline_skeleton_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_skull_lateral",
+          "pathIds": [
+            "os_hyoideum_midline_skeleton_skull_lateral"
           ]
         }
       ],
@@ -1495,12 +1495,6 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_spine_lateral",
-          "pathIds": [
-            "vertebrae_cervicales_midline_skeleton_spine_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "vertebrae_cervicales_midline_skeleton_anterior"
@@ -1510,6 +1504,12 @@
           "illustrationId": "skeleton_posterior",
           "pathIds": [
             "vertebrae_cervicales_midline_skeleton_posterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_spine_lateral",
+          "pathIds": [
+            "vertebrae_cervicales_midline_skeleton_spine_lateral"
           ]
         }
       ],
@@ -1625,15 +1625,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "skeleton_spine_lateral",
-          "pathIds": [
-            "vertebrae_thoracicae_midline_skeleton_spine_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_posterior",
           "pathIds": [
             "vertebrae_thoracicae_midline_skeleton_posterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_spine_lateral",
+          "pathIds": [
+            "vertebrae_thoracicae_midline_skeleton_spine_lateral"
           ]
         }
       ],
@@ -1689,12 +1689,6 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "skeleton_spine_lateral",
-          "pathIds": [
-            "vertebrae_lumbales_midline_skeleton_spine_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "vertebrae_lumbales_midline_skeleton_anterior"
@@ -1704,6 +1698,12 @@
           "illustrationId": "skeleton_posterior",
           "pathIds": [
             "vertebrae_lumbales_midline_skeleton_posterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_spine_lateral",
+          "pathIds": [
+            "vertebrae_lumbales_midline_skeleton_spine_lateral"
           ]
         }
       ],
@@ -1811,18 +1811,6 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_pelvis_anterior",
-          "pathIds": [
-            "os_sacrum_midline_skeleton_pelvis_anterior"
-          ]
-        },
-        {
-          "illustrationId": "skeleton_spine_lateral",
-          "pathIds": [
-            "os_sacrum_midline_skeleton_spine_lateral"
-          ]
-        },
-        {
           "illustrationId": "skeleton_posterior",
           "pathIds": [
             "os_sacrum_midline_skeleton_posterior"
@@ -1832,6 +1820,18 @@
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "os_sacrum_midline_skeleton_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_pelvis_anterior",
+          "pathIds": [
+            "os_sacrum_midline_skeleton_pelvis_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_spine_lateral",
+          "pathIds": [
+            "os_sacrum_midline_skeleton_spine_lateral"
           ]
         }
       ],
@@ -1884,6 +1884,12 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "skeleton_posterior",
+          "pathIds": [
+            "os_coccygis_midline_skeleton_posterior"
+          ]
+        },
+        {
           "illustrationId": "skeleton_pelvis_anterior",
           "pathIds": [
             "os_coccygis_midline_skeleton_pelvis_anterior"
@@ -1893,12 +1899,6 @@
           "illustrationId": "skeleton_spine_lateral",
           "pathIds": [
             "os_coccygis_midline_skeleton_spine_lateral"
-          ]
-        },
-        {
-          "illustrationId": "skeleton_posterior",
-          "pathIds": [
-            "os_coccygis_midline_skeleton_posterior"
           ]
         }
       ],
@@ -3551,16 +3551,16 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_hand_anterior",
-          "pathIds": [
-            "ossa_metacarpi_right_skeleton_hand_anterior"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "ossa_metacarpi_right_skeleton_anterior",
             "ossa_metacarpi_left_skeleton_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_hand_anterior",
+          "pathIds": [
+            "ossa_metacarpi_right_skeleton_hand_anterior"
           ]
         }
       ],
@@ -3671,16 +3671,16 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_hand_anterior",
-          "pathIds": [
-            "phalanges_manus_right_skeleton_hand_anterior"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "phalanges_manus_right_skeleton_anterior",
             "phalanges_manus_left_skeleton_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_hand_anterior",
+          "pathIds": [
+            "phalanges_manus_right_skeleton_hand_anterior"
           ]
         }
       ],
@@ -5139,16 +5139,16 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_foot_superior",
-          "pathIds": [
-            "calcaneus_right_skeleton_foot_superior"
-          ]
-        },
-        {
           "illustrationId": "skeleton_posterior",
           "pathIds": [
             "calcaneus_left_skeleton_posterior",
             "calcaneus_right_skeleton_posterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_foot_superior",
+          "pathIds": [
+            "calcaneus_right_skeleton_foot_superior"
           ]
         }
       ],
@@ -5521,16 +5521,16 @@
       ],
       "representations": [
         {
-          "illustrationId": "skeleton_foot_superior",
-          "pathIds": [
-            "ossa_metatarsi_right_skeleton_foot_superior"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "ossa_metatarsi_right_skeleton_anterior",
             "ossa_metatarsi_left_skeleton_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_foot_superior",
+          "pathIds": [
+            "ossa_metatarsi_right_skeleton_foot_superior"
           ]
         }
       ],
@@ -5585,16 +5585,16 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "skeleton_foot_superior",
-          "pathIds": [
-            "phalanges_pedis_right_skeleton_foot_superior"
-          ]
-        },
-        {
           "illustrationId": "skeleton_anterior",
           "pathIds": [
             "phalanges_pedis_right_skeleton_anterior",
             "phalanges_pedis_left_skeleton_anterior"
+          ]
+        },
+        {
+          "illustrationId": "skeleton_foot_superior",
+          "pathIds": [
+            "phalanges_pedis_right_skeleton_foot_superior"
           ]
         }
       ],
@@ -6670,15 +6670,15 @@
       ],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "cor_midline_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "cor_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "cor_midline_organs_anterior_male"
           ]
         },
         {
@@ -7149,15 +7149,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "pulmo_dexter_right_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "pulmo_dexter_right_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "pulmo_dexter_right_organs_anterior_male"
           ]
         },
         {
@@ -7219,15 +7219,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "pulmo_sinister_left_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "pulmo_sinister_left_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "pulmo_sinister_left_organs_anterior_male"
           ]
         },
         {
@@ -7286,15 +7286,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "trachea_midline_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "trachea_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "trachea_midline_organs_anterior_male"
           ]
         }
       ],
@@ -7346,15 +7346,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "larynx_midline_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "larynx_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "larynx_midline_organs_anterior_male"
           ]
         }
       ],
@@ -7410,17 +7410,17 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "bronchi_right_organs_anterior_male",
-            "bronchi_left_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "bronchi_right_organs_anterior_female",
             "bronchi_left_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "bronchi_right_organs_anterior_male",
+            "bronchi_left_organs_anterior_male"
           ]
         }
       ],
@@ -7474,9 +7474,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
+          "illustrationId": "muscles_anterior_deep",
           "pathIds": [
-            "diaphragma_midline_organs_anterior_male"
+            "diaphragma_midline_muscles_anterior_deep"
           ]
         },
         {
@@ -7486,9 +7486,9 @@
           ]
         },
         {
-          "illustrationId": "muscles_anterior_deep",
+          "illustrationId": "organs_anterior_male",
           "pathIds": [
-            "diaphragma_midline_muscles_anterior_deep"
+            "diaphragma_midline_organs_anterior_male"
           ]
         }
       ],
@@ -7671,15 +7671,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "hepar_right_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "hepar_right_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "hepar_right_organs_anterior_male"
           ]
         },
         {
@@ -7797,15 +7797,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "gaster_left_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "gaster_left_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "gaster_left_organs_anterior_male"
           ]
         },
         {
@@ -7972,9 +7972,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_digestive_section",
+          "illustrationId": "organs_anterior_female",
           "pathIds": [
-            "jejunum_midline_organs_digestive_section"
+            "jejunum_midline_organs_anterior_female"
           ]
         },
         {
@@ -7984,9 +7984,9 @@
           ]
         },
         {
-          "illustrationId": "organs_anterior_female",
+          "illustrationId": "organs_digestive_section",
           "pathIds": [
-            "jejunum_midline_organs_anterior_female"
+            "jejunum_midline_organs_digestive_section"
           ]
         }
       ],
@@ -8035,9 +8035,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_digestive_section",
+          "illustrationId": "organs_anterior_female",
           "pathIds": [
-            "ileum_midline_organs_digestive_section"
+            "ileum_midline_organs_anterior_female"
           ]
         },
         {
@@ -8047,9 +8047,9 @@
           ]
         },
         {
-          "illustrationId": "organs_anterior_female",
+          "illustrationId": "organs_digestive_section",
           "pathIds": [
-            "ileum_midline_organs_anterior_female"
+            "ileum_midline_organs_digestive_section"
           ]
         }
       ],
@@ -8160,15 +8160,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_digestive_section",
-          "pathIds": [
-            "appendix_vermiformis_right_organs_digestive_section"
-          ]
-        },
-        {
           "illustrationId": "lymphatic_anterior",
           "pathIds": [
             "appendix_vermiformis_right_lymphatic_anterior"
+          ]
+        },
+        {
+          "illustrationId": "organs_digestive_section",
+          "pathIds": [
+            "appendix_vermiformis_right_organs_digestive_section"
           ]
         }
       ],
@@ -8217,9 +8217,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_digestive_section",
+          "illustrationId": "organs_anterior_female",
           "pathIds": [
-            "colon_ascendens_right_organs_digestive_section"
+            "colon_ascendens_right_organs_anterior_female"
           ]
         },
         {
@@ -8229,9 +8229,9 @@
           ]
         },
         {
-          "illustrationId": "organs_anterior_female",
+          "illustrationId": "organs_digestive_section",
           "pathIds": [
-            "colon_ascendens_right_organs_anterior_female"
+            "colon_ascendens_right_organs_digestive_section"
           ]
         }
       ],
@@ -8280,9 +8280,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_digestive_section",
+          "illustrationId": "organs_anterior_female",
           "pathIds": [
-            "colon_transversum_midline_organs_digestive_section"
+            "colon_transversum_midline_organs_anterior_female"
           ]
         },
         {
@@ -8292,9 +8292,9 @@
           ]
         },
         {
-          "illustrationId": "organs_anterior_female",
+          "illustrationId": "organs_digestive_section",
           "pathIds": [
-            "colon_transversum_midline_organs_anterior_female"
+            "colon_transversum_midline_organs_digestive_section"
           ]
         }
       ],
@@ -8343,9 +8343,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_digestive_section",
+          "illustrationId": "organs_anterior_female",
           "pathIds": [
-            "colon_descendens_left_organs_digestive_section"
+            "colon_descendens_left_organs_anterior_female"
           ]
         },
         {
@@ -8355,9 +8355,9 @@
           ]
         },
         {
-          "illustrationId": "organs_anterior_female",
+          "illustrationId": "organs_digestive_section",
           "pathIds": [
-            "colon_descendens_left_organs_anterior_female"
+            "colon_descendens_left_organs_digestive_section"
           ]
         }
       ],
@@ -8521,9 +8521,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
+          "illustrationId": "lymphatic_anterior",
           "pathIds": [
-            "splen_left_organs_anterior_male"
+            "splen_left_lymphatic_anterior"
           ]
         },
         {
@@ -8533,15 +8533,15 @@
           ]
         },
         {
-          "illustrationId": "organs_posterior",
+          "illustrationId": "organs_anterior_male",
           "pathIds": [
-            "splen_left_organs_posterior"
+            "splen_left_organs_anterior_male"
           ]
         },
         {
-          "illustrationId": "lymphatic_anterior",
+          "illustrationId": "organs_posterior",
           "pathIds": [
-            "splen_left_lymphatic_anterior"
+            "splen_left_organs_posterior"
           ]
         }
       ],
@@ -8601,16 +8601,16 @@
       ],
       "representations": [
         {
+          "illustrationId": "organs_kidney_section",
+          "pathIds": [
+            "ren_right_organs_kidney_section"
+          ]
+        },
+        {
           "illustrationId": "organs_posterior",
           "pathIds": [
             "ren_left_organs_posterior",
             "ren_right_organs_posterior"
-          ]
-        },
-        {
-          "illustrationId": "organs_kidney_section",
-          "pathIds": [
-            "ren_right_organs_kidney_section"
           ]
         }
       ],
@@ -8817,16 +8817,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "organs_kidney_section",
+          "pathIds": [
+            "ureter_right_organs_kidney_section"
+          ]
+        },
+        {
           "illustrationId": "organs_posterior",
           "pathIds": [
             "ureter_left_organs_posterior",
             "ureter_right_organs_posterior"
-          ]
-        },
-        {
-          "illustrationId": "organs_kidney_section",
-          "pathIds": [
-            "ureter_right_organs_kidney_section"
           ]
         }
       ],
@@ -8878,15 +8878,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "vesica_urinaria_midline_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "vesica_urinaria_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "vesica_urinaria_midline_organs_anterior_male"
           ]
         }
       ],
@@ -8936,16 +8936,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "organs_kidney_section",
+          "pathIds": [
+            "glandula_suprarenalis_right_organs_kidney_section"
+          ]
+        },
+        {
           "illustrationId": "organs_posterior",
           "pathIds": [
             "glandula_suprarenalis_left_organs_posterior",
             "glandula_suprarenalis_right_organs_posterior"
-          ]
-        },
-        {
-          "illustrationId": "organs_kidney_section",
-          "pathIds": [
-            "glandula_suprarenalis_right_organs_kidney_section"
           ]
         }
       ],
@@ -8996,15 +8996,15 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "glandula_thyroidea_midline_organs_anterior_male"
-          ]
-        },
-        {
           "illustrationId": "organs_anterior_female",
           "pathIds": [
             "glandula_thyroidea_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "glandula_thyroidea_midline_organs_anterior_male"
           ]
         }
       ],
@@ -9054,18 +9054,6 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "organs_anterior_male",
-          "pathIds": [
-            "thymus_midline_organs_anterior_male"
-          ]
-        },
-        {
-          "illustrationId": "organs_anterior_female",
-          "pathIds": [
-            "thymus_midline_organs_anterior_female"
-          ]
-        },
-        {
           "illustrationId": "lymphatic_anterior",
           "pathIds": [
             "thymus_midline_lymphatic_anterior"
@@ -9075,6 +9063,18 @@
           "illustrationId": "lymphatic_thorax_detail",
           "pathIds": [
             "thymus_midline_lymphatic_thorax_detail"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_female",
+          "pathIds": [
+            "thymus_midline_organs_anterior_female"
+          ]
+        },
+        {
+          "illustrationId": "organs_anterior_male",
+          "pathIds": [
+            "thymus_midline_organs_anterior_male"
           ]
         }
       ],
@@ -18492,17 +18492,17 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "muscles_posterior_superficial",
-          "pathIds": [
-            "m_trapezius_left_muscles_posterior_superficial",
-            "m_trapezius_right_muscles_posterior_superficial"
-          ]
-        },
-        {
           "illustrationId": "muscles_anterior_superficial",
           "pathIds": [
             "m_trapezius_right_muscles_anterior_superficial",
             "m_trapezius_left_muscles_anterior_superficial"
+          ]
+        },
+        {
+          "illustrationId": "muscles_posterior_superficial",
+          "pathIds": [
+            "m_trapezius_left_muscles_posterior_superficial",
+            "m_trapezius_right_muscles_posterior_superficial"
           ]
         }
       ],
@@ -18575,16 +18575,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "m_latissimus_dorsi_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "m_latissimus_dorsi_left_muscles_posterior_superficial",
             "m_latissimus_dorsi_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "m_latissimus_dorsi_left_muscles_lateral"
           ]
         }
       ],
@@ -18990,17 +18990,17 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "muscles_posterior_superficial",
-          "pathIds": [
-            "m_infraspinatus_left_muscles_posterior_superficial",
-            "m_infraspinatus_right_muscles_posterior_superficial"
-          ]
-        },
-        {
           "illustrationId": "muscles_posterior_deep",
           "pathIds": [
             "m_infraspinatus_left_muscles_posterior_deep",
             "m_infraspinatus_right_muscles_posterior_deep"
+          ]
+        },
+        {
+          "illustrationId": "muscles_posterior_superficial",
+          "pathIds": [
+            "m_infraspinatus_left_muscles_posterior_superficial",
+            "m_infraspinatus_right_muscles_posterior_superficial"
           ]
         }
       ],
@@ -19113,16 +19113,16 @@
           ]
         },
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "m_deltoideus_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "m_deltoideus_left_muscles_posterior_superficial",
             "m_deltoideus_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "m_deltoideus_left_muscles_lateral"
           ]
         }
       ],
@@ -19483,16 +19483,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "m_triceps_brachii_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "m_triceps_brachii_left_muscles_posterior_superficial",
             "m_triceps_brachii_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "m_triceps_brachii_left_muscles_lateral"
           ]
         }
       ],
@@ -20266,16 +20266,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "m_gluteus_maximus_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "m_gluteus_maximus_left_muscles_posterior_superficial",
             "m_gluteus_maximus_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "m_gluteus_maximus_left_muscles_lateral"
           ]
         }
       ],
@@ -20326,10 +20326,9 @@
       "childStructureIds": [],
       "representations": [
         {
-          "illustrationId": "muscles_posterior_superficial",
+          "illustrationId": "muscles_lateral",
           "pathIds": [
-            "m_gluteus_medius_left_muscles_posterior_superficial",
-            "m_gluteus_medius_right_muscles_posterior_superficial"
+            "m_gluteus_medius_left_muscles_lateral"
           ]
         },
         {
@@ -20340,9 +20339,10 @@
           ]
         },
         {
-          "illustrationId": "muscles_lateral",
+          "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
-            "m_gluteus_medius_left_muscles_lateral"
+            "m_gluteus_medius_left_muscles_posterior_superficial",
+            "m_gluteus_medius_right_muscles_posterior_superficial"
           ]
         }
       ],
@@ -21098,16 +21098,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "m_biceps_femoris_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "m_biceps_femoris_left_muscles_posterior_superficial",
             "m_biceps_femoris_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "m_biceps_femoris_left_muscles_lateral"
           ]
         }
       ],
@@ -21666,16 +21666,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "m_gastrocnemius_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "m_gastrocnemius_left_muscles_posterior_superficial",
             "m_gastrocnemius_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "m_gastrocnemius_left_muscles_lateral"
           ]
         }
       ],
@@ -21801,16 +21801,16 @@
       "childStructureIds": [],
       "representations": [
         {
+          "illustrationId": "muscles_lateral",
+          "pathIds": [
+            "tendo_calcaneus_left_muscles_lateral"
+          ]
+        },
+        {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [
             "tendo_calcaneus_left_muscles_posterior_superficial",
             "tendo_calcaneus_right_muscles_posterior_superficial"
-          ]
-        },
-        {
-          "illustrationId": "muscles_lateral",
-          "pathIds": [
-            "tendo_calcaneus_left_muscles_lateral"
           ]
         }
       ],
