@@ -1,0 +1,780 @@
+{
+  "id": "nerves_plexuses",
+  "titleCs": "Nervové pleteně",
+  "moduleId": "nerves",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "spine",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 600
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_frame_nerves_plexuses",
+      "svgPath": "M 138.4 30.0 L 261.6 30.0 Q 376.0 30.0 376.0 144.4 L 376.0 455.6 Q 376.0 570.0 261.6 570.0 L 138.4 570.0 Q 24.0 570.0 24.0 455.6 L 24.0 144.4 Q 24.0 30.0 138.4 30.0 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.07
+    }
+  ],
+  "elements": [
+    {
+      "id": "plexus_cervicalis_right_nerves_plexuses",
+      "structureId": "plexus_cervicalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 144.0 96.0 C 144.0 83.8 152.1 74.0 162.0 74.0 C 171.9 74.0 180.0 83.8 180.0 96.0 C 180.0 108.2 171.9 118.0 162.0 118.0 C 152.1 118.0 144.0 108.2 144.0 96.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 162.0,
+        "y": 96
+      },
+      "boundingBox": {
+        "x": 144.0,
+        "y": 74,
+        "width": 36,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_cervicalis_left_nerves_plexuses",
+      "structureId": "plexus_cervicalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 220.0 96.0 C 220.0 83.8 228.1 74.0 238.0 74.0 C 247.9 74.0 256.0 83.8 256.0 96.0 C 256.0 108.2 247.9 118.0 238.0 118.0 C 228.1 118.0 220.0 108.2 220.0 96.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 238.0,
+        "y": 96
+      },
+      "boundingBox": {
+        "x": 220.0,
+        "y": 74,
+        "width": 36,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "n_phrenicus_right_nerves_plexuses",
+      "structureId": "n_phrenicus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 166.0 114.0 Q 157.8 149.0 158.7 166.5 Q 159.6 184.0 157.8 199.0 L 156.0 214.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 159.6,
+        "y": 184.0
+      },
+      "boundingBox": {
+        "x": 150.0,
+        "y": 108.0,
+        "width": 22.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_phrenicus_left_nerves_plexuses",
+      "structureId": "n_phrenicus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 234.0 114.0 Q 242.2 149.0 241.3 166.5 Q 240.4 184.0 242.2 199.0 L 244.0 214.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 240.4,
+        "y": 184.0
+      },
+      "boundingBox": {
+        "x": 228.0,
+        "y": 108.0,
+        "width": 22.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_brachialis_right_nerves_plexuses",
+      "structureId": "plexus_brachialis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 104.0 166.0 C 104.0 152.7 119.2 142.0 138.0 142.0 C 156.8 142.0 172.0 152.7 172.0 166.0 C 172.0 179.3 156.8 190.0 138.0 190.0 C 119.2 190.0 104.0 179.3 104.0 166.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 138.0,
+        "y": 166
+      },
+      "boundingBox": {
+        "x": 104.0,
+        "y": 142,
+        "width": 68,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_brachialis_left_nerves_plexuses",
+      "structureId": "plexus_brachialis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 228.0 166.0 C 228.0 152.7 243.2 142.0 262.0 142.0 C 280.8 142.0 296.0 152.7 296.0 166.0 C 296.0 179.3 280.8 190.0 262.0 190.0 C 243.2 190.0 228.0 179.3 228.0 166.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 262.0,
+        "y": 166
+      },
+      "boundingBox": {
+        "x": 228.0,
+        "y": 142,
+        "width": 68,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_lumbalis_right_nerves_plexuses",
+      "structureId": "plexus_lumbalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 130.0 344.0 C 130.0 325.2 140.7 310.0 154.0 310.0 C 167.3 310.0 178.0 325.2 178.0 344.0 C 178.0 362.8 167.3 378.0 154.0 378.0 C 140.7 378.0 130.0 362.8 130.0 344.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 154.0,
+        "y": 344
+      },
+      "boundingBox": {
+        "x": 130.0,
+        "y": 310,
+        "width": 48,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_lumbalis_left_nerves_plexuses",
+      "structureId": "plexus_lumbalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 222.0 344.0 C 222.0 325.2 232.7 310.0 246.0 310.0 C 259.3 310.0 270.0 325.2 270.0 344.0 C 270.0 362.8 259.3 378.0 246.0 378.0 C 232.7 378.0 222.0 362.8 222.0 344.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 246.0,
+        "y": 344
+      },
+      "boundingBox": {
+        "x": 222.0,
+        "y": 310,
+        "width": 48,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_sacralis_right_nerves_plexuses",
+      "structureId": "plexus_sacralis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 124.0 444.0 C 124.0 425.2 136.5 410.0 152.0 410.0 C 167.5 410.0 180.0 425.2 180.0 444.0 C 180.0 462.8 167.5 478.0 152.0 478.0 C 136.5 478.0 124.0 462.8 124.0 444.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 152.0,
+        "y": 444
+      },
+      "boundingBox": {
+        "x": 124.0,
+        "y": 410,
+        "width": 56,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "plexus_sacralis_left_nerves_plexuses",
+      "structureId": "plexus_sacralis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 220.0 444.0 C 220.0 425.2 232.5 410.0 248.0 410.0 C 263.5 410.0 276.0 425.2 276.0 444.0 C 276.0 462.8 263.5 478.0 248.0 478.0 C 232.5 478.0 220.0 462.8 220.0 444.0 Z",
+      "fillHex": "#D9AA1E",
+      "strokeHex": "#997200",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 248.0,
+        "y": 444
+      },
+      "boundingBox": {
+        "x": 220.0,
+        "y": 410,
+        "width": 56,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "n_axillaris_right_nerves_plexuses",
+      "structureId": "n_axillaris",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 114.0 168.0 Q 82.8 181.3 83.7 187.9 Q 84.6 194.6 71.3 200.3 L 58.0 206.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 84.6,
+        "y": 194.6
+      },
+      "boundingBox": {
+        "x": 52.0,
+        "y": 162.0,
+        "width": 68.0,
+        "height": 50.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_axillaris_left_nerves_plexuses",
+      "structureId": "n_axillaris",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 286.0 168.0 Q 317.2 181.3 316.3 187.9 Q 315.4 194.6 328.7 200.3 L 342.0 206.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 315.4,
+        "y": 194.6
+      },
+      "boundingBox": {
+        "x": 280.0,
+        "y": 162.0,
+        "width": 68.0,
+        "height": 50.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_musculocutaneus_right_nerves_plexuses",
+      "structureId": "n_musculocutaneus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 116.0 174.0 Q 90.8 199.2 91.7 211.8 Q 92.6 224.4 82.3 235.2 L 72.0 246.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 92.6,
+        "y": 224.4
+      },
+      "boundingBox": {
+        "x": 66.0,
+        "y": 168.0,
+        "width": 56.0,
+        "height": 84.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_musculocutaneus_left_nerves_plexuses",
+      "structureId": "n_musculocutaneus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 284.0 174.0 Q 309.2 199.2 308.3 211.8 Q 307.4 224.4 317.7 235.2 L 328.0 246.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 307.4,
+        "y": 224.4
+      },
+      "boundingBox": {
+        "x": 278.0,
+        "y": 168.0,
+        "width": 56.0,
+        "height": 84.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_medianus_right_nerves_plexuses",
+      "structureId": "n_medianus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 116.0 180.0 Q 97.8 213.6 98.7 230.4 Q 99.6 247.2 92.8 261.6 L 86.0 276.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 99.6,
+        "y": 247.2
+      },
+      "boundingBox": {
+        "x": 80.0,
+        "y": 174.0,
+        "width": 42.0,
+        "height": 108.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_medianus_left_nerves_plexuses",
+      "structureId": "n_medianus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 284.0 180.0 Q 302.2 213.6 301.3 230.4 Q 300.4 247.2 307.2 261.6 L 314.0 276.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 300.4,
+        "y": 247.2
+      },
+      "boundingBox": {
+        "x": 278.0,
+        "y": 174.0,
+        "width": 42.0,
+        "height": 108.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_ulnaris_right_nerves_plexuses",
+      "structureId": "n_ulnaris",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 122.0 186.0 Q 109.8 217.5 110.7 233.2 Q 111.6 249.0 107.8 262.5 L 104.0 276.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 111.6,
+        "y": 249.0
+      },
+      "boundingBox": {
+        "x": 98.0,
+        "y": 180.0,
+        "width": 30.0,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_ulnaris_left_nerves_plexuses",
+      "structureId": "n_ulnaris",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 278.0 186.0 Q 290.2 217.5 289.3 233.2 Q 288.4 249.0 292.2 262.5 L 296.0 276.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 288.4,
+        "y": 249.0
+      },
+      "boundingBox": {
+        "x": 272.0,
+        "y": 180.0,
+        "width": 30.0,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_radialis_right_nerves_plexuses",
+      "structureId": "n_radialis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 110.0 178.0 Q 77.8 208.8 78.7 224.2 Q 79.6 239.6 65.8 252.8 L 52.0 266.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 79.6,
+        "y": 239.6
+      },
+      "boundingBox": {
+        "x": 46.0,
+        "y": 172.0,
+        "width": 70.0,
+        "height": 100.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_radialis_left_nerves_plexuses",
+      "structureId": "n_radialis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 290.0 178.0 Q 322.2 208.8 321.3 224.2 Q 320.4 239.6 334.2 252.8 L 348.0 266.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 320.4,
+        "y": 239.6
+      },
+      "boundingBox": {
+        "x": 284.0,
+        "y": 172.0,
+        "width": 70.0,
+        "height": 100.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_femoralis_right_nerves_plexuses",
+      "structureId": "n_femoralis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 142.0 366.0 Q 121.8 401.0 122.7 418.5 Q 123.6 436.0 115.8 451.0 L 108.0 466.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 123.6,
+        "y": 436.0
+      },
+      "boundingBox": {
+        "x": 102.0,
+        "y": 360.0,
+        "width": 46.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_femoralis_left_nerves_plexuses",
+      "structureId": "n_femoralis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 258.0 366.0 Q 278.2 401.0 277.3 418.5 Q 276.4 436.0 284.2 451.0 L 292.0 466.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 276.4,
+        "y": 436.0
+      },
+      "boundingBox": {
+        "x": 252.0,
+        "y": 360.0,
+        "width": 46.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_obturatorius_right_nerves_plexuses",
+      "structureId": "n_obturatorius",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 160.0 374.0 Q 149.8 406.2 150.7 422.3 Q 151.6 438.4 148.8 452.2 L 146.0 466.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 151.6,
+        "y": 438.4
+      },
+      "boundingBox": {
+        "x": 140.0,
+        "y": 368.0,
+        "width": 26.0,
+        "height": 104.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_obturatorius_left_nerves_plexuses",
+      "structureId": "n_obturatorius",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 240.0 374.0 Q 250.2 406.2 249.3 422.3 Q 248.4 438.4 251.2 452.2 L 254.0 466.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 248.4,
+        "y": 438.4
+      },
+      "boundingBox": {
+        "x": 234.0,
+        "y": 368.0,
+        "width": 26.0,
+        "height": 104.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_genitofemoralis_right_nerves_plexuses",
+      "structureId": "n_genitofemoralis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 166.0 354.0 Q 165.8 382.0 166.7 396.0 Q 167.6 410.0 169.8 422.0 L 172.0 434.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 167.6,
+        "y": 410.0
+      },
+      "boundingBox": {
+        "x": 159.8,
+        "y": 348.0,
+        "width": 18.2,
+        "height": 92.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_genitofemoralis_left_nerves_plexuses",
+      "structureId": "n_genitofemoralis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 234.0 354.0 Q 234.2 382.0 233.3 396.0 Q 232.4 410.0 230.2 422.0 L 228.0 434.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 232.4,
+        "y": 410.0
+      },
+      "boundingBox": {
+        "x": 222.0,
+        "y": 348.0,
+        "width": 18.2,
+        "height": 92.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_ischiadicus_right_nerves_plexuses",
+      "structureId": "n_ischiadicus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 144.0 466.0 Q 134.8 501.0 135.7 518.5 Q 136.6 536.0 134.3 551.0 L 132.0 566.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 4.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 136.6,
+        "y": 536.0
+      },
+      "boundingBox": {
+        "x": 126.0,
+        "y": 460.0,
+        "width": 24.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_ischiadicus_left_nerves_plexuses",
+      "structureId": "n_ischiadicus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 256.0 466.0 Q 265.2 501.0 264.3 518.5 Q 263.4 536.0 265.7 551.0 L 268.0 566.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 4.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 263.4,
+        "y": 536.0
+      },
+      "boundingBox": {
+        "x": 250.0,
+        "y": 460.0,
+        "width": 24.0,
+        "height": 112.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_pudendus_right_nerves_plexuses",
+      "structureId": "n_pudendus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 166.0 474.0 Q 167.8 495.0 168.7 505.5 Q 169.6 516.0 172.8 525.0 L 176.0 534.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 169.6,
+        "y": 516.0
+      },
+      "boundingBox": {
+        "x": 160.0,
+        "y": 468.0,
+        "width": 22.0,
+        "height": 72.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_pudendus_left_nerves_plexuses",
+      "structureId": "n_pudendus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 234.0 474.0 Q 232.2 495.0 231.3 505.5 Q 230.4 516.0 227.2 525.0 L 224.0 534.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 230.4,
+        "y": 516.0
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 468.0,
+        "width": 22.0,
+        "height": 72.0
+      },
+      "transform": null
+    }
+  ]
+}

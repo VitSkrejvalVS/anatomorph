@@ -1,0 +1,255 @@
+{
+  "id": "arteries_coronary",
+  "titleCs": "Věnčité tepny srdce",
+  "moduleId": "arteries",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "thorax",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 460
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_heart_arteries_coronary",
+      "svgPath": "M 186 142 C 254 106 318 182 296 276 C 274 358 228 406 206 416 C 144 384 96 306 106 218 C 114 148 158 124 186 142 Z",
+      "fillHex": "#B83846",
+      "strokeHex": "#6E1D27",
+      "strokeWidth": 1.8,
+      "opacity": 0.22
+    }
+  ],
+  "elements": [
+    {
+      "id": "a_coronaria_sinistra_left_arteries_coronary",
+      "structureId": "a_coronaria_sinistra",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 212.0 188.0 Q 228.0 198.0 235.0 205.0 L 242.0 212.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 228,
+        "y": 198
+      },
+      "boundingBox": {
+        "x": 206.0,
+        "y": 182.0,
+        "width": 42.0,
+        "height": 36.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_coronaria_dextra_right_arteries_coronary",
+      "structureId": "a_coronaria_dextra",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 184.0 192.0 Q 144.0 224.0 134.0 250.0 Q 124.0 276.0 131.0 306.0 L 138.0 336.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 124,
+        "y": 276
+      },
+      "boundingBox": {
+        "x": 118.0,
+        "y": 186.0,
+        "width": 72.0,
+        "height": 156.0
+      },
+      "transform": null
+    },
+    {
+      "id": "aorta_ascendens_midline_arteries_coronary",
+      "structureId": "aorta_ascendens",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 196.0 174.0 Q 192.0 134.0 194.0 116.0 L 196.0 98.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 192,
+        "y": 134
+      },
+      "boundingBox": {
+        "x": 186.0,
+        "y": 92.0,
+        "width": 16.0,
+        "height": 88.0
+      },
+      "transform": null
+    },
+    {
+      "id": "arcus_aortae_midline_arteries_coronary",
+      "structureId": "arcus_aortae",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 196.0 98.0 Q 208.0 68.0 225.0 71.0 Q 242.0 74.0 244.0 94.0 L 246.0 114.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 242,
+        "y": 74
+      },
+      "boundingBox": {
+        "x": 190.0,
+        "y": 62.0,
+        "width": 62.0,
+        "height": 58.0
+      },
+      "transform": null
+    },
+    {
+      "id": "truncus_pulmonalis_midline_arteries_coronary",
+      "structureId": "truncus_pulmonalis",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 212.0 186.0 Q 220.0 140.0 227.0 124.0 L 234.0 108.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 220,
+        "y": 140
+      },
+      "boundingBox": {
+        "x": 206.0,
+        "y": 102.0,
+        "width": 34.0,
+        "height": 90.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ramus_interventricularis_anterior_left_arteries_coronary",
+      "structureId": "ramus_interventricularis_anterior",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 242.0 212.0 Q 234.0 274.0 229.0 305.0 Q 224.0 336.0 221.0 364.0 L 218.0 392.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 224,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 212.0,
+        "y": 206.0,
+        "width": 36.0,
+        "height": 192.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ramus_circumflexus_left_arteries_coronary",
+      "structureId": "ramus_circumflexus",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 242.0 212.0 Q 274.0 224.0 284.0 240.0 Q 294.0 256.0 291.0 275.0 L 288.0 294.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 294,
+        "y": 256
+      },
+      "boundingBox": {
+        "x": 236.0,
+        "y": 206.0,
+        "width": 64.0,
+        "height": 94.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ramus_marginalis_dexter_right_arteries_coronary",
+      "structureId": "ramus_marginalis_dexter",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 130.0 298.0 Q 156.0 336.0 171.0 352.0 L 186.0 368.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 156,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 124.0,
+        "y": 292.0,
+        "width": 68.0,
+        "height": 82.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ramus_interventricularis_posterior_midline_arteries_coronary",
+      "structureId": "ramus_interventricularis_posterior",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 144.0 344.0 Q 168.0 376.0 182.0 390.0 L 196.0 404.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 168,
+        "y": 376
+      },
+      "boundingBox": {
+        "x": 138.0,
+        "y": 338.0,
+        "width": 64.0,
+        "height": 72.0
+      },
+      "transform": null
+    }
+  ]
+}

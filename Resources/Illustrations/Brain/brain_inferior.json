@@ -1,0 +1,430 @@
+{
+  "id": "brain_inferior",
+  "titleCs": "Mozek – zdola",
+  "moduleId": "brain",
+  "perspective": "inferior",
+  "availableLayers": [
+    "external"
+  ],
+  "defaultLayer": "external",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_brain_inferior",
+      "svgPath": "M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "lobus_frontalis_right_brain_inferior",
+      "structureId": "lobus_frontalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 181.5 137.5 Q 181.5 93.8 165.6 92.4 Q 149.6 91.0 138.9 105.4 Q 128.2 119.8 127.9 138.0 Q 127.6 156.2 137.2 170.6 Q 146.7 185.0 164.1 183.1 Q 181.5 181.2 181.5 137.5 Z",
+      "fillHex": "#C89AC9",
+      "strokeHex": "#6B4170",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 152.5,
+        "y": 137.8
+      },
+      "boundingBox": {
+        "x": 127.6,
+        "y": 91.0,
+        "width": 53.9,
+        "height": 94.1
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_frontalis_left_brain_inferior",
+      "structureId": "lobus_frontalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 218.5 137.5 Q 218.5 93.8 234.4 92.4 Q 250.4 91.0 261.1 105.4 Q 271.8 119.8 272.1 138.0 Q 272.4 156.2 262.9 170.6 Q 253.3 185.0 235.9 183.1 Q 218.5 181.2 218.5 137.5 Z",
+      "fillHex": "#C89AC9",
+      "strokeHex": "#6B4170",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 247.5,
+        "y": 137.8
+      },
+      "boundingBox": {
+        "x": 218.5,
+        "y": 91.0,
+        "width": 53.9,
+        "height": 94.1
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_temporalis_right_brain_inferior",
+      "structureId": "lobus_temporalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 170.6 265.4 Q 170.6 214.5 155.2 212.8 Q 139.8 211.1 129.5 227.9 Q 119.1 244.7 118.8 266.0 Q 118.6 287.3 127.8 304.1 Q 137.0 320.9 153.8 318.6 Q 170.6 316.4 170.6 265.4 Z",
+      "fillHex": "#98C7B8",
+      "strokeHex": "#3C6E5E",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 142.6,
+        "y": 265.8
+      },
+      "boundingBox": {
+        "x": 118.6,
+        "y": 211.1,
+        "width": 52.1,
+        "height": 109.8
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_temporalis_left_brain_inferior",
+      "structureId": "lobus_temporalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 229.4 265.4 Q 229.4 214.5 244.8 212.8 Q 260.2 211.1 270.5 227.9 Q 280.9 244.7 281.2 266.0 Q 281.4 287.3 272.2 304.1 Q 263.0 320.9 246.2 318.6 Q 229.4 316.4 229.4 265.4 Z",
+      "fillHex": "#98C7B8",
+      "strokeHex": "#3C6E5E",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 257.4,
+        "y": 265.8
+      },
+      "boundingBox": {
+        "x": 229.4,
+        "y": 211.1,
+        "width": 52.1,
+        "height": 109.8
+      },
+      "transform": null
+    },
+    {
+      "id": "cerebellum_right_brain_inferior",
+      "structureId": "cerebellum",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 106.0 396.0 C 106.0 372.8 126.6 354.0 152.0 354.0 C 177.4 354.0 198.0 372.8 198.0 396.0 C 198.0 419.2 177.4 438.0 152.0 438.0 C 126.6 438.0 106.0 419.2 106.0 396.0 Z",
+      "fillHex": "#C28F7C",
+      "strokeHex": "#6B4537",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 152.0,
+        "y": 396
+      },
+      "boundingBox": {
+        "x": 106.0,
+        "y": 354,
+        "width": 92,
+        "height": 84
+      },
+      "transform": null
+    },
+    {
+      "id": "cerebellum_left_brain_inferior",
+      "structureId": "cerebellum",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 202.0 396.0 C 202.0 372.8 222.6 354.0 248.0 354.0 C 273.4 354.0 294.0 372.8 294.0 396.0 C 294.0 419.2 273.4 438.0 248.0 438.0 C 222.6 438.0 202.0 419.2 202.0 396.0 Z",
+      "fillHex": "#C28F7C",
+      "strokeHex": "#6B4537",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 248.0,
+        "y": 396
+      },
+      "boundingBox": {
+        "x": 202.0,
+        "y": 354,
+        "width": 92,
+        "height": 84
+      },
+      "transform": null
+    },
+    {
+      "id": "mesencephalon_midline_brain_inferior",
+      "structureId": "mesencephalon",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 166.0 274.0 C 166.0 260.7 181.2 250.0 200.0 250.0 C 218.8 250.0 234.0 260.7 234.0 274.0 C 234.0 287.3 218.8 298.0 200.0 298.0 C 181.2 298.0 166.0 287.3 166.0 274.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 274
+      },
+      "boundingBox": {
+        "x": 166,
+        "y": 250,
+        "width": 68,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "pons_midline_brain_inferior",
+      "structureId": "pons",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 152.0 322.0 C 152.0 303.2 173.5 288.0 200.0 288.0 C 226.5 288.0 248.0 303.2 248.0 322.0 C 248.0 340.8 226.5 356.0 200.0 356.0 C 173.5 356.0 152.0 340.8 152.0 322.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 322
+      },
+      "boundingBox": {
+        "x": 152,
+        "y": 288,
+        "width": 96,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "medulla_oblongata_midline_brain_inferior",
+      "structureId": "medulla_oblongata",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 195.8 359.0 L 204.2 359.0 Q 212.0 359.0 212.0 366.8 L 212.0 405.2 Q 212.0 413.0 204.2 413.0 L 195.8 413.0 Q 188.0 413.0 188.0 405.2 L 188.0 366.8 Q 188.0 359.0 195.8 359.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 386
+      },
+      "boundingBox": {
+        "x": 188.0,
+        "y": 359.0,
+        "width": 24,
+        "height": 54
+      },
+      "transform": null
+    },
+    {
+      "id": "vermis_cerebelli_midline_brain_inferior",
+      "structureId": "vermis_cerebelli",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 196.8 371.0 L 203.2 371.0 Q 209.0 371.0 209.0 376.9 L 209.0 419.1 Q 209.0 425.0 203.2 425.0 L 196.8 425.0 Q 191.0 425.0 191.0 419.1 L 191.0 376.9 Q 191.0 371.0 196.8 371.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 398
+      },
+      "boundingBox": {
+        "x": 191.0,
+        "y": 371.0,
+        "width": 18,
+        "height": 54
+      },
+      "transform": null
+    },
+    {
+      "id": "hypophysis_midline_brain_inferior",
+      "structureId": "hypophysis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 184.0 244.0 C 184.0 236.3 191.2 230.0 200.0 230.0 C 208.8 230.0 216.0 236.3 216.0 244.0 C 216.0 251.7 208.8 258.0 200.0 258.0 C 191.2 258.0 184.0 251.7 184.0 244.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 244
+      },
+      "boundingBox": {
+        "x": 184,
+        "y": 230,
+        "width": 32,
+        "height": 28
+      },
+      "transform": null
+    },
+    {
+      "id": "chiasma_opticum_midline_brain_inferior",
+      "structureId": "chiasma_opticum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 183.0 215.0 L 193.2 215.0 L 200.0 221.3 L 206.8 215.0 L 217.0 215.0 L 205.9 224.0 L 217.0 233.0 L 206.8 233.0 L 200.0 226.7 L 193.2 233.0 L 183.0 233.0 L 194.1 224.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 183.0,
+        "y": 215.0,
+        "width": 34,
+        "height": 18
+      },
+      "transform": null
+    },
+    {
+      "id": "bulbus_olfactorius_right_brain_inferior",
+      "structureId": "bulbus_olfactorius",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 179.0 148.0 C 179.0 133.6 182.1 122.0 186.0 122.0 C 189.9 122.0 193.0 133.6 193.0 148.0 C 193.0 162.4 189.9 174.0 186.0 174.0 C 182.1 174.0 179.0 162.4 179.0 148.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 186.0,
+        "y": 148
+      },
+      "boundingBox": {
+        "x": 179.0,
+        "y": 122,
+        "width": 14,
+        "height": 52
+      },
+      "transform": null
+    },
+    {
+      "id": "bulbus_olfactorius_left_brain_inferior",
+      "structureId": "bulbus_olfactorius",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 207.0 148.0 C 207.0 133.6 210.1 122.0 214.0 122.0 C 217.9 122.0 221.0 133.6 221.0 148.0 C 221.0 162.4 217.9 174.0 214.0 174.0 C 210.1 174.0 207.0 162.4 207.0 148.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 214.0,
+        "y": 148
+      },
+      "boundingBox": {
+        "x": 207.0,
+        "y": 122,
+        "width": 14,
+        "height": 52
+      },
+      "transform": null
+    },
+    {
+      "id": "corpus_mammillare_right_brain_inferior",
+      "structureId": "corpus_mammillare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 183.0 262.0 C 183.0 258.1 186.1 255.0 190.0 255.0 C 193.9 255.0 197.0 258.1 197.0 262.0 C 197.0 265.9 193.9 269.0 190.0 269.0 C 186.1 269.0 183.0 265.9 183.0 262.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 190.0,
+        "y": 262
+      },
+      "boundingBox": {
+        "x": 183.0,
+        "y": 255,
+        "width": 14,
+        "height": 14
+      },
+      "transform": null
+    },
+    {
+      "id": "corpus_mammillare_left_brain_inferior",
+      "structureId": "corpus_mammillare",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 203.0 262.0 C 203.0 258.1 206.1 255.0 210.0 255.0 C 213.9 255.0 217.0 258.1 217.0 262.0 C 217.0 265.9 213.9 269.0 210.0 269.0 C 206.1 269.0 203.0 265.9 203.0 262.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 210.0,
+        "y": 262
+      },
+      "boundingBox": {
+        "x": 203.0,
+        "y": 255,
+        "width": 14,
+        "height": 14
+      },
+      "transform": null
+    }
+  ]
+}

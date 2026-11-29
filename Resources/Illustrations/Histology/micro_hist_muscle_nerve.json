@@ -1,0 +1,239 @@
+{
+  "id": "micro_hist_muscle_nerve",
+  "titleCs": "Svalové tkáně a nervová tkáň (schéma)",
+  "moduleId": "histology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "histological",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_hist_muscle_nerve",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "hist_nervous_tissue_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_nervous_tissue",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 285.5 245.0 L 344.5 245.0 Q 390.0 245.0 390.0 290.5 L 390.0 339.5 Q 390.0 385.0 344.5 385.0 L 285.5 385.0 Q 240.0 385.0 240.0 339.5 L 240.0 290.5 Q 240.0 245.0 285.5 245.0 Z",
+      "fillHex": "#9E82C4",
+      "strokeHex": "#4D3770",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 315
+      },
+      "boundingBox": {
+        "x": 240.0,
+        "y": 245.0,
+        "width": 150,
+        "height": 140
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_smooth_muscle_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_smooth_muscle",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 70.2 250.0 L 153.8 250.0 Q 196.0 250.0 196.0 292.2 L 196.0 337.8 Q 196.0 380.0 153.8 380.0 L 70.2 380.0 Q 28.0 380.0 28.0 337.8 L 28.0 292.2 Q 28.0 250.0 70.2 250.0 Z",
+      "fillHex": "#D67A82",
+      "strokeHex": "#80343B",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 112,
+        "y": 315
+      },
+      "boundingBox": {
+        "x": 28.0,
+        "y": 250.0,
+        "width": 168,
+        "height": 130
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_skeletal_muscle_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_skeletal_muscle",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 70.2 47.0 L 153.8 47.0 Q 196.0 47.0 196.0 89.2 L 196.0 134.8 Q 196.0 177.0 153.8 177.0 L 70.2 177.0 Q 28.0 177.0 28.0 134.8 L 28.0 89.2 Q 28.0 47.0 70.2 47.0 Z",
+      "fillHex": "#C95D66",
+      "strokeHex": "#73242B",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 112,
+        "y": 112
+      },
+      "boundingBox": {
+        "x": 28.0,
+        "y": 47.0,
+        "width": 168,
+        "height": 130
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_cardiac_muscle_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_cardiac_muscle",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 273.2 47.0 L 356.8 47.0 Q 399.0 47.0 399.0 89.2 L 399.0 134.8 Q 399.0 177.0 356.8 177.0 L 273.2 177.0 Q 231.0 177.0 231.0 134.8 L 231.0 89.2 Q 231.0 47.0 273.2 47.0 Z",
+      "fillHex": "#B84654",
+      "strokeHex": "#661B25",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 112
+      },
+      "boundingBox": {
+        "x": 231.0,
+        "y": 47.0,
+        "width": 168,
+        "height": 130
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_intercalated_disc_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_intercalated_disc",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 267.8 76.0 L 267.8 148.0 M 300.8 76.0 L 300.8 148.0 M 333.9 76.0 L 333.9 148.0 M 366.9 76.0 L 366.9 148.0",
+      "fillHex": null,
+      "strokeHex": "#7D2347",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 112
+      },
+      "boundingBox": {
+        "x": 256.0,
+        "y": 74,
+        "width": 118,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_sarcomere_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_sarcomere",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 60.0 76.0 L 60.0 148.0 M 96.4 76.0 L 96.4 148.0 M 132.8 76.0 L 132.8 148.0 M 169.2 76.0 L 169.2 148.0",
+      "fillHex": null,
+      "strokeHex": "#7D2347",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 112,
+        "y": 112
+      },
+      "boundingBox": {
+        "x": 47.0,
+        "y": 74,
+        "width": 130,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_myelin_sheath_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_myelin_sheath",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 269.2 331.0 L 290.0 331.0 Q 298.5 331.0 298.5 339.4 L 298.5 348.6 Q 298.5 357.0 290.0 357.0 L 269.2 357.0 Q 260.7 357.0 260.7 348.6 L 260.7 339.4 Q 260.7 331.0 269.2 331.0 Z M 316.4 331.0 L 337.2 331.0 Q 345.7 331.0 345.7 339.4 L 345.7 348.6 Q 345.7 357.0 337.2 357.0 L 316.4 357.0 Q 307.9 357.0 307.9 348.6 L 307.9 339.4 Q 307.9 331.0 316.4 331.0 Z M 363.6 331.0 L 384.4 331.0 Q 392.9 331.0 392.9 339.4 L 392.9 348.6 Q 392.9 357.0 384.4 357.0 L 363.6 357.0 Q 355.1 357.0 355.1 348.6 L 355.1 339.4 Q 355.1 331.0 363.6 331.0 Z",
+      "fillHex": "#E8E0CE",
+      "strokeHex": "#8A7E66",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 344
+      },
+      "boundingBox": {
+        "x": 256.0,
+        "y": 331.0,
+        "width": 118,
+        "height": 26
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_synapse_midline_micro_hist_muscle_nerve",
+      "structureId": "hist_synapse",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 351.7 256.0 L 376.3 256.0 Q 388.0 256.0 388.0 267.7 L 388.0 280.3 Q 388.0 292.0 376.3 292.0 L 351.7 292.0 Q 340.0 292.0 340.0 280.3 L 340.0 267.7 Q 340.0 256.0 351.7 256.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 364,
+        "y": 274
+      },
+      "boundingBox": {
+        "x": 340.0,
+        "y": 256.0,
+        "width": 48,
+        "height": 36
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací schéma (barevná konvence H&E)",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

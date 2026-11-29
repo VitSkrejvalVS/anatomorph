@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" data-plate-id="micro_cell_mitochondrion">
+  <title>Mitochondrie – řez</title>
+  <g id="context" opacity="0.18">
+    <path id="ctx_micro_micro_cell_mitochondrion" d="M 143.2 16.8 L 296.8 16.8 Q 422.4 16.8 422.4 142.4 L 422.4 277.6 Q 422.4 403.2 296.8 403.2 L 143.2 403.2 Q 17.6 403.2 17.6 277.6 L 17.6 142.4 Q 17.6 16.8 143.2 16.8 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  </g>
+  <g id="structures">
+    <path id="cell_mitochondrion_midline_micro_cell_mitochondrion" data-structure-id="cell_mitochondrion" data-side="midline" data-layer="internal" d="M 75.5 166.8 C 160.5 99.6 296.5 99.6 369.6 173.5 C 410.4 227.3 366.2 302.2 257.4 302.2 C 199.6 292.6 160.5 304.1 87.4 279.1 C 29.6 246.5 33.0 198.5 75.5 166.8 Z" fill="#D96B43" fill-rule="nonzero" stroke="#7D3016" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="cell_mitochondrial_cristae_midline_micro_cell_mitochondrion" data-structure-id="cell_mitochondrial_cristae" data-side="midline" data-layer="internal" d="M 101.6 238.1 Q 89.8 210.0 106.8 179.7 Q 123.8 149.3 139.3 173.7 Q 154.9 198.2 168.2 172.3 Q 181.5 146.4 196.3 173.7 Q 211.1 201.1 228.9 173.7 Q 246.6 146.4 260.0 173.0 Q 273.3 199.6 292.5 176.0 Q 311.8 152.3 331.0 181.1 Q 350.2 210.0 331.0 238.9 Q 311.8 267.7 294.0 245.5 Q 276.2 223.3 260.0 247.7 Q 243.7 272.2 225.9 246.3 Q 208.2 220.4 191.9 246.3 Q 175.6 272.2 159.3 247.7 Q 143.0 223.3 128.2 244.8 Q 113.4 266.2 101.6 238.1 Z" fill="#F09A6E" fill-rule="nonzero" stroke="#99421E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="cell_mitochondrial_matrix_midline_micro_cell_mitochondrion" data-structure-id="cell_mitochondrial_matrix" data-side="midline" data-layer="internal" d="M 139.8 210.0 C 139.8 195.2 175.7 183.1 220.0 183.1 C 264.3 183.1 300.2 195.2 300.2 210.0 C 300.2 224.8 264.3 236.9 220.0 236.9 C 175.7 236.9 139.8 224.8 139.8 210.0 Z" fill="#F7C59F" fill-rule="nonzero" stroke="#A65B2B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="mol_atp_synthase_midline_micro_cell_mitochondrion" data-structure-id="mol_atp_synthase" data-side="midline" data-layer="internal" d="M 273.8 161.0 L 282.2 161.0 Q 290.0 161.0 290.0 168.8 L 290.0 187.2 Q 290.0 195.0 282.2 195.0 L 273.8 195.0 Q 266.0 195.0 266.0 187.2 L 266.0 168.8 Q 266.0 161.0 273.8 161.0 Z" fill="#0D9488" fill-rule="nonzero" stroke="#134E4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

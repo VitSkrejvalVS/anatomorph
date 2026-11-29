@@ -1,0 +1,189 @@
+{
+  "id": "micro_cell_nucleus",
+  "titleCs": "Buněčné jádro – detail",
+  "moduleId": "cell_biology",
+  "perspective": "cross_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "cellular",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_cell_nucleus",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "cell_nucleus_midline_micro_cell_nucleus",
+      "structureId": "cell_nucleus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 86.0 215.0 C 86.0 145.4 146.0 89.0 220.0 89.0 C 294.0 89.0 354.0 145.4 354.0 215.0 C 354.0 284.6 294.0 341.0 220.0 341.0 C 146.0 341.0 86.0 284.6 86.0 215.0 Z",
+      "fillHex": "#7C68B8",
+      "strokeHex": "#3E2E73",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 215
+      },
+      "boundingBox": {
+        "x": 86,
+        "y": 89,
+        "width": 268,
+        "height": 252
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_nucleolus_midline_micro_cell_nucleus",
+      "structureId": "cell_nucleolus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 161.0 205.0 C 161.0 182.9 180.7 165.0 205.0 165.0 C 229.3 165.0 249.0 182.9 249.0 205.0 C 249.0 227.1 229.3 245.0 205.0 245.0 C 180.7 245.0 161.0 227.1 161.0 205.0 Z",
+      "fillHex": "#4C368A",
+      "strokeHex": "#271854",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 205,
+        "y": 205
+      },
+      "boundingBox": {
+        "x": 161,
+        "y": 165,
+        "width": 88,
+        "height": 80
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_nuclear_envelope_midline_micro_cell_nucleus",
+      "structureId": "cell_nuclear_envelope",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 76.0 215.0 C 76.0 139.9 140.5 79.0 220.0 79.0 C 299.5 79.0 364.0 139.9 364.0 215.0 C 364.0 290.1 299.5 351.0 220.0 351.0 C 140.5 351.0 76.0 290.1 76.0 215.0 Z M 86.0 215.0 C 86.0 145.4 146.0 89.0 220.0 89.0 C 294.0 89.0 354.0 145.4 354.0 215.0 C 354.0 284.6 294.0 341.0 220.0 341.0 C 146.0 341.0 86.0 284.6 86.0 215.0 Z",
+      "fillHex": "#6551A3",
+      "strokeHex": "#322263",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 359,
+        "y": 215
+      },
+      "boundingBox": {
+        "x": 76,
+        "y": 79,
+        "width": 288,
+        "height": 272
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_nuclear_pores_midline_micro_cell_nucleus",
+      "structureId": "cell_nuclear_pores",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 353.0 215.0 C 353.0 211.1 356.1 208.0 360.0 208.0 C 363.9 208.0 367.0 211.1 367.0 215.0 C 367.0 218.9 363.9 222.0 360.0 222.0 C 356.1 222.0 353.0 218.9 353.0 215.0 Z M 334.2 281.0 C 334.2 277.1 337.4 274.0 341.2 274.0 C 345.1 274.0 348.2 277.1 348.2 281.0 C 348.2 284.9 345.1 288.0 341.2 288.0 C 337.4 288.0 334.2 284.9 334.2 281.0 Z M 283.0 329.3 C 283.0 325.4 286.1 322.3 290.0 322.3 C 293.9 322.3 297.0 325.4 297.0 329.3 C 297.0 333.2 293.9 336.3 290.0 336.3 C 286.1 336.3 283.0 333.2 283.0 329.3 Z M 213.0 347.0 C 213.0 343.1 216.1 340.0 220.0 340.0 C 223.9 340.0 227.0 343.1 227.0 347.0 C 227.0 350.9 223.9 354.0 220.0 354.0 C 216.1 354.0 213.0 350.9 213.0 347.0 Z M 143.0 329.3 C 143.0 325.4 146.1 322.3 150.0 322.3 C 153.9 322.3 157.0 325.4 157.0 329.3 C 157.0 333.2 153.9 336.3 150.0 336.3 C 146.1 336.3 143.0 333.2 143.0 329.3 Z M 91.8 281.0 C 91.8 277.1 94.9 274.0 98.8 274.0 C 102.6 274.0 105.8 277.1 105.8 281.0 C 105.8 284.9 102.6 288.0 98.8 288.0 C 94.9 288.0 91.8 284.9 91.8 281.0 Z M 73.0 215.0 C 73.0 211.1 76.1 208.0 80.0 208.0 C 83.9 208.0 87.0 211.1 87.0 215.0 C 87.0 218.9 83.9 222.0 80.0 222.0 C 76.1 222.0 73.0 218.9 73.0 215.0 Z M 91.8 149.0 C 91.8 145.1 94.9 142.0 98.8 142.0 C 102.6 142.0 105.8 145.1 105.8 149.0 C 105.8 152.9 102.6 156.0 98.8 156.0 C 94.9 156.0 91.8 152.9 91.8 149.0 Z M 143.0 100.7 C 143.0 96.8 146.1 93.7 150.0 93.7 C 153.9 93.7 157.0 96.8 157.0 100.7 C 157.0 104.6 153.9 107.7 150.0 107.7 C 146.1 107.7 143.0 104.6 143.0 100.7 Z M 213.0 83.0 C 213.0 79.1 216.1 76.0 220.0 76.0 C 223.9 76.0 227.0 79.1 227.0 83.0 C 227.0 86.9 223.9 90.0 220.0 90.0 C 216.1 90.0 213.0 86.9 213.0 83.0 Z M 283.0 100.7 C 283.0 96.8 286.1 93.7 290.0 93.7 C 293.9 93.7 297.0 96.8 297.0 100.7 C 297.0 104.6 293.9 107.7 290.0 107.7 C 286.1 107.7 283.0 104.6 283.0 100.7 Z M 334.2 149.0 C 334.2 145.1 337.4 142.0 341.2 142.0 C 345.1 142.0 348.2 145.1 348.2 149.0 C 348.2 152.9 345.1 156.0 341.2 156.0 C 337.4 156.0 334.2 152.9 334.2 149.0 Z",
+      "fillHex": "#E5A93B",
+      "strokeHex": "#8F6111",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 360,
+        "y": 215
+      },
+      "boundingBox": {
+        "x": 72,
+        "y": 75,
+        "width": 296,
+        "height": 280
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_chromatin_midline_micro_cell_nucleus",
+      "structureId": "cell_chromatin",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 153.5 189.5 Q 201.0 155.5 229.5 168.2 Q 258.0 181.0 272.2 202.2 L 286.5 223.5 M 163.0 249.0 Q 210.5 223.5 229.5 244.8 Q 248.5 266.0 265.1 255.4 L 281.8 244.8",
+      "fillHex": null,
+      "strokeHex": "#543E91",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 253.2,
+        "y": 249.0
+      },
+      "boundingBox": {
+        "x": 125,
+        "y": 130,
+        "width": 190,
+        "height": 170
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_rough_er_midline_micro_cell_nucleus",
+      "structureId": "cell_rough_er",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 341.0 160.0 C 329.0 195.8 329.0 234.2 341.0 270.0 L 350.0 270.0 C 338.0 234.2 338.0 195.8 350.0 160.0 Z M 351.1 160.0 C 339.1 195.8 339.1 234.2 351.1 270.0 L 360.1 270.0 C 348.1 234.2 348.1 195.8 360.1 160.0 Z M 361.2 160.0 C 349.2 195.8 349.2 234.2 361.2 270.0 L 370.2 270.0 C 358.2 234.2 358.2 195.8 370.2 160.0 Z M 371.2 160.0 C 359.2 195.8 359.2 234.2 371.2 270.0 L 380.2 270.0 C 368.2 234.2 368.2 195.8 380.2 160.0 Z",
+      "fillHex": "#3B82A6",
+      "strokeHex": "#1A4A66",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 362,
+        "y": 215
+      },
+      "boundingBox": {
+        "x": 331.0,
+        "y": 160.0,
+        "width": 58,
+        "height": 110
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

@@ -1,0 +1,1988 @@
+{
+  "version": "2.0.0",
+  "illustrations": [
+    {
+      "id": "skeleton_anterior",
+      "titleCs": "Kostra – zepředu",
+      "moduleId": "skeletal",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_anterior.json",
+      "structureIds": [
+        "acromion",
+        "caput_femoris",
+        "caput_fibulae",
+        "caput_humeri",
+        "caput_radii",
+        "cartilagines_costales",
+        "cavitas_glenoidalis",
+        "clavicula",
+        "collum_femoris",
+        "corpus_sterni",
+        "costae",
+        "costae_spuriae",
+        "costae_verae",
+        "cranium",
+        "epicondylus_lateralis_humeri",
+        "epicondylus_medialis_humeri",
+        "femur",
+        "fibula",
+        "humerus",
+        "malleolus_lateralis",
+        "malleolus_medialis",
+        "mandibula",
+        "manubrium_sterni",
+        "os_frontale",
+        "os_hyoideum",
+        "os_sacrum",
+        "ossa_carpi",
+        "ossa_metacarpi",
+        "ossa_metatarsi",
+        "ossa_tarsi",
+        "patella",
+        "pelvis",
+        "phalanges_manus",
+        "phalanges_pedis",
+        "processus_coracoideus",
+        "processus_xiphoideus",
+        "radius",
+        "scapula",
+        "sternum",
+        "tibia",
+        "trochanter_major",
+        "tuberositas_tibiae",
+        "ulna",
+        "vertebrae_cervicales",
+        "vertebrae_lumbales"
+      ]
+    },
+    {
+      "id": "skeleton_posterior",
+      "titleCs": "Kostra – zezadu",
+      "moduleId": "skeletal",
+      "perspective": "posterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_posterior.json",
+      "structureIds": [
+        "acromion",
+        "calcaneus",
+        "columna_vertebralis",
+        "condylus_lateralis_femoris",
+        "condylus_medialis_femoris",
+        "costae",
+        "costae_fluctuantes",
+        "cranium",
+        "femur",
+        "fibula",
+        "humerus",
+        "olecranon",
+        "os_coccygis",
+        "os_occipitale",
+        "os_parietale",
+        "os_sacrum",
+        "pelvis",
+        "radius",
+        "scapula",
+        "spina_scapulae",
+        "tibia",
+        "trochanter_major",
+        "trochanter_minor",
+        "ulna",
+        "vertebrae_cervicales",
+        "vertebrae_lumbales",
+        "vertebrae_thoracicae"
+      ]
+    },
+    {
+      "id": "skeleton_lateral",
+      "titleCs": "Kostra – z boku",
+      "moduleId": "skeletal",
+      "perspective": "lateral_left",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_lateral.json",
+      "structureIds": [
+        "costae",
+        "cranium",
+        "femur",
+        "fibula",
+        "humerus",
+        "os_coxae",
+        "patella",
+        "tibia"
+      ]
+    },
+    {
+      "id": "skeleton_skull_anterior",
+      "titleCs": "Lebka – zepředu",
+      "moduleId": "skeletal",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_skull_anterior.json",
+      "structureIds": [
+        "concha_nasalis_inferior",
+        "mandibula",
+        "maxilla",
+        "orbita",
+        "os_ethmoidale",
+        "os_frontale",
+        "os_lacrimale",
+        "os_nasale",
+        "os_parietale",
+        "os_sphenoidale",
+        "os_temporale",
+        "os_zygomaticum",
+        "vomer"
+      ]
+    },
+    {
+      "id": "skeleton_skull_lateral",
+      "titleCs": "Lebka – z boku",
+      "moduleId": "skeletal",
+      "perspective": "lateral_left",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_skull_lateral.json",
+      "structureIds": [
+        "arcus_zygomaticus",
+        "foramen_magnum",
+        "mandibula",
+        "maxilla",
+        "os_frontale",
+        "os_hyoideum",
+        "os_lacrimale",
+        "os_nasale",
+        "os_occipitale",
+        "os_palatinum",
+        "os_parietale",
+        "os_sphenoidale",
+        "os_temporale",
+        "os_zygomaticum",
+        "processus_mastoideus",
+        "ramus_mandibulae",
+        "sella_turcica",
+        "sutura_coronalis"
+      ]
+    },
+    {
+      "id": "skeleton_spine_lateral",
+      "titleCs": "Páteř – z boku",
+      "moduleId": "skeletal",
+      "perspective": "lateral_left",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "spine",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_spine_lateral.json",
+      "structureIds": [
+        "atlas",
+        "axis",
+        "columna_vertebralis",
+        "corpus_vertebrae",
+        "disci_intervertebrales",
+        "os_coccygis",
+        "os_sacrum",
+        "processus_spinosus",
+        "vertebra_prominens",
+        "vertebrae_cervicales",
+        "vertebrae_lumbales",
+        "vertebrae_thoracicae"
+      ]
+    },
+    {
+      "id": "skeleton_hand_anterior",
+      "titleCs": "Kostra ruky – dlaňový pohled",
+      "moduleId": "skeletal",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "hand",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_hand_anterior.json",
+      "structureIds": [
+        "os_capitatum",
+        "os_hamatum",
+        "os_lunatum",
+        "os_metacarpi_i",
+        "os_pisiforme",
+        "os_scaphoideum",
+        "os_trapezium",
+        "os_trapezoideum",
+        "os_triquetrum",
+        "ossa_metacarpi",
+        "phalanges_manus",
+        "phalanx_distalis_manus",
+        "phalanx_media_manus",
+        "phalanx_proximalis_manus",
+        "processus_styloideus_radii",
+        "processus_styloideus_ulnae"
+      ]
+    },
+    {
+      "id": "skeleton_foot_superior",
+      "titleCs": "Kostra chodidla – shora",
+      "moduleId": "skeletal",
+      "perspective": "superior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "foot",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_foot_superior.json",
+      "structureIds": [
+        "calcaneus",
+        "os_cuboideum",
+        "os_cuneiforme_intermedium",
+        "os_cuneiforme_laterale",
+        "os_cuneiforme_mediale",
+        "os_metatarsi_i",
+        "os_naviculare",
+        "ossa_metatarsi",
+        "phalanges_pedis",
+        "talus",
+        "tuber_calcanei"
+      ]
+    },
+    {
+      "id": "skeleton_pelvis_anterior",
+      "titleCs": "Pánev – zepředu",
+      "moduleId": "skeletal",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "pelvis",
+      "sexVariant": "neutral",
+      "relativePath": "Skeleton/skeleton_pelvis_anterior.json",
+      "structureIds": [
+        "acetabulum",
+        "crista_iliaca",
+        "foramen_obturatum",
+        "os_coccygis",
+        "os_ilium",
+        "os_ischii",
+        "os_pubis",
+        "os_sacrum",
+        "promontorium",
+        "spina_iliaca_anterior_superior",
+        "symphysis_pubica",
+        "tuber_ischiadicum"
+      ]
+    },
+    {
+      "id": "organs_anterior_male",
+      "titleCs": "Vnitřní orgány – muž (zepředu)",
+      "moduleId": "organs",
+      "perspective": "anterior",
+      "availableLayers": [
+        "external"
+      ],
+      "defaultLayer": "external",
+      "regionId": "whole_body",
+      "sexVariant": "male",
+      "relativePath": "Organs/organs_anterior_male.json",
+      "structureIds": [
+        "bronchi",
+        "colon_ascendens",
+        "colon_descendens",
+        "colon_transversum",
+        "cor",
+        "diaphragma",
+        "ductus_deferens",
+        "gaster",
+        "glandula_thyroidea",
+        "hepar",
+        "ileum",
+        "jejunum",
+        "larynx",
+        "prostata",
+        "pulmo_dexter",
+        "pulmo_sinister",
+        "splen",
+        "testis",
+        "thymus",
+        "trachea",
+        "vesica_biliaris",
+        "vesica_urinaria"
+      ]
+    },
+    {
+      "id": "organs_anterior_female",
+      "titleCs": "Vnitřní orgány – žena (zepředu)",
+      "moduleId": "organs",
+      "perspective": "anterior",
+      "availableLayers": [
+        "external"
+      ],
+      "defaultLayer": "external",
+      "regionId": "whole_body",
+      "sexVariant": "female",
+      "relativePath": "Organs/organs_anterior_female.json",
+      "structureIds": [
+        "bronchi",
+        "colon_ascendens",
+        "colon_descendens",
+        "colon_transversum",
+        "cor",
+        "diaphragma",
+        "gaster",
+        "glandula_thyroidea",
+        "hepar",
+        "ileum",
+        "jejunum",
+        "larynx",
+        "ovarium",
+        "pulmo_dexter",
+        "pulmo_sinister",
+        "splen",
+        "thymus",
+        "trachea",
+        "tuba_uterina",
+        "uterus",
+        "vesica_urinaria"
+      ]
+    },
+    {
+      "id": "organs_posterior",
+      "titleCs": "Vnitřní orgány – zezadu",
+      "moduleId": "organs",
+      "perspective": "posterior",
+      "availableLayers": [
+        "external"
+      ],
+      "defaultLayer": "external",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_posterior.json",
+      "structureIds": [
+        "glandula_suprarenalis",
+        "oesophagus",
+        "pancreas",
+        "pulmo_dexter",
+        "pulmo_sinister",
+        "rectum",
+        "ren",
+        "splen",
+        "ureter"
+      ]
+    },
+    {
+      "id": "organs_heart_section",
+      "titleCs": "Srdce – frontální řez",
+      "moduleId": "organs",
+      "perspective": "coronal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_heart_section.json",
+      "structureIds": [
+        "atrium_dextrum",
+        "atrium_sinistrum",
+        "cor",
+        "pericardium",
+        "septum_interventriculare",
+        "ventriculus_dexter",
+        "ventriculus_sinister"
+      ]
+    },
+    {
+      "id": "organs_kidney_section",
+      "titleCs": "Ledvina – frontální řez",
+      "moduleId": "organs",
+      "perspective": "coronal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "abdomen",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_kidney_section.json",
+      "structureIds": [
+        "cortex_renalis",
+        "glandula_suprarenalis",
+        "medulla_renalis",
+        "pelvis_renalis",
+        "ren",
+        "ureter"
+      ]
+    },
+    {
+      "id": "organs_digestive_section",
+      "titleCs": "Trávicí soustava – přehled",
+      "moduleId": "organs",
+      "perspective": "anterior",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "abdomen",
+      "sexVariant": "neutral",
+      "relativePath": "Organs/organs_digestive_section.json",
+      "structureIds": [
+        "appendix_vermiformis",
+        "caecum",
+        "colon_ascendens",
+        "colon_descendens",
+        "colon_sigmoideum",
+        "colon_transversum",
+        "duodenum",
+        "gaster",
+        "hepar",
+        "ileum",
+        "jejunum",
+        "oesophagus",
+        "pancreas",
+        "pharynx",
+        "rectum",
+        "vesica_biliaris"
+      ]
+    },
+    {
+      "id": "arteries_anterior",
+      "titleCs": "Tepenná soustava – zepředu",
+      "moduleId": "arteries",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Arteries/arteries_anterior.json",
+      "structureIds": [
+        "a_axillaris",
+        "a_brachialis",
+        "a_carotis_communis",
+        "a_carotis_externa",
+        "a_carotis_interna",
+        "a_circumflexa_femoris_lateralis",
+        "a_dorsalis_pedis",
+        "a_epigastrica_inferior",
+        "a_facialis",
+        "a_femoralis",
+        "a_gastrica_sinistra",
+        "a_gonadalis",
+        "a_hepatica_communis",
+        "a_iliaca_communis",
+        "a_iliaca_externa",
+        "a_iliaca_interna",
+        "a_mesenterica_inferior",
+        "a_mesenterica_superior",
+        "a_profunda_femoris",
+        "a_pulmonalis",
+        "a_radialis",
+        "a_renalis",
+        "a_splenica",
+        "a_subclavia",
+        "a_temporalis_superficialis",
+        "a_thoracica_interna",
+        "a_tibialis_anterior",
+        "a_ulnaris",
+        "aorta",
+        "aorta_abdominalis",
+        "aorta_ascendens",
+        "arcus_aortae",
+        "arcus_palmaris_profundus",
+        "arcus_palmaris_superficialis",
+        "truncus_brachiocephalicus",
+        "truncus_coeliacus"
+      ]
+    },
+    {
+      "id": "arteries_posterior",
+      "titleCs": "Tepenná soustava – zezadu",
+      "moduleId": "arteries",
+      "perspective": "posterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Arteries/arteries_posterior.json",
+      "structureIds": [
+        "a_fibularis",
+        "a_glutea_superior",
+        "a_interossea_communis",
+        "a_poplitea",
+        "a_profunda_brachii",
+        "a_profunda_femoris",
+        "a_renalis",
+        "a_tibialis_posterior",
+        "a_vertebralis",
+        "aa_intercostales_posteriores",
+        "aorta_thoracica",
+        "arcus_plantaris_profundus"
+      ]
+    },
+    {
+      "id": "arteries_coronary",
+      "titleCs": "Věnčité tepny srdce",
+      "moduleId": "arteries",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Arteries/arteries_coronary.json",
+      "structureIds": [
+        "a_coronaria_dextra",
+        "a_coronaria_sinistra",
+        "aorta_ascendens",
+        "arcus_aortae",
+        "ramus_circumflexus",
+        "ramus_interventricularis_anterior",
+        "ramus_interventricularis_posterior",
+        "ramus_marginalis_dexter",
+        "truncus_pulmonalis"
+      ]
+    },
+    {
+      "id": "arteries_cerebral",
+      "titleCs": "Mozkové tepny a Willisův okruh",
+      "moduleId": "arteries",
+      "perspective": "inferior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Arteries/arteries_cerebral.json",
+      "structureIds": [
+        "a_basilaris",
+        "a_carotis_interna",
+        "a_cerebri_anterior",
+        "a_cerebri_media",
+        "a_cerebri_posterior",
+        "a_communicans_anterior",
+        "a_communicans_posterior",
+        "a_vertebralis",
+        "circulus_arteriosus_cerebri"
+      ]
+    },
+    {
+      "id": "brain_lateral",
+      "titleCs": "Mozek – z levého boku",
+      "moduleId": "brain",
+      "perspective": "lateral_left",
+      "availableLayers": [
+        "external"
+      ],
+      "defaultLayer": "external",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Brain/brain_lateral.json",
+      "structureIds": [
+        "area_broca",
+        "area_wernicke",
+        "cerebellum",
+        "gyrus_postcentralis",
+        "gyrus_precentralis",
+        "lobus_frontalis",
+        "lobus_occipitalis",
+        "lobus_parietalis",
+        "lobus_temporalis",
+        "medulla_oblongata",
+        "pons",
+        "sulcus_centralis",
+        "sulcus_lateralis",
+        "truncus_encephali"
+      ]
+    },
+    {
+      "id": "brain_sagittal",
+      "titleCs": "Mozek – sagittální řez",
+      "moduleId": "brain",
+      "perspective": "sagittal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Brain/brain_sagittal.json",
+      "structureIds": [
+        "aqueductus_mesencephali",
+        "cerebellum",
+        "chiasma_opticum",
+        "corpus_callosum",
+        "corpus_mammillare",
+        "fornix",
+        "glandula_pinealis",
+        "gyrus_cinguli",
+        "hypophysis",
+        "hypothalamus",
+        "lobus_frontalis",
+        "lobus_occipitalis",
+        "lobus_parietalis",
+        "medulla_oblongata",
+        "mesencephalon",
+        "pons",
+        "septum_pellucidum",
+        "thalamus",
+        "ventriculus_quartus"
+      ]
+    },
+    {
+      "id": "brain_coronal",
+      "titleCs": "Mozek – frontální řez",
+      "moduleId": "brain",
+      "perspective": "coronal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Brain/brain_coronal.json",
+      "structureIds": [
+        "amygdala",
+        "capsula_interna",
+        "corpus_callosum",
+        "globus_pallidus",
+        "hippocampus",
+        "hypothalamus",
+        "insula",
+        "lobus_temporalis",
+        "nucleus_caudatus",
+        "putamen",
+        "septum_pellucidum",
+        "substantia_nigra",
+        "thalamus",
+        "ventriculus_lateralis",
+        "ventriculus_tertius"
+      ]
+    },
+    {
+      "id": "brain_horizontal",
+      "titleCs": "Mozek – příčný řez",
+      "moduleId": "brain",
+      "perspective": "horizontal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Brain/brain_horizontal.json",
+      "structureIds": [
+        "capsula_interna",
+        "corpus_callosum",
+        "globus_pallidus",
+        "hippocampus",
+        "insula",
+        "nucleus_caudatus",
+        "putamen",
+        "thalamus",
+        "ventriculus_lateralis",
+        "ventriculus_tertius"
+      ]
+    },
+    {
+      "id": "brain_superior",
+      "titleCs": "Mozek – shora",
+      "moduleId": "brain",
+      "perspective": "superior",
+      "availableLayers": [
+        "external"
+      ],
+      "defaultLayer": "external",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Brain/brain_superior.json",
+      "structureIds": [
+        "fissura_longitudinalis_cerebri",
+        "lobus_frontalis",
+        "lobus_occipitalis",
+        "lobus_parietalis",
+        "sulcus_centralis"
+      ]
+    },
+    {
+      "id": "brain_inferior",
+      "titleCs": "Mozek – zdola",
+      "moduleId": "brain",
+      "perspective": "inferior",
+      "availableLayers": [
+        "external"
+      ],
+      "defaultLayer": "external",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Brain/brain_inferior.json",
+      "structureIds": [
+        "bulbus_olfactorius",
+        "cerebellum",
+        "chiasma_opticum",
+        "corpus_mammillare",
+        "hypophysis",
+        "lobus_frontalis",
+        "lobus_temporalis",
+        "medulla_oblongata",
+        "mesencephalon",
+        "pons",
+        "vermis_cerebelli"
+      ]
+    },
+    {
+      "id": "muscles_anterior_superficial",
+      "titleCs": "Svaly – zepředu (povrchová vrstva)",
+      "moduleId": "muscles",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Muscles/muscles_anterior_superficial.json",
+      "structureIds": [
+        "m_adductor_longus",
+        "m_biceps_brachii",
+        "m_brachioradialis",
+        "m_deltoideus",
+        "m_extensor_digitorum_brevis",
+        "m_extensor_digitorum_longus",
+        "m_fibularis_longus",
+        "m_flexor_carpi_radialis",
+        "m_flexor_carpi_ulnaris",
+        "m_gracilis",
+        "m_iliopsoas",
+        "m_masseter",
+        "m_obliquus_externus_abdominis",
+        "m_occipitofrontalis",
+        "m_orbicularis_oculi",
+        "m_orbicularis_oris",
+        "m_palmaris_longus",
+        "m_pectoralis_major",
+        "m_pronator_teres",
+        "m_rectus_abdominis",
+        "m_rectus_femoris",
+        "m_sartorius",
+        "m_serratus_anterior",
+        "m_sternocleidomastoideus",
+        "m_tensor_fasciae_latae",
+        "m_tibialis_anterior",
+        "m_trapezius",
+        "m_vastus_lateralis",
+        "m_vastus_medialis",
+        "m_zygomaticus_major",
+        "thenar"
+      ]
+    },
+    {
+      "id": "muscles_anterior_deep",
+      "titleCs": "Svaly – zepředu (hluboká vrstva)",
+      "moduleId": "muscles",
+      "perspective": "anterior",
+      "availableLayers": [
+        "deep"
+      ],
+      "defaultLayer": "deep",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Muscles/muscles_anterior_deep.json",
+      "structureIds": [
+        "diaphragma",
+        "m_adductor_magnus",
+        "m_brachialis",
+        "m_coracobrachialis",
+        "m_extensor_hallucis_longus",
+        "m_fibularis_brevis",
+        "m_flexor_digitorum_superficialis",
+        "m_iliacus",
+        "m_obliquus_internus_abdominis",
+        "m_pectineus",
+        "m_pectoralis_minor",
+        "m_psoas_major",
+        "m_sternohyoideus",
+        "m_subclavius",
+        "m_subscapularis",
+        "m_transversus_abdominis",
+        "m_vastus_intermedius",
+        "mm_intercostales_externi",
+        "mm_scaleni"
+      ]
+    },
+    {
+      "id": "muscles_posterior_superficial",
+      "titleCs": "Svaly – zezadu (povrchová vrstva)",
+      "moduleId": "muscles",
+      "perspective": "posterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Muscles/muscles_posterior_superficial.json",
+      "structureIds": [
+        "aponeurosis_plantaris",
+        "m_anconeus",
+        "m_biceps_femoris",
+        "m_deltoideus",
+        "m_extensor_carpi_radialis_longus",
+        "m_extensor_carpi_ulnaris",
+        "m_extensor_digitorum",
+        "m_gastrocnemius",
+        "m_gluteus_maximus",
+        "m_gluteus_medius",
+        "m_infraspinatus",
+        "m_latissimus_dorsi",
+        "m_semitendinosus",
+        "m_soleus",
+        "m_teres_major",
+        "m_trapezius",
+        "m_triceps_brachii",
+        "tendo_calcaneus"
+      ]
+    },
+    {
+      "id": "muscles_posterior_deep",
+      "titleCs": "Svaly – zezadu (hluboká vrstva)",
+      "moduleId": "muscles",
+      "perspective": "posterior",
+      "availableLayers": [
+        "deep"
+      ],
+      "defaultLayer": "deep",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Muscles/muscles_posterior_deep.json",
+      "structureIds": [
+        "m_adductor_magnus",
+        "m_erector_spinae",
+        "m_flexor_digitorum_longus",
+        "m_flexor_hallucis_longus",
+        "m_gluteus_medius",
+        "m_gluteus_minimus",
+        "m_infraspinatus",
+        "m_levator_scapulae",
+        "m_multifidus",
+        "m_piriformis",
+        "m_plantaris",
+        "m_popliteus",
+        "m_quadratus_lumborum",
+        "m_rhomboideus_major",
+        "m_rhomboideus_minor",
+        "m_semimembranosus",
+        "m_serratus_posterior_inferior",
+        "m_soleus",
+        "m_splenius_capitis",
+        "m_supinator",
+        "m_supraspinatus",
+        "m_teres_minor",
+        "m_tibialis_posterior",
+        "mm_intercostales_interni"
+      ]
+    },
+    {
+      "id": "muscles_lateral",
+      "titleCs": "Svaly – z boku",
+      "moduleId": "muscles",
+      "perspective": "lateral_left",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Muscles/muscles_lateral.json",
+      "structureIds": [
+        "m_biceps_brachii",
+        "m_biceps_femoris",
+        "m_brachialis",
+        "m_brachioradialis",
+        "m_deltoideus",
+        "m_fibularis_longus",
+        "m_gastrocnemius",
+        "m_gluteus_maximus",
+        "m_gluteus_medius",
+        "m_latissimus_dorsi",
+        "m_masseter",
+        "m_obliquus_externus_abdominis",
+        "m_quadriceps_femoris",
+        "m_serratus_anterior",
+        "m_sternocleidomastoideus",
+        "m_temporalis",
+        "m_tensor_fasciae_latae",
+        "m_tibialis_anterior",
+        "m_triceps_brachii",
+        "platysma",
+        "tendo_calcaneus",
+        "tractus_iliotibialis"
+      ]
+    },
+    {
+      "id": "nerves_anterior",
+      "titleCs": "Nervová soustava – zepředu",
+      "moduleId": "nerves",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Nerves/nerves_anterior.json",
+      "structureIds": [
+        "medulla_spinalis",
+        "n_cutaneus_femoris_lateralis",
+        "n_femoralis",
+        "n_fibularis_profundus",
+        "n_fibularis_superficialis",
+        "n_ilioinguinalis",
+        "n_medianus",
+        "n_musculocutaneus",
+        "n_obturatorius",
+        "n_phrenicus",
+        "n_saphenus",
+        "n_thoracicus_longus",
+        "n_trigeminus",
+        "n_ulnaris",
+        "n_vagus",
+        "nn_intercostales",
+        "plexus_brachialis",
+        "plexus_cervicalis",
+        "plexus_lumbalis",
+        "truncus_sympathicus"
+      ]
+    },
+    {
+      "id": "nerves_posterior",
+      "titleCs": "Nervová soustava – zezadu",
+      "moduleId": "nerves",
+      "perspective": "posterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Nerves/nerves_posterior.json",
+      "structureIds": [
+        "cauda_equina",
+        "conus_medullaris",
+        "medulla_spinalis",
+        "n_axillaris",
+        "n_cutaneus_femoris_posterior",
+        "n_fibularis_communis",
+        "n_gluteus_inferior",
+        "n_gluteus_superior",
+        "n_ischiadicus",
+        "n_radialis",
+        "n_subcostalis",
+        "n_suprascapularis",
+        "n_suralis",
+        "n_thoracodorsalis",
+        "n_tibialis",
+        "n_ulnaris",
+        "nn_intercostales",
+        "pars_cervicalis_medullae",
+        "pars_lumbalis_medullae",
+        "pars_thoracica_medullae",
+        "plexus_sacralis"
+      ]
+    },
+    {
+      "id": "nerves_cranial",
+      "titleCs": "Hlavové nervy (I–XII)",
+      "moduleId": "nerves",
+      "perspective": "inferior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "head_neck",
+      "sexVariant": "neutral",
+      "relativePath": "Nerves/nerves_cranial.json",
+      "structureIds": [
+        "n_abducens",
+        "n_accessorius",
+        "n_facialis",
+        "n_glossopharyngeus",
+        "n_hypoglossus",
+        "n_oculomotorius",
+        "n_olfactorius",
+        "n_opticus",
+        "n_trigeminus",
+        "n_trochlearis",
+        "n_vagus",
+        "n_vestibulocochlearis"
+      ]
+    },
+    {
+      "id": "nerves_plexuses",
+      "titleCs": "Nervové pleteně",
+      "moduleId": "nerves",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "spine",
+      "sexVariant": "neutral",
+      "relativePath": "Nerves/nerves_plexuses.json",
+      "structureIds": [
+        "n_axillaris",
+        "n_femoralis",
+        "n_genitofemoralis",
+        "n_ischiadicus",
+        "n_medianus",
+        "n_musculocutaneus",
+        "n_obturatorius",
+        "n_phrenicus",
+        "n_pudendus",
+        "n_radialis",
+        "n_ulnaris",
+        "plexus_brachialis",
+        "plexus_cervicalis",
+        "plexus_lumbalis",
+        "plexus_sacralis"
+      ]
+    },
+    {
+      "id": "veins_anterior_superficial",
+      "titleCs": "Žilní soustava – zepředu (povrchová)",
+      "moduleId": "veins",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Veins/veins_anterior_superficial.json",
+      "structureIds": [
+        "arcus_venosus_dorsalis_pedis",
+        "v_basilica",
+        "v_brachiocephalica",
+        "v_cava_inferior",
+        "v_cava_superior",
+        "v_cephalica",
+        "v_circumflexa_iliaca_superficialis",
+        "v_epigastrica_superficialis",
+        "v_facialis",
+        "v_jugularis_anterior",
+        "v_jugularis_externa",
+        "v_jugularis_interna",
+        "v_mediana_cubiti",
+        "v_saphena_magna",
+        "v_subclavia",
+        "v_temporalis_superficialis"
+      ]
+    },
+    {
+      "id": "veins_anterior_deep",
+      "titleCs": "Žilní soustava – zepředu (hluboká)",
+      "moduleId": "veins",
+      "perspective": "anterior",
+      "availableLayers": [
+        "deep"
+      ],
+      "defaultLayer": "deep",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Veins/veins_anterior_deep.json",
+      "structureIds": [
+        "sinus_sagittalis_superior",
+        "v_axillaris",
+        "v_brachiocephalica",
+        "v_cava_inferior",
+        "v_cava_superior",
+        "v_femoralis",
+        "v_gonadalis",
+        "v_iliaca_communis",
+        "v_iliaca_externa",
+        "v_iliaca_interna",
+        "v_jugularis_interna",
+        "v_portae_hepatis",
+        "v_profunda_femoris",
+        "v_renalis",
+        "v_subclavia",
+        "v_thoracica_interna",
+        "vv_brachiales",
+        "vv_hepaticae",
+        "vv_pulmonales",
+        "vv_radiales",
+        "vv_tibiales_anteriores",
+        "vv_ulnares"
+      ]
+    },
+    {
+      "id": "veins_posterior",
+      "titleCs": "Žilní soustava – zezadu",
+      "moduleId": "veins",
+      "perspective": "posterior",
+      "availableLayers": [
+        "deep",
+        "superficial"
+      ],
+      "defaultLayer": "deep",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Veins/veins_posterior.json",
+      "structureIds": [
+        "rete_venosum_dorsale_manus",
+        "sinus_coronarius",
+        "sinus_sagittalis_superior",
+        "sinus_sigmoideus",
+        "sinus_transversus",
+        "v_azygos",
+        "v_hemiazygos",
+        "v_hemiazygos_accessoria",
+        "v_poplitea",
+        "v_renalis",
+        "v_saphena_parva",
+        "v_vertebralis",
+        "vv_fibulares",
+        "vv_intercostales_posteriores",
+        "vv_tibiales_posteriores"
+      ]
+    },
+    {
+      "id": "veins_portal",
+      "titleCs": "Portální (vrátnicový) žilní systém",
+      "moduleId": "veins",
+      "perspective": "anterior",
+      "availableLayers": [
+        "deep"
+      ],
+      "defaultLayer": "deep",
+      "regionId": "abdomen",
+      "sexVariant": "neutral",
+      "relativePath": "Veins/veins_portal.json",
+      "structureIds": [
+        "v_cava_inferior",
+        "v_gastrica_sinistra",
+        "v_mesenterica_inferior",
+        "v_mesenterica_superior",
+        "v_portae_hepatis",
+        "v_splenica",
+        "vv_hepaticae"
+      ]
+    },
+    {
+      "id": "lymphatic_anterior",
+      "titleCs": "Lymfatická soustava – zepředu",
+      "moduleId": "lymphatic",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Lymphatic/lymphatic_anterior.json",
+      "structureIds": [
+        "appendix_vermiformis",
+        "cisterna_chyli",
+        "ductus_lymphaticus_dexter",
+        "ductus_thoracicus",
+        "folliculi_lymphoidei_aggregati",
+        "nodi_lymphoidei_axillares",
+        "nodi_lymphoidei_cervicales",
+        "nodi_lymphoidei_coeliaci",
+        "nodi_lymphoidei_cubitales",
+        "nodi_lymphoidei_iliaci",
+        "nodi_lymphoidei_inguinales",
+        "nodi_lymphoidei_mediastinales",
+        "nodi_lymphoidei_mesenterici",
+        "nodi_lymphoidei_parotidei",
+        "nodi_lymphoidei_submandibulares",
+        "nodi_lymphoidei_supraclaviculares",
+        "splen",
+        "thymus",
+        "tonsilla_palatina",
+        "tonsilla_pharyngea",
+        "trunci_lumbales",
+        "truncus_intestinalis",
+        "vasa_lymphatica_membri_inferioris",
+        "vasa_lymphatica_membri_superioris"
+      ]
+    },
+    {
+      "id": "lymphatic_posterior",
+      "titleCs": "Lymfatická soustava – zezadu",
+      "moduleId": "lymphatic",
+      "perspective": "posterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Lymphatic/lymphatic_posterior.json",
+      "structureIds": [
+        "medulla_ossium_rubra",
+        "nodi_lymphoidei_axillares",
+        "nodi_lymphoidei_cervicales",
+        "nodi_lymphoidei_lumbales",
+        "nodi_lymphoidei_occipitales",
+        "nodi_lymphoidei_poplitei",
+        "vasa_lymphatica_membri_inferioris"
+      ]
+    },
+    {
+      "id": "lymphatic_thorax_detail",
+      "titleCs": "Hrudní mízovod a uzliny hrudníku",
+      "moduleId": "lymphatic",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "thorax",
+      "sexVariant": "neutral",
+      "relativePath": "Lymphatic/lymphatic_thorax_detail.json",
+      "structureIds": [
+        "cisterna_chyli",
+        "ductus_lymphaticus_dexter",
+        "ductus_thoracicus",
+        "nodi_lymphoidei_axillares",
+        "nodi_lymphoidei_bronchopulmonales",
+        "nodi_lymphoidei_mediastinales",
+        "nodi_lymphoidei_parasternales",
+        "nodi_lymphoidei_supraclaviculares",
+        "thymus",
+        "trunci_lumbales",
+        "truncus_bronchomediastinalis",
+        "truncus_jugularis",
+        "truncus_subclavius"
+      ]
+    },
+    {
+      "id": "micro_cell_general",
+      "titleCs": "Lidská eukaryotická buňka – řez",
+      "moduleId": "cell_biology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "CellBiology/micro_cell_general.json",
+      "structureIds": [
+        "cell_centrioles",
+        "cell_centrosome",
+        "cell_cilia",
+        "cell_cytoplasm",
+        "cell_cytoskeleton",
+        "cell_golgi",
+        "cell_intermediate_filaments",
+        "cell_lysosome",
+        "cell_microfilaments",
+        "cell_microtubules",
+        "cell_microvilli",
+        "cell_mitochondrion",
+        "cell_nucleolus",
+        "cell_nucleus",
+        "cell_peroxisome",
+        "cell_plasma_membrane",
+        "cell_ribosome",
+        "cell_rough_er",
+        "cell_smooth_er",
+        "cell_vesicles"
+      ]
+    },
+    {
+      "id": "micro_cell_nucleus",
+      "titleCs": "Buněčné jádro – detail",
+      "moduleId": "cell_biology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "CellBiology/micro_cell_nucleus.json",
+      "structureIds": [
+        "cell_chromatin",
+        "cell_nuclear_envelope",
+        "cell_nuclear_pores",
+        "cell_nucleolus",
+        "cell_nucleus",
+        "cell_rough_er"
+      ]
+    },
+    {
+      "id": "micro_cell_mitochondrion",
+      "titleCs": "Mitochondrie – řez",
+      "moduleId": "cell_biology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "CellBiology/micro_cell_mitochondrion.json",
+      "structureIds": [
+        "cell_mitochondrial_cristae",
+        "cell_mitochondrial_matrix",
+        "cell_mitochondrion",
+        "mol_atp_synthase"
+      ]
+    },
+    {
+      "id": "micro_cell_er_golgi",
+      "titleCs": "Endoplazmatické retikulum a Golgiho aparát",
+      "moduleId": "cell_biology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "CellBiology/micro_cell_er_golgi.json",
+      "structureIds": [
+        "cell_golgi",
+        "cell_lysosome",
+        "cell_peroxisome",
+        "cell_ribosome",
+        "cell_rough_er",
+        "cell_smooth_er",
+        "cell_vesicles"
+      ]
+    },
+    {
+      "id": "micro_cell_specialized",
+      "titleCs": "Specializované lidské buňky",
+      "moduleId": "cell_biology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "CellBiology/micro_cell_specialized.json",
+      "structureIds": [
+        "cell_adipocyte",
+        "cell_cardiomyocyte",
+        "cell_epithelial",
+        "cell_erythrocyte",
+        "cell_hepatocyte",
+        "cell_leukocyte",
+        "cell_neuron"
+      ]
+    },
+    {
+      "id": "micro_bact_gram_pos",
+      "titleCs": "Grampozitivní bakterie – řez",
+      "moduleId": "bacteriology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Bacteriology/micro_bact_gram_pos.json",
+      "structureIds": [
+        "bact_capsule",
+        "bact_cell_wall",
+        "bact_endospore",
+        "bact_fimbriae",
+        "bact_flagellum",
+        "bact_nucleoid",
+        "bact_plasma_membrane",
+        "bact_plasmid",
+        "bact_ribosomes"
+      ]
+    },
+    {
+      "id": "micro_bact_gram_neg",
+      "titleCs": "Gramnegativní bakterie – řez",
+      "moduleId": "bacteriology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Bacteriology/micro_bact_gram_neg.json",
+      "structureIds": [
+        "bact_cell_wall",
+        "bact_fimbriae",
+        "bact_flagellum",
+        "bact_nucleoid",
+        "bact_outer_membrane",
+        "bact_periplasmic_space",
+        "bact_pilus",
+        "bact_plasma_membrane",
+        "bact_plasmid",
+        "bact_ribosomes"
+      ]
+    },
+    {
+      "id": "micro_bact_cell_wall",
+      "titleCs": "Srovnání buněčné stěny (G+ vs. G−)",
+      "moduleId": "bacteriology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Bacteriology/micro_bact_cell_wall.json",
+      "structureIds": [
+        "bact_outer_membrane",
+        "bact_peptidoglycan",
+        "bact_periplasmic_space",
+        "bact_plasma_membrane"
+      ]
+    },
+    {
+      "id": "micro_bact_morphology",
+      "titleCs": "Morfologie bakterií a uspořádání bičíků",
+      "moduleId": "bacteriology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Bacteriology/micro_bact_morphology.json",
+      "structureIds": [
+        "bact_flag_lophotrichous",
+        "bact_flag_monotrichous",
+        "bact_flag_peritrichous",
+        "bact_morph_bacilli",
+        "bact_morph_cocci",
+        "bact_morph_coccobacilli",
+        "bact_morph_diplococci",
+        "bact_morph_spirilla",
+        "bact_morph_spirochetes",
+        "bact_morph_staphylococci",
+        "bact_morph_streptococci",
+        "bact_morph_tetrads",
+        "bact_morph_vibrio"
+      ]
+    },
+    {
+      "id": "micro_vir_enveloped",
+      "titleCs": "Obalený virus (koronavirus / chřipka)",
+      "moduleId": "virology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Virology/micro_vir_enveloped.json",
+      "structureIds": [
+        "vir_envelope",
+        "vir_glycoproteins",
+        "vir_matrix_proteins",
+        "vir_nucleocapsid",
+        "vir_replication_cycle"
+      ]
+    },
+    {
+      "id": "micro_vir_non_enveloped",
+      "titleCs": "Neobalený ikosaedrický virus (adenovirus)",
+      "moduleId": "virology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Virology/micro_vir_non_enveloped.json",
+      "structureIds": [
+        "vir_capsid",
+        "vir_capsomere",
+        "vir_genome",
+        "vir_icosahedral"
+      ]
+    },
+    {
+      "id": "micro_vir_retrovirus",
+      "titleCs": "Retrovirus (HIV) – řez",
+      "moduleId": "virology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Virology/micro_vir_retrovirus.json",
+      "structureIds": [
+        "vir_capsid",
+        "vir_envelope",
+        "vir_enzymes",
+        "vir_genome",
+        "vir_glycoproteins",
+        "vir_matrix_proteins"
+      ]
+    },
+    {
+      "id": "micro_vir_bacteriophage",
+      "titleCs": "Bakteriofág (T4) – stavba",
+      "moduleId": "virology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Virology/micro_vir_bacteriophage.json",
+      "structureIds": [
+        "vir_bacteriophages",
+        "vir_genome",
+        "vir_phage_baseplate",
+        "vir_phage_head",
+        "vir_phage_sheath",
+        "vir_phage_tail_fibers"
+      ]
+    },
+    {
+      "id": "micro_vir_morphology",
+      "titleCs": "Symetrie a typy virových částic",
+      "moduleId": "virology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Virology/micro_vir_morphology.json",
+      "structureIds": [
+        "vir_complex",
+        "vir_enveloped",
+        "vir_helical",
+        "vir_non_enveloped"
+      ]
+    },
+    {
+      "id": "micro_myc_yeast",
+      "titleCs": "Kvasinka – stavba, pučení a pseudohýfa",
+      "moduleId": "mycology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Mycology/micro_myc_yeast.json",
+      "structureIds": [
+        "myc_budding_yeast",
+        "myc_cell_wall",
+        "myc_nucleus",
+        "myc_pseudohypha"
+      ]
+    },
+    {
+      "id": "micro_myc_hypha",
+      "titleCs": "Hýfa, septum a mycelium",
+      "moduleId": "mycology",
+      "perspective": "cross_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Mycology/micro_myc_hypha.json",
+      "structureIds": [
+        "myc_hypha",
+        "myc_mycelium",
+        "myc_septum"
+      ]
+    },
+    {
+      "id": "micro_myc_molds",
+      "titleCs": "Rozmnožovací struktury plísní (Aspergillus, Penicillium, Rhizopus)",
+      "moduleId": "mycology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Mycology/micro_myc_molds.json",
+      "structureIds": [
+        "myc_conidiophore",
+        "myc_conidium",
+        "myc_penicillium",
+        "myc_sporangium",
+        "myc_spore"
+      ]
+    },
+    {
+      "id": "micro_par_protozoa",
+      "titleCs": "Parazitičtí prvoci (Giardia, Entamoeba, Plasmodium, Trypanosoma)",
+      "moduleId": "parasitology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Parasitology/micro_par_protozoa.json",
+      "structureIds": [
+        "par_adhesive_disc",
+        "par_axostyle",
+        "par_entamoeba",
+        "par_giardia",
+        "par_kinetoplast",
+        "par_plasmodium_falciparum",
+        "par_trypanosoma_brucei",
+        "par_undulating_membrane"
+      ]
+    },
+    {
+      "id": "micro_par_helminths",
+      "titleCs": "Anatomie helmintů (tasemnice, hlístice, motolice)",
+      "moduleId": "parasitology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Parasitology/micro_par_helminths.json",
+      "structureIds": [
+        "par_enterobius",
+        "par_helminth_egg",
+        "par_proglottid",
+        "par_rostellum",
+        "par_schistosoma",
+        "par_scolex",
+        "par_suckers"
+      ]
+    },
+    {
+      "id": "micro_par_lifecycles",
+      "titleCs": "Vývojová stadia parazitů",
+      "moduleId": "parasitology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "microbial",
+      "sexVariant": "neutral",
+      "relativePath": "Parasitology/micro_par_lifecycles.json",
+      "structureIds": [
+        "par_cercaria",
+        "par_cyst",
+        "par_cysticercus",
+        "par_gametocyte",
+        "par_merozoite",
+        "par_miracidium",
+        "par_oocyst",
+        "par_sporozoite",
+        "par_trophozoite"
+      ]
+    },
+    {
+      "id": "micro_imm_cells",
+      "titleCs": "Buňky imunitního systému",
+      "moduleId": "immunology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "Immunology/micro_imm_cells.json",
+      "structureIds": [
+        "imm_b_lymphocyte",
+        "imm_basophil",
+        "imm_cytotoxic_t",
+        "imm_dendritic_cell",
+        "imm_eosinophil",
+        "imm_helper_t",
+        "imm_macrophage",
+        "imm_mast_cell",
+        "imm_memory_lymphocyte",
+        "imm_monocyte",
+        "imm_neutrophil",
+        "imm_nk_cell",
+        "imm_plasma_cell",
+        "imm_regulatory_t",
+        "imm_t_lymphocyte"
+      ]
+    },
+    {
+      "id": "micro_imm_antibody",
+      "titleCs": "Struktura protilátky a třídy imunoglobulinů",
+      "moduleId": "immunology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "molecular",
+      "sexVariant": "neutral",
+      "relativePath": "Immunology/micro_imm_antibody.json",
+      "structureIds": [
+        "imm_antibody",
+        "imm_antigen",
+        "imm_epitope",
+        "imm_fab_fragment",
+        "imm_fc_fragment",
+        "imm_iga",
+        "imm_igg",
+        "imm_igm"
+      ]
+    },
+    {
+      "id": "micro_imm_presentation",
+      "titleCs": "Prezentace antigenu (MHC I/II, TCR, BCR, komplement)",
+      "moduleId": "immunology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "cellular",
+      "sexVariant": "neutral",
+      "relativePath": "Immunology/micro_imm_presentation.json",
+      "structureIds": [
+        "imm_bcr",
+        "imm_complement",
+        "imm_cytokines",
+        "imm_mhc1",
+        "imm_mhc2",
+        "imm_tcr"
+      ]
+    },
+    {
+      "id": "micro_hist_epithelia",
+      "titleCs": "Přehled epitelových tkání (schéma H&E)",
+      "moduleId": "histology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "histological",
+      "sexVariant": "neutral",
+      "relativePath": "Histology/micro_hist_epithelia.json",
+      "structureIds": [
+        "hist_basement_membrane",
+        "hist_goblet_cell",
+        "hist_pseudostratified_columnar",
+        "hist_simple_columnar",
+        "hist_simple_cuboidal",
+        "hist_simple_squamous",
+        "hist_stratified_squamous",
+        "hist_transitional_urothelium"
+      ]
+    },
+    {
+      "id": "micro_hist_connective",
+      "titleCs": "Pojivové tkáně, chrupavka, kost a krev (schéma)",
+      "moduleId": "histology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "histological",
+      "sexVariant": "neutral",
+      "relativePath": "Histology/micro_hist_connective.json",
+      "structureIds": [
+        "hist_adipose_tissue",
+        "hist_blood",
+        "hist_bone_tissue",
+        "hist_chondrocyte",
+        "hist_dense_connective",
+        "hist_hyaline_cartilage",
+        "hist_loose_connective",
+        "hist_osteon"
+      ]
+    },
+    {
+      "id": "micro_hist_muscle_nerve",
+      "titleCs": "Svalové tkáně a nervová tkáň (schéma)",
+      "moduleId": "histology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "histological",
+      "sexVariant": "neutral",
+      "relativePath": "Histology/micro_hist_muscle_nerve.json",
+      "structureIds": [
+        "hist_cardiac_muscle",
+        "hist_intercalated_disc",
+        "hist_myelin_sheath",
+        "hist_nervous_tissue",
+        "hist_sarcomere",
+        "hist_skeletal_muscle",
+        "hist_smooth_muscle",
+        "hist_synapse"
+      ]
+    },
+    {
+      "id": "micro_hist_organs",
+      "titleCs": "Orgánová histologie – klíčové mikrostruktury (schéma)",
+      "moduleId": "histology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "histological",
+      "sexVariant": "neutral",
+      "relativePath": "Histology/micro_hist_organs.json",
+      "structureIds": [
+        "hist_dermis",
+        "hist_epidermis",
+        "hist_germinal_center",
+        "hist_hepatic_lobule",
+        "hist_intestinal_villus",
+        "hist_islet_langerhans",
+        "hist_lung_alveolus",
+        "hist_renal_glomerulus",
+        "hist_thyroid_follicle"
+      ]
+    },
+    {
+      "id": "micro_mol_dna_nucleotide",
+      "titleCs": "Dvoušroubovice DNA, nukleotid a ATP",
+      "moduleId": "molecular_biology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "molecular",
+      "sexVariant": "neutral",
+      "relativePath": "MolecularBiology/micro_mol_dna_nucleotide.json",
+      "structureIds": [
+        "mol_adenine",
+        "mol_atp",
+        "mol_cytosine",
+        "mol_deoxyribose",
+        "mol_dna",
+        "mol_guanine",
+        "mol_nucleoside",
+        "mol_nucleotide",
+        "mol_phosphate_group",
+        "mol_ribose",
+        "mol_thymine",
+        "mol_uracil"
+      ]
+    },
+    {
+      "id": "micro_mol_chromosome",
+      "titleCs": "Chromatin, nukleosom a chromozom",
+      "moduleId": "molecular_biology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "molecular",
+      "sexVariant": "neutral",
+      "relativePath": "MolecularBiology/micro_mol_chromosome.json",
+      "structureIds": [
+        "mol_centromere",
+        "mol_chromatid",
+        "mol_chromosome",
+        "mol_gene",
+        "mol_histone",
+        "mol_nucleosome",
+        "mol_telomere"
+      ]
+    },
+    {
+      "id": "micro_mol_expression",
+      "titleCs": "Transkripce a translace (ústřední dogma)",
+      "moduleId": "molecular_biology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "molecular",
+      "sexVariant": "neutral",
+      "relativePath": "MolecularBiology/micro_mol_expression.json",
+      "structureIds": [
+        "mol_amino_acid",
+        "mol_mrna",
+        "mol_peptide_bond",
+        "mol_protein",
+        "mol_rna",
+        "mol_rna_polymerase",
+        "mol_rrna",
+        "mol_trna"
+      ]
+    },
+    {
+      "id": "micro_mol_division",
+      "titleCs": "Mitóza, meióza a buněčný cyklus",
+      "moduleId": "molecular_biology",
+      "perspective": "diagram",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "molecular",
+      "sexVariant": "neutral",
+      "relativePath": "MolecularBiology/micro_mol_division.json",
+      "structureIds": [
+        "mol_cell_cycle",
+        "mol_meiosis",
+        "mol_mitosis"
+      ]
+    }
+  ]
+}

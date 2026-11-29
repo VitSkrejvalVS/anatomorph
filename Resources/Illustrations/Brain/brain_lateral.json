@@ -1,0 +1,380 @@
+{
+  "id": "brain_lateral",
+  "titleCs": "Mozek – z levého boku",
+  "moduleId": "brain",
+  "perspective": "lateral_left",
+  "availableLayers": [
+    "external"
+  ],
+  "defaultLayer": "external",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 440
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_brain_lateral",
+      "svgPath": "M 46 226 C 42 126 112 58 214 58 C 304 58 358 118 356 208 C 356 254 334 288 308 302 C 312 340 280 374 238 368 C 214 364 198 346 190 326 L 182 376 L 154 374 L 158 312 C 104 306 50 282 46 226 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "lobus_frontalis_left_brain_lateral",
+      "structureId": "lobus_frontalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 83.1 226.9 Q 71.7 210.1 73.0 185.3 Q 74.4 160.5 93.8 141.1 Q 113.2 121.7 143.4 121.0 Q 173.5 120.3 186.9 134.4 Q 200.3 148.5 192.9 184.7 Q 185.6 220.8 164.8 234.2 Q 144.0 247.6 119.2 245.6 Q 94.5 243.6 83.1 226.9 Z",
+      "fillHex": "#C89AC9",
+      "strokeHex": "#6B4170",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 132.1,
+        "y": 184.2
+      },
+      "boundingBox": {
+        "x": 71.7,
+        "y": 120.3,
+        "width": 128.6,
+        "height": 127.3
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_parietalis_left_brain_lateral",
+      "structureId": "lobus_parietalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 201.4 133.1 Q 204.7 107.7 226.1 102.3 Q 247.6 96.9 271.2 103.9 Q 294.9 111.0 300.4 136.3 Q 305.9 161.7 289.4 182.8 Q 272.9 203.8 243.8 201.7 Q 214.6 199.5 206.3 179.0 Q 198.1 158.5 201.4 133.1 Z",
+      "fillHex": "#A5B5D9",
+      "strokeHex": "#485A82",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 248.4,
+        "y": 148.5
+      },
+      "boundingBox": {
+        "x": 198.1,
+        "y": 96.9,
+        "width": 107.8,
+        "height": 106.9
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_temporalis_left_brain_lateral",
+      "structureId": "lobus_temporalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 155.7 291.6 Q 149.7 277.3 167.1 260.9 Q 184.5 244.5 218.7 239.6 Q 252.9 234.6 266.3 247.8 Q 279.7 260.9 275.6 281.4 Q 271.6 301.9 244.8 308.0 Q 218.0 314.2 189.9 310.1 Q 161.7 306.0 155.7 291.6 Z",
+      "fillHex": "#98C7B8",
+      "strokeHex": "#3C6E5E",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 216.9,
+        "y": 277.0
+      },
+      "boundingBox": {
+        "x": 149.7,
+        "y": 234.6,
+        "width": 130.0,
+        "height": 79.5
+      },
+      "transform": null
+    },
+    {
+      "id": "cerebellum_midline_brain_lateral",
+      "structureId": "cerebellum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 272.3 327.6 Q 272.3 314.1 286.0 306.8 Q 299.7 299.5 315.9 303.1 Q 332.1 306.6 336.0 316.8 Q 340.0 327.1 334.2 338.1 Q 328.5 349.2 313.0 350.8 Q 297.5 352.5 284.9 346.8 Q 272.3 341.1 272.3 327.6 Z",
+      "fillHex": "#C28F7C",
+      "strokeHex": "#6B4537",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 306.1,
+        "y": 327.2
+      },
+      "boundingBox": {
+        "x": 272.3,
+        "y": 299.5,
+        "width": 67.7,
+        "height": 52.9
+      },
+      "transform": null
+    },
+    {
+      "id": "truncus_encephali_midline_brain_lateral",
+      "structureId": "truncus_encephali",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 218.1 306.0 L 229.9 306.0 Q 241.0 306.0 241.0 317.1 L 241.0 390.9 Q 241.0 402.0 229.9 402.0 L 218.1 402.0 Q 207.0 402.0 207.0 390.9 L 207.0 317.1 Q 207.0 306.0 218.1 306.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 224,
+        "y": 354
+      },
+      "boundingBox": {
+        "x": 207.0,
+        "y": 306.0,
+        "width": 34,
+        "height": 96
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_occipitalis_left_brain_lateral",
+      "structureId": "lobus_occipitalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 299.4 195.8 Q 303.5 178.9 321.5 180.8 Q 339.6 182.6 350.4 201.0 Q 361.3 219.3 359.6 238.6 Q 357.9 257.8 343.6 263.9 Q 329.4 270.1 313.0 259.2 Q 296.7 248.4 296.0 230.6 Q 295.4 212.7 299.4 195.8 Z",
+      "fillHex": "#D9AE94",
+      "strokeHex": "#80553B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 326.3,
+        "y": 224.3
+      },
+      "boundingBox": {
+        "x": 295.4,
+        "y": 178.9,
+        "width": 66.0,
+        "height": 91.2
+      },
+      "transform": null
+    },
+    {
+      "id": "sulcus_centralis_left_brain_lateral",
+      "structureId": "sulcus_centralis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 212.0 92.0 Q 198.0 156.0 192.0 190.0 L 186.0 224.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 198,
+        "y": 156
+      },
+      "boundingBox": {
+        "x": 180.0,
+        "y": 86.0,
+        "width": 38.0,
+        "height": 144.0
+      },
+      "transform": null
+    },
+    {
+      "id": "sulcus_lateralis_left_brain_lateral",
+      "structureId": "sulcus_lateralis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 136.0 266.0 Q 206.0 242.0 240.0 228.0 L 274.0 214.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 206,
+        "y": 242
+      },
+      "boundingBox": {
+        "x": 130.0,
+        "y": 208.0,
+        "width": 150.0,
+        "height": 64.0
+      },
+      "transform": null
+    },
+    {
+      "id": "gyrus_precentralis_left_brain_lateral",
+      "structureId": "gyrus_precentralis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 180.2 104.0 L 187.8 104.0 Q 195.0 104.0 195.0 111.2 L 195.0 204.8 Q 195.0 212.0 187.8 212.0 L 180.2 212.0 Q 173.0 212.0 173.0 204.8 L 173.0 111.2 Q 173.0 104.0 180.2 104.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 184,
+        "y": 158
+      },
+      "boundingBox": {
+        "x": 173.0,
+        "y": 104.0,
+        "width": 22,
+        "height": 108
+      },
+      "transform": null
+    },
+    {
+      "id": "gyrus_postcentralis_left_brain_lateral",
+      "structureId": "gyrus_postcentralis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 210.2 105.0 L 217.8 105.0 Q 225.0 105.0 225.0 112.2 L 225.0 203.8 Q 225.0 211.0 217.8 211.0 L 210.2 211.0 Q 203.0 211.0 203.0 203.8 L 203.0 112.2 Q 203.0 105.0 210.2 105.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 214,
+        "y": 158
+      },
+      "boundingBox": {
+        "x": 203.0,
+        "y": 105.0,
+        "width": 22,
+        "height": 106
+      },
+      "transform": null
+    },
+    {
+      "id": "area_broca_left_brain_lateral",
+      "structureId": "area_broca",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 116.0 226.0 C 116.0 213.8 127.6 204.0 142.0 204.0 C 156.4 204.0 168.0 213.8 168.0 226.0 C 168.0 238.2 156.4 248.0 142.0 248.0 C 127.6 248.0 116.0 238.2 116.0 226.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 142,
+        "y": 226
+      },
+      "boundingBox": {
+        "x": 116,
+        "y": 204,
+        "width": 52,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "area_wernicke_left_brain_lateral",
+      "structureId": "area_wernicke",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 226.0 246.0 C 226.0 235.0 238.5 226.0 254.0 226.0 C 269.5 226.0 282.0 235.0 282.0 246.0 C 282.0 257.0 269.5 266.0 254.0 266.0 C 238.5 266.0 226.0 257.0 226.0 246.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 254,
+        "y": 246
+      },
+      "boundingBox": {
+        "x": 226,
+        "y": 226,
+        "width": 56,
+        "height": 40
+      },
+      "transform": null
+    },
+    {
+      "id": "pons_midline_brain_lateral",
+      "structureId": "pons",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 192.0 330.0 C 192.0 314.5 202.7 302.0 216.0 302.0 C 229.3 302.0 240.0 314.5 240.0 330.0 C 240.0 345.5 229.3 358.0 216.0 358.0 C 202.7 358.0 192.0 345.5 192.0 330.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 216,
+        "y": 330
+      },
+      "boundingBox": {
+        "x": 192,
+        "y": 302,
+        "width": 48,
+        "height": 56
+      },
+      "transform": null
+    },
+    {
+      "id": "medulla_oblongata_midline_brain_lateral",
+      "structureId": "medulla_oblongata",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 224.5 362.0 L 231.5 362.0 Q 238.0 362.0 238.0 368.5 L 238.0 403.5 Q 238.0 410.0 231.5 410.0 L 224.5 410.0 Q 218.0 410.0 218.0 403.5 L 218.0 368.5 Q 218.0 362.0 224.5 362.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 228,
+        "y": 386
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 362.0,
+        "width": 20,
+        "height": 48
+      },
+      "transform": null
+    }
+  ]
+}

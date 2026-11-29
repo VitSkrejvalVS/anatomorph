@@ -1,0 +1,114 @@
+{
+  "id": "micro_myc_hypha",
+  "titleCs": "Hýfa, septum a mycelium",
+  "moduleId": "mycology",
+  "perspective": "cross_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "microbial",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_myc_hypha",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "myc_hypha_midline_micro_myc_hypha",
+      "structureId": "myc_hypha",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 73.7 189.0 L 366.4 189.0 Q 380.0 189.0 380.0 202.7 L 380.0 217.3 Q 380.0 231.0 366.4 231.0 L 73.7 231.0 Q 60.0 231.0 60.0 217.3 L 60.0 202.7 Q 60.0 189.0 73.7 189.0 Z M 255.8 97.0 L 268.2 97.0 Q 279.9 97.0 279.9 108.6 L 279.9 195.4 Q 279.9 207.0 268.2 207.0 L 255.8 207.0 Q 244.2 207.0 244.2 195.4 L 244.2 108.6 Q 244.2 97.0 255.8 97.0 Z",
+      "fillHex": "#B8743B",
+      "strokeHex": "#693B14",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 196,
+        "y": 210
+      },
+      "boundingBox": {
+        "x": 60.0,
+        "y": 95,
+        "width": 320,
+        "height": 140
+      },
+      "transform": null
+    },
+    {
+      "id": "myc_mycelium_midline_micro_myc_hypha",
+      "structureId": "myc_mycelium",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 65.0 330.0 Q 173.5 306.0 227.8 325.2 Q 282.0 344.4 328.5 332.4 L 375.0 320.4 M 96.0 358.8 Q 220.0 330.0 274.2 346.8 L 328.5 363.6 M 189.0 296.4 Q 220.0 325.2 251.0 354.0",
+      "fillHex": null,
+      "strokeHex": "#693B14",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 330
+      },
+      "boundingBox": {
+        "x": 65.0,
+        "y": 282.0,
+        "width": 310,
+        "height": 96
+      },
+      "transform": null
+    },
+    {
+      "id": "myc_septum_midline_micro_myc_hypha",
+      "structureId": "myc_septum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 134.9 192.0 L 137.1 192.0 Q 139.0 192.0 139.0 193.9 L 139.0 226.1 Q 139.0 228.0 137.1 228.0 L 134.9 228.0 Q 133.0 228.0 133.0 226.1 L 133.0 193.9 Q 133.0 192.0 134.9 192.0 Z M 218.9 192.0 L 221.1 192.0 Q 223.0 192.0 223.0 193.9 L 223.0 226.1 Q 223.0 228.0 221.1 228.0 L 218.9 228.0 Q 217.0 228.0 217.0 226.1 L 217.0 193.9 Q 217.0 192.0 218.9 192.0 Z M 302.9 192.0 L 305.1 192.0 Q 307.0 192.0 307.0 193.9 L 307.0 226.1 Q 307.0 228.0 305.1 228.0 L 302.9 228.0 Q 301.0 228.0 301.0 226.1 L 301.0 193.9 Q 301.0 192.0 302.9 192.0 Z",
+      "fillHex": "#B8743B",
+      "strokeHex": "#693B14",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 210
+      },
+      "boundingBox": {
+        "x": 124.0,
+        "y": 190.0,
+        "width": 192.0,
+        "height": 40
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

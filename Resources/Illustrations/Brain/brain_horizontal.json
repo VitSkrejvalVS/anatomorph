@@ -1,0 +1,480 @@
+{
+  "id": "brain_horizontal",
+  "titleCs": "Mozek – příčný řez",
+  "moduleId": "brain",
+  "perspective": "horizontal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 460
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_brain_horizontal",
+      "svgPath": "M 200.0 43.1 C 309.2 19.9 368.0 124.2 368.0 220.8 C 368.0 340.6 304.2 421.7 200.0 394.7 C 95.8 421.7 32.0 340.6 32.0 220.8 C 32.0 124.2 90.8 19.9 200.0 43.1 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "insula_left_brain_horizontal",
+      "structureId": "insula",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 86.0 236.0 C 86.0 211.7 93.2 192.0 102.0 192.0 C 110.8 192.0 118.0 211.7 118.0 236.0 C 118.0 260.3 110.8 280.0 102.0 280.0 C 93.2 280.0 86.0 260.3 86.0 236.0 Z",
+      "fillHex": "#D494B2",
+      "strokeHex": "#783F5B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 102.0,
+        "y": 236
+      },
+      "boundingBox": {
+        "x": 86.0,
+        "y": 192,
+        "width": 32,
+        "height": 88
+      },
+      "transform": null
+    },
+    {
+      "id": "insula_right_brain_horizontal",
+      "structureId": "insula",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 282.0 236.0 C 282.0 211.7 289.2 192.0 298.0 192.0 C 306.8 192.0 314.0 211.7 314.0 236.0 C 314.0 260.3 306.8 280.0 298.0 280.0 C 289.2 280.0 282.0 260.3 282.0 236.0 Z",
+      "fillHex": "#D494B2",
+      "strokeHex": "#783F5B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 298.0,
+        "y": 236
+      },
+      "boundingBox": {
+        "x": 282.0,
+        "y": 192,
+        "width": 32,
+        "height": 88
+      },
+      "transform": null
+    },
+    {
+      "id": "corpus_callosum_midline_brain_horizontal",
+      "structureId": "corpus_callosum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 173.2 141.0 L 226.8 141.0 Q 234.0 141.0 234.0 148.2 L 234.0 155.8 Q 234.0 163.0 226.8 163.0 L 173.2 163.0 Q 166.0 163.0 166.0 155.8 L 166.0 148.2 Q 166.0 141.0 173.2 141.0 Z",
+      "fillHex": "#EFE6D6",
+      "strokeHex": "#8F8470",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 200,
+        "y": 152
+      },
+      "boundingBox": {
+        "x": 166.0,
+        "y": 141.0,
+        "width": 68,
+        "height": 22
+      },
+      "transform": null
+    },
+    {
+      "id": "thalamus_left_brain_horizontal",
+      "structureId": "thalamus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 154.0 272.0 C 154.0 253.2 163.8 238.0 176.0 238.0 C 188.2 238.0 198.0 253.2 198.0 272.0 C 198.0 290.8 188.2 306.0 176.0 306.0 C 163.8 306.0 154.0 290.8 154.0 272.0 Z",
+      "fillHex": "#B599CF",
+      "strokeHex": "#5A3F73",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 176.0,
+        "y": 272
+      },
+      "boundingBox": {
+        "x": 154.0,
+        "y": 238,
+        "width": 44,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "thalamus_right_brain_horizontal",
+      "structureId": "thalamus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 202.0 272.0 C 202.0 253.2 211.8 238.0 224.0 238.0 C 236.2 238.0 246.0 253.2 246.0 272.0 C 246.0 290.8 236.2 306.0 224.0 306.0 C 211.8 306.0 202.0 290.8 202.0 272.0 Z",
+      "fillHex": "#B599CF",
+      "strokeHex": "#5A3F73",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 224.0,
+        "y": 272
+      },
+      "boundingBox": {
+        "x": 202.0,
+        "y": 238,
+        "width": 44,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "hippocampus_left_brain_horizontal",
+      "structureId": "hippocampus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 136.0 326.0 C 136.0 313.8 143.2 304.0 152.0 304.0 C 160.8 304.0 168.0 313.8 168.0 326.0 C 168.0 338.2 160.8 348.0 152.0 348.0 C 143.2 348.0 136.0 338.2 136.0 326.0 Z",
+      "fillHex": "#85B89A",
+      "strokeHex": "#38694C",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 152.0,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 136.0,
+        "y": 304,
+        "width": 32,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "hippocampus_right_brain_horizontal",
+      "structureId": "hippocampus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 232.0 326.0 C 232.0 313.8 239.2 304.0 248.0 304.0 C 256.8 304.0 264.0 313.8 264.0 326.0 C 264.0 338.2 256.8 348.0 248.0 348.0 C 239.2 348.0 232.0 338.2 232.0 326.0 Z",
+      "fillHex": "#85B89A",
+      "strokeHex": "#38694C",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 248.0,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 232.0,
+        "y": 304,
+        "width": 32,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "nucleus_caudatus_left_brain_horizontal",
+      "structureId": "nucleus_caudatus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 158.0 192.0 C 158.0 178.7 164.3 168.0 172.0 168.0 C 179.7 168.0 186.0 178.7 186.0 192.0 C 186.0 205.3 179.7 216.0 172.0 216.0 C 164.3 216.0 158.0 205.3 158.0 192.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 172.0,
+        "y": 192
+      },
+      "boundingBox": {
+        "x": 158.0,
+        "y": 168,
+        "width": 28,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "nucleus_caudatus_right_brain_horizontal",
+      "structureId": "nucleus_caudatus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 214.0 192.0 C 214.0 178.7 220.3 168.0 228.0 168.0 C 235.7 168.0 242.0 178.7 242.0 192.0 C 242.0 205.3 235.7 216.0 228.0 216.0 C 220.3 216.0 214.0 205.3 214.0 192.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 228.0,
+        "y": 192
+      },
+      "boundingBox": {
+        "x": 214.0,
+        "y": 168,
+        "width": 28,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "putamen_left_brain_horizontal",
+      "structureId": "putamen",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 116.0 236.0 C 116.0 215.0 123.2 198.0 132.0 198.0 C 140.8 198.0 148.0 215.0 148.0 236.0 C 148.0 257.0 140.8 274.0 132.0 274.0 C 123.2 274.0 116.0 257.0 116.0 236.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 132.0,
+        "y": 236
+      },
+      "boundingBox": {
+        "x": 116.0,
+        "y": 198,
+        "width": 32,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "putamen_right_brain_horizontal",
+      "structureId": "putamen",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 252.0 236.0 C 252.0 215.0 259.2 198.0 268.0 198.0 C 276.8 198.0 284.0 215.0 284.0 236.0 C 284.0 257.0 276.8 274.0 268.0 274.0 C 259.2 274.0 252.0 257.0 252.0 236.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 268.0,
+        "y": 236
+      },
+      "boundingBox": {
+        "x": 252.0,
+        "y": 198,
+        "width": 32,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "globus_pallidus_left_brain_horizontal",
+      "structureId": "globus_pallidus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 139.0 242.0 C 139.0 228.7 144.8 218.0 152.0 218.0 C 159.2 218.0 165.0 228.7 165.0 242.0 C 165.0 255.3 159.2 266.0 152.0 266.0 C 144.8 266.0 139.0 255.3 139.0 242.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 152.0,
+        "y": 242
+      },
+      "boundingBox": {
+        "x": 139.0,
+        "y": 218,
+        "width": 26,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "globus_pallidus_right_brain_horizontal",
+      "structureId": "globus_pallidus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 235.0 242.0 C 235.0 228.7 240.8 218.0 248.0 218.0 C 255.2 218.0 261.0 228.7 261.0 242.0 C 261.0 255.3 255.2 266.0 248.0 266.0 C 240.8 266.0 235.0 255.3 235.0 242.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 248.0,
+        "y": 242
+      },
+      "boundingBox": {
+        "x": 235.0,
+        "y": 218,
+        "width": 26,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "capsula_interna_left_brain_horizontal",
+      "structureId": "capsula_interna",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 153.2 224.0 L 164.0 246.0 L 153.2 268.0 L 146.0 263.6 L 156.8 246.0 L 146.0 228.4 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 156.8,
+        "y": 246
+      },
+      "boundingBox": {
+        "x": 146.0,
+        "y": 224.0,
+        "width": 18,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "capsula_interna_right_brain_horizontal",
+      "structureId": "capsula_interna",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 246.8 224.0 L 236.0 246.0 L 246.8 268.0 L 254.0 263.6 L 243.2 246.0 L 254.0 228.4 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 243.2,
+        "y": 246
+      },
+      "boundingBox": {
+        "x": 236.0,
+        "y": 224.0,
+        "width": 18,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_lateralis_left_brain_horizontal",
+      "structureId": "ventriculus_lateralis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 182.2 190.6 Q 181.8 179.8 178.3 183.9 Q 174.8 188.1 173.1 203.7 Q 171.3 219.4 172.8 234.3 Q 174.2 249.3 176.7 245.7 Q 179.3 242.1 177.8 228.9 Q 176.2 215.8 179.4 208.6 Q 182.6 201.4 182.2 190.6 Z",
+      "fillHex": "#7DB9E3",
+      "strokeHex": "#34698F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 177.2,
+        "y": 213.7
+      },
+      "boundingBox": {
+        "x": 171.3,
+        "y": 179.8,
+        "width": 11.2,
+        "height": 69.5
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_lateralis_right_brain_horizontal",
+      "structureId": "ventriculus_lateralis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 217.8 190.6 Q 218.2 179.8 221.7 183.9 Q 225.2 188.1 226.9 203.7 Q 228.7 219.4 227.2 234.3 Q 225.8 249.3 223.3 245.7 Q 220.7 242.1 222.2 228.9 Q 223.8 215.8 220.6 208.6 Q 217.4 201.4 217.8 190.6 Z",
+      "fillHex": "#7DB9E3",
+      "strokeHex": "#34698F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 222.8,
+        "y": 213.7
+      },
+      "boundingBox": {
+        "x": 217.4,
+        "y": 179.8,
+        "width": 11.2,
+        "height": 69.5
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_tertius_midline_brain_horizontal",
+      "structureId": "ventriculus_tertius",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 198.6 256.0 L 201.4 256.0 Q 204.0 256.0 204.0 258.6 L 204.0 289.4 Q 204.0 292.0 201.4 292.0 L 198.6 292.0 Q 196.0 292.0 196.0 289.4 L 196.0 258.6 Q 196.0 256.0 198.6 256.0 Z",
+      "fillHex": "#7DB9E3",
+      "strokeHex": "#34698F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 200,
+        "y": 274
+      },
+      "boundingBox": {
+        "x": 196.0,
+        "y": 256.0,
+        "width": 8,
+        "height": 36
+      },
+      "transform": null
+    }
+  ]
+}

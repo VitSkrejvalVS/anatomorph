@@ -1,0 +1,1530 @@
+{
+  "id": "muscles_anterior_superficial",
+  "titleCs": "Svaly – zepředu (povrchová vrstva)",
+  "moduleId": "muscles",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "whole_body",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 840
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_body_muscles_anterior_superficial",
+      "svgPath": "M 200 24 C 228 24 242 54 236 92 C 232 110 222 122 218 132 L 222 154 C 256 160 288 176 298 214 C 304 238 302 276 308 324 L 320 442 C 324 476 318 506 300 508 C 288 508 282 486 284 456 L 274 342 L 266 254 C 258 292 254 328 256 356 C 268 402 272 454 264 516 C 260 554 256 588 252 618 C 258 666 256 716 248 764 L 260 806 L 224 812 L 216 764 C 214 714 214 666 216 618 C 212 564 210 510 206 462 L 194 462 C 190 510 188 564 184 618 C 186 666 186 714 184 764 L 176 812 L 140 806 L 152 764 C 144 716 142 666 148 618 C 144 588 140 554 136 516 C 128 454 132 402 144 356 C 146 328 142 292 134 254 L 126 342 L 116 456 C 118 486 112 508 100 508 C 82 506 76 476 80 442 L 92 324 C 98 276 96 238 102 214 C 112 176 144 160 178 154 L 182 132 C 178 122 168 110 164 92 C 158 54 172 24 200 24 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.13
+    }
+  ],
+  "elements": [
+    {
+      "id": "m_occipitofrontalis_midline_muscles_anterior_superficial",
+      "structureId": "m_occipitofrontalis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 178.0 56.0 C 178.0 50.5 187.8 46.0 200.0 46.0 C 212.2 46.0 222.0 50.5 222.0 56.0 C 222.0 61.5 212.2 66.0 200.0 66.0 C 187.8 66.0 178.0 61.5 178.0 56.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 56
+      },
+      "boundingBox": {
+        "x": 178,
+        "y": 46,
+        "width": 44,
+        "height": 20
+      },
+      "transform": null
+    },
+    {
+      "id": "m_orbicularis_oculi_right_muscles_anterior_superficial",
+      "structureId": "m_orbicularis_oculi",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 183.0 74.0 C 183.0 71.2 186.1 69.0 190.0 69.0 C 193.9 69.0 197.0 71.2 197.0 74.0 C 197.0 76.8 193.9 79.0 190.0 79.0 C 186.1 79.0 183.0 76.8 183.0 74.0 Z M 186.1 74.0 C 186.1 72.5 187.8 71.2 190.0 71.2 C 192.2 71.2 193.9 72.5 193.9 74.0 C 193.9 75.5 192.2 76.8 190.0 76.8 C 187.8 76.8 186.1 75.5 186.1 74.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 190.0,
+        "y": 74
+      },
+      "boundingBox": {
+        "x": 183.0,
+        "y": 69,
+        "width": 14,
+        "height": 10
+      },
+      "transform": null
+    },
+    {
+      "id": "m_orbicularis_oculi_left_muscles_anterior_superficial",
+      "structureId": "m_orbicularis_oculi",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 203.0 74.0 C 203.0 71.2 206.1 69.0 210.0 69.0 C 213.9 69.0 217.0 71.2 217.0 74.0 C 217.0 76.8 213.9 79.0 210.0 79.0 C 206.1 79.0 203.0 76.8 203.0 74.0 Z M 206.1 74.0 C 206.1 72.5 207.8 71.2 210.0 71.2 C 212.2 71.2 213.9 72.5 213.9 74.0 C 213.9 75.5 212.2 76.8 210.0 76.8 C 207.8 76.8 206.1 75.5 206.1 74.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 210.0,
+        "y": 74
+      },
+      "boundingBox": {
+        "x": 203.0,
+        "y": 69,
+        "width": 14,
+        "height": 10
+      },
+      "transform": null
+    },
+    {
+      "id": "m_orbicularis_oris_midline_muscles_anterior_superficial",
+      "structureId": "m_orbicularis_oris",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 188.0 96.0 C 188.0 92.7 193.4 90.0 200.0 90.0 C 206.6 90.0 212.0 92.7 212.0 96.0 C 212.0 99.3 206.6 102.0 200.0 102.0 C 193.4 102.0 188.0 99.3 188.0 96.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 96
+      },
+      "boundingBox": {
+        "x": 188,
+        "y": 90,
+        "width": 24,
+        "height": 12
+      },
+      "transform": null
+    },
+    {
+      "id": "m_masseter_right_muscles_anterior_superficial",
+      "structureId": "m_masseter",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 175.0 92.0 C 175.0 86.5 178.1 82.0 182.0 82.0 C 185.9 82.0 189.0 86.5 189.0 92.0 C 189.0 97.5 185.9 102.0 182.0 102.0 C 178.1 102.0 175.0 97.5 175.0 92.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 182.0,
+        "y": 92
+      },
+      "boundingBox": {
+        "x": 175.0,
+        "y": 82,
+        "width": 14,
+        "height": 20
+      },
+      "transform": null
+    },
+    {
+      "id": "m_masseter_left_muscles_anterior_superficial",
+      "structureId": "m_masseter",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 211.0 92.0 C 211.0 86.5 214.1 82.0 218.0 82.0 C 221.9 82.0 225.0 86.5 225.0 92.0 C 225.0 97.5 221.9 102.0 218.0 102.0 C 214.1 102.0 211.0 97.5 211.0 92.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 218.0,
+        "y": 92
+      },
+      "boundingBox": {
+        "x": 211.0,
+        "y": 82,
+        "width": 14,
+        "height": 20
+      },
+      "transform": null
+    },
+    {
+      "id": "m_sternocleidomastoideus_right_muscles_anterior_superficial",
+      "structureId": "m_sternocleidomastoideus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 179.8 114.1 Q 178.1 114.4 178.3 123.1 Q 178.5 131.9 180.4 143.5 Q 182.3 155.1 184.3 161.2 Q 186.4 167.3 187.8 162.6 Q 189.3 157.9 192.7 161.5 Q 196.1 165.1 194.7 156.6 Q 193.3 148.2 190.0 138.0 Q 186.8 127.8 184.1 120.7 Q 181.4 113.7 179.8 114.1 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 186.0,
+        "y": 140.0
+      },
+      "boundingBox": {
+        "x": 178.1,
+        "y": 113.7,
+        "width": 17.9,
+        "height": 53.6
+      },
+      "transform": null
+    },
+    {
+      "id": "m_sternocleidomastoideus_left_muscles_anterior_superficial",
+      "structureId": "m_sternocleidomastoideus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 220.2 114.1 Q 221.9 114.4 221.7 123.1 Q 221.5 131.9 219.6 143.5 Q 217.7 155.1 215.7 161.2 Q 213.6 167.3 212.2 162.6 Q 210.7 157.9 207.3 161.5 Q 203.9 165.1 205.3 156.6 Q 206.7 148.2 210.0 138.0 Q 213.2 127.8 215.9 120.7 Q 218.6 113.7 220.2 114.1 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 214.0,
+        "y": 140.0
+      },
+      "boundingBox": {
+        "x": 203.9,
+        "y": 113.7,
+        "width": 17.9,
+        "height": 53.6
+      },
+      "transform": null
+    },
+    {
+      "id": "m_zygomaticus_major_right_muscles_anterior_superficial",
+      "structureId": "m_zygomaticus_major",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 181.5 85.4 Q 182.0 84.0 183.4 84.1 Q 184.8 84.2 186.4 85.2 Q 188.1 86.2 188.9 88.2 Q 189.7 90.3 189.9 92.1 Q 190.1 93.8 190.1 94.9 Q 190.0 96.0 189.0 95.6 Q 188.0 95.3 186.4 94.4 Q 184.8 93.6 183.2 92.1 Q 181.6 90.5 181.3 88.6 Q 181.0 86.7 181.5 85.4 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 186.0,
+        "y": 90.0
+      },
+      "boundingBox": {
+        "x": 181.0,
+        "y": 84.0,
+        "width": 9.1,
+        "height": 12.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_zygomaticus_major_left_muscles_anterior_superficial",
+      "structureId": "m_zygomaticus_major",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 218.5 85.4 Q 218.0 84.0 216.6 84.1 Q 215.2 84.2 213.6 85.2 Q 211.9 86.2 211.1 88.2 Q 210.3 90.3 210.1 92.1 Q 209.9 93.8 209.9 94.9 Q 210.0 96.0 211.0 95.6 Q 212.0 95.3 213.6 94.4 Q 215.2 93.6 216.8 92.1 Q 218.4 90.5 218.7 88.6 Q 219.0 86.7 218.5 85.4 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 214.0,
+        "y": 90.0
+      },
+      "boundingBox": {
+        "x": 209.9,
+        "y": 84.0,
+        "width": 9.1,
+        "height": 12.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_pectoralis_major_right_muscles_anterior_superficial",
+      "structureId": "m_pectoralis_major",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 182.1 204.2 Q 181.6 195.7 171.7 195.5 Q 161.8 195.3 154.7 201.1 Q 147.6 206.9 148.7 210.6 Q 149.7 214.4 154.9 221.2 Q 160.2 228.0 170.4 228.1 Q 180.6 228.3 181.6 220.5 Q 182.7 212.7 182.1 204.2 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 166.3,
+        "y": 211.6
+      },
+      "boundingBox": {
+        "x": 147.6,
+        "y": 195.3,
+        "width": 35.0,
+        "height": 33.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_pectoralis_major_left_muscles_anterior_superficial",
+      "structureId": "m_pectoralis_major",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 217.9 204.2 Q 218.4 195.7 228.3 195.5 Q 238.2 195.3 245.3 201.1 Q 252.4 206.9 251.3 210.6 Q 250.3 214.4 245.1 221.2 Q 239.8 228.0 229.6 228.1 Q 219.4 228.3 218.4 220.5 Q 217.3 212.7 217.9 204.2 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 233.7,
+        "y": 211.6
+      },
+      "boundingBox": {
+        "x": 217.3,
+        "y": 195.3,
+        "width": 35.0,
+        "height": 33.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_serratus_anterior_right_muscles_anterior_superficial",
+      "structureId": "m_serratus_anterior",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 134.0 260.0 C 134.0 245.6 138.5 234.0 144.0 234.0 C 149.5 234.0 154.0 245.6 154.0 260.0 C 154.0 274.4 149.5 286.0 144.0 286.0 C 138.5 286.0 134.0 274.4 134.0 260.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 144.0,
+        "y": 260
+      },
+      "boundingBox": {
+        "x": 134.0,
+        "y": 234,
+        "width": 20,
+        "height": 52
+      },
+      "transform": null
+    },
+    {
+      "id": "m_serratus_anterior_left_muscles_anterior_superficial",
+      "structureId": "m_serratus_anterior",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 246.0 260.0 C 246.0 245.6 250.5 234.0 256.0 234.0 C 261.5 234.0 266.0 245.6 266.0 260.0 C 266.0 274.4 261.5 286.0 256.0 286.0 C 250.5 286.0 246.0 274.4 246.0 260.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 256.0,
+        "y": 260
+      },
+      "boundingBox": {
+        "x": 246.0,
+        "y": 234,
+        "width": 20,
+        "height": 52
+      },
+      "transform": null
+    },
+    {
+      "id": "m_rectus_abdominis_right_muscles_anterior_superficial",
+      "structureId": "m_rectus_abdominis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 183.9 295.0 L 188.1 295.0 Q 192.0 295.0 192.0 298.9 L 192.0 304.1 Q 192.0 308.0 188.1 308.0 L 183.9 308.0 Q 180.0 308.0 180.0 304.1 L 180.0 298.9 Q 180.0 295.0 183.9 295.0 Z M 184.0 310.5 L 188.0 310.5 Q 191.6 310.5 191.6 314.2 L 191.6 319.9 Q 191.6 323.5 188.0 323.5 L 184.0 323.5 Q 180.4 323.5 180.4 319.9 L 180.4 314.2 Q 180.4 310.5 184.0 310.5 Z M 184.2 326.0 L 187.8 326.0 Q 191.3 326.0 191.3 329.4 L 191.3 335.6 Q 191.3 339.0 187.8 339.0 L 184.2 339.0 Q 180.7 339.0 180.7 335.6 L 180.7 329.4 Q 180.7 326.0 184.2 326.0 Z M 184.6 339.7 L 187.4 339.7 Q 190.0 339.7 190.0 342.3 L 190.0 353.8 Q 190.0 356.3 187.4 356.3 L 184.6 356.3 Q 182.0 356.3 182.0 353.8 L 182.0 342.3 Q 182.0 339.7 184.6 339.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 186.0,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 180.0,
+        "y": 295.0,
+        "width": 12,
+        "height": 62
+      },
+      "transform": null
+    },
+    {
+      "id": "m_rectus_abdominis_left_muscles_anterior_superficial",
+      "structureId": "m_rectus_abdominis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 211.9 295.0 L 216.1 295.0 Q 220.0 295.0 220.0 298.9 L 220.0 304.1 Q 220.0 308.0 216.1 308.0 L 211.9 308.0 Q 208.0 308.0 208.0 304.1 L 208.0 298.9 Q 208.0 295.0 211.9 295.0 Z M 212.0 310.5 L 216.0 310.5 Q 219.6 310.5 219.6 314.2 L 219.6 319.9 Q 219.6 323.5 216.0 323.5 L 212.0 323.5 Q 208.4 323.5 208.4 319.9 L 208.4 314.2 Q 208.4 310.5 212.0 310.5 Z M 212.2 326.0 L 215.8 326.0 Q 219.3 326.0 219.3 329.4 L 219.3 335.6 Q 219.3 339.0 215.8 339.0 L 212.2 339.0 Q 208.7 339.0 208.7 335.6 L 208.7 329.4 Q 208.7 326.0 212.2 326.0 Z M 212.6 339.7 L 215.4 339.7 Q 218.0 339.7 218.0 342.3 L 218.0 353.8 Q 218.0 356.3 215.4 356.3 L 212.6 356.3 Q 210.0 356.3 210.0 353.8 L 210.0 342.3 Q 210.0 339.7 212.6 339.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 214.0,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 208.0,
+        "y": 295.0,
+        "width": 12,
+        "height": 62
+      },
+      "transform": null
+    },
+    {
+      "id": "m_obliquus_externus_abdominis_right_muscles_anterior_superficial",
+      "structureId": "m_obliquus_externus_abdominis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 140.0 336.0 C 140.0 311.7 147.2 292.0 156.0 292.0 C 164.8 292.0 172.0 311.7 172.0 336.0 C 172.0 360.3 164.8 380.0 156.0 380.0 C 147.2 380.0 140.0 360.3 140.0 336.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 156.0,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 140.0,
+        "y": 292,
+        "width": 32,
+        "height": 88
+      },
+      "transform": null
+    },
+    {
+      "id": "m_obliquus_externus_abdominis_left_muscles_anterior_superficial",
+      "structureId": "m_obliquus_externus_abdominis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 228.0 336.0 C 228.0 311.7 235.2 292.0 244.0 292.0 C 252.8 292.0 260.0 311.7 260.0 336.0 C 260.0 360.3 252.8 380.0 244.0 380.0 C 235.2 380.0 228.0 360.3 228.0 336.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 244.0,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 228.0,
+        "y": 292,
+        "width": 32,
+        "height": 88
+      },
+      "transform": null
+    },
+    {
+      "id": "m_iliopsoas_right_muscles_anterior_superficial",
+      "structureId": "m_iliopsoas",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 156.0 424.0 C 156.0 416.3 160.5 410.0 166.0 410.0 C 171.5 410.0 176.0 416.3 176.0 424.0 C 176.0 431.7 171.5 438.0 166.0 438.0 C 160.5 438.0 156.0 431.7 156.0 424.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 166.0,
+        "y": 424
+      },
+      "boundingBox": {
+        "x": 156.0,
+        "y": 410,
+        "width": 20,
+        "height": 28
+      },
+      "transform": null
+    },
+    {
+      "id": "m_iliopsoas_left_muscles_anterior_superficial",
+      "structureId": "m_iliopsoas",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 224.0 424.0 C 224.0 416.3 228.5 410.0 234.0 410.0 C 239.5 410.0 244.0 416.3 244.0 424.0 C 244.0 431.7 239.5 438.0 234.0 438.0 C 228.5 438.0 224.0 431.7 224.0 424.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 234.0,
+        "y": 424
+      },
+      "boundingBox": {
+        "x": 224.0,
+        "y": 410,
+        "width": 20,
+        "height": 28
+      },
+      "transform": null
+    },
+    {
+      "id": "m_trapezius_right_muscles_anterior_superficial",
+      "structureId": "m_trapezius",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 148.0 166.0 C 148.0 160.5 155.2 156.0 164.0 156.0 C 172.8 156.0 180.0 160.5 180.0 166.0 C 180.0 171.5 172.8 176.0 164.0 176.0 C 155.2 176.0 148.0 171.5 148.0 166.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 164.0,
+        "y": 166
+      },
+      "boundingBox": {
+        "x": 148.0,
+        "y": 156,
+        "width": 32,
+        "height": 20
+      },
+      "transform": null
+    },
+    {
+      "id": "m_trapezius_left_muscles_anterior_superficial",
+      "structureId": "m_trapezius",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 220.0 166.0 C 220.0 160.5 227.2 156.0 236.0 156.0 C 244.8 156.0 252.0 160.5 252.0 166.0 C 252.0 171.5 244.8 176.0 236.0 176.0 C 227.2 176.0 220.0 171.5 220.0 166.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 236.0,
+        "y": 166
+      },
+      "boundingBox": {
+        "x": 220.0,
+        "y": 156,
+        "width": 32,
+        "height": 20
+      },
+      "transform": null
+    },
+    {
+      "id": "m_deltoideus_right_muscles_anterior_superficial",
+      "structureId": "m_deltoideus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 135.9 196.8 Q 135.6 192.6 130.5 190.6 Q 125.5 188.7 122.3 193.5 Q 119.2 198.3 119.9 203.7 Q 120.6 209.1 123.6 214.3 Q 126.6 219.6 129.2 214.5 Q 131.8 209.4 134.0 205.2 Q 136.3 201.0 135.9 196.8 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 127.9,
+        "y": 202.7
+      },
+      "boundingBox": {
+        "x": 119.2,
+        "y": 188.7,
+        "width": 17.1,
+        "height": 30.9
+      },
+      "transform": null
+    },
+    {
+      "id": "m_deltoideus_left_muscles_anterior_superficial",
+      "structureId": "m_deltoideus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 264.1 196.8 Q 264.4 192.6 269.5 190.6 Q 274.5 188.7 277.7 193.5 Q 280.8 198.3 280.1 203.7 Q 279.4 209.1 276.4 214.3 Q 273.4 219.6 270.8 214.5 Q 268.2 209.4 266.0 205.2 Q 263.7 201.0 264.1 196.8 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 272.1,
+        "y": 202.7
+      },
+      "boundingBox": {
+        "x": 263.7,
+        "y": 188.7,
+        "width": 17.1,
+        "height": 30.9
+      },
+      "transform": null
+    },
+    {
+      "id": "m_biceps_brachii_right_muscles_anterior_superficial",
+      "structureId": "m_biceps_brachii",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 124.9 240.5 Q 129.6 234.7 130.8 242.3 Q 132.0 249.9 132.7 262.4 Q 133.4 274.9 129.1 286.0 Q 124.8 297.2 120.5 306.7 Q 116.2 316.2 114.0 316.0 Q 111.8 315.8 109.2 305.6 Q 106.7 295.4 104.4 282.8 Q 102.1 270.1 105.3 258.0 Q 108.6 245.9 111.2 238.7 Q 113.9 231.6 117.0 238.9 Q 120.2 246.2 124.9 240.5 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 118.0,
+        "y": 275.0
+      },
+      "boundingBox": {
+        "x": 102.1,
+        "y": 231.6,
+        "width": 31.4,
+        "height": 84.7
+      },
+      "transform": null
+    },
+    {
+      "id": "m_biceps_brachii_left_muscles_anterior_superficial",
+      "structureId": "m_biceps_brachii",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 275.1 240.5 Q 270.4 234.7 269.2 242.3 Q 268.0 249.9 267.3 262.4 Q 266.6 274.9 270.9 286.0 Q 275.2 297.2 279.5 306.7 Q 283.8 316.2 286.0 316.0 Q 288.2 315.8 290.8 305.6 Q 293.3 295.4 295.6 282.8 Q 297.9 270.1 294.7 258.0 Q 291.4 245.9 288.8 238.7 Q 286.1 231.6 283.0 238.9 Q 279.8 246.2 275.1 240.5 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 282.0,
+        "y": 275.0
+      },
+      "boundingBox": {
+        "x": 266.6,
+        "y": 231.6,
+        "width": 31.4,
+        "height": 84.7
+      },
+      "transform": null
+    },
+    {
+      "id": "m_brachioradialis_right_muscles_anterior_superficial",
+      "structureId": "m_brachioradialis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 104.2 333.4 Q 108.0 328.0 110.5 334.1 Q 112.9 340.2 113.9 351.9 Q 114.9 363.7 112.2 377.9 Q 109.5 392.2 106.1 402.5 Q 102.7 412.8 100.4 418.4 Q 98.0 424.0 96.8 418.1 Q 95.7 412.1 94.4 401.3 Q 93.1 390.5 93.4 376.0 Q 93.7 361.4 97.1 350.2 Q 100.5 338.9 104.2 333.4 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 103.0,
+        "y": 376.0
+      },
+      "boundingBox": {
+        "x": 93.1,
+        "y": 328.0,
+        "width": 21.8,
+        "height": 96.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_brachioradialis_left_muscles_anterior_superficial",
+      "structureId": "m_brachioradialis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 295.8 333.4 Q 292.0 328.0 289.5 334.1 Q 287.1 340.2 286.1 351.9 Q 285.1 363.7 287.8 377.9 Q 290.5 392.2 293.9 402.5 Q 297.3 412.8 299.6 418.4 Q 302.0 424.0 303.2 418.1 Q 304.3 412.1 305.6 401.3 Q 306.9 390.5 306.6 376.0 Q 306.3 361.4 302.9 350.2 Q 299.5 338.9 295.8 333.4 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 297.0,
+        "y": 376.0
+      },
+      "boundingBox": {
+        "x": 285.1,
+        "y": 328.0,
+        "width": 21.8,
+        "height": 96.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_pronator_teres_right_muscles_anterior_superficial",
+      "structureId": "m_pronator_teres",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 116.9 333.2 Q 120.0 332.0 121.1 335.1 Q 122.2 338.1 121.7 343.1 Q 121.3 348.1 118.1 353.1 Q 114.8 358.2 111.6 361.4 Q 108.3 364.7 106.1 366.4 Q 104.0 368.0 103.8 365.3 Q 103.6 362.6 103.7 358.0 Q 103.9 353.3 105.5 347.5 Q 107.1 341.8 110.5 338.1 Q 113.8 334.4 116.9 333.2 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 40,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 112.0,
+        "y": 350.0
+      },
+      "boundingBox": {
+        "x": 103.6,
+        "y": 332.0,
+        "width": 18.6,
+        "height": 36.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_pronator_teres_left_muscles_anterior_superficial",
+      "structureId": "m_pronator_teres",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 283.1 333.2 Q 280.0 332.0 278.9 335.1 Q 277.8 338.1 278.3 343.1 Q 278.7 348.1 281.9 353.1 Q 285.2 358.2 288.4 361.4 Q 291.7 364.7 293.9 366.4 Q 296.0 368.0 296.2 365.3 Q 296.4 362.6 296.3 358.0 Q 296.1 353.3 294.5 347.5 Q 292.9 341.8 289.5 338.1 Q 286.2 334.4 283.1 333.2 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 40,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 288.0,
+        "y": 350.0
+      },
+      "boundingBox": {
+        "x": 277.8,
+        "y": 332.0,
+        "width": 18.6,
+        "height": 36.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_flexor_carpi_radialis_right_muscles_anterior_superficial",
+      "structureId": "m_flexor_carpi_radialis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 113.0 349.5 Q 116.0 344.0 117.5 350.0 Q 119.0 356.1 119.2 367.8 Q 119.3 379.5 116.6 393.8 Q 114.0 408.1 111.0 418.4 Q 108.0 428.8 106.0 434.4 Q 104.0 440.0 103.4 434.1 Q 102.9 428.2 102.5 417.4 Q 102.0 406.6 103.0 392.1 Q 103.9 377.6 106.9 366.3 Q 110.0 354.9 113.0 349.5 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 42,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 110.0,
+        "y": 392.0
+      },
+      "boundingBox": {
+        "x": 102.0,
+        "y": 344.0,
+        "width": 17.3,
+        "height": 96.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_flexor_carpi_radialis_left_muscles_anterior_superficial",
+      "structureId": "m_flexor_carpi_radialis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 287.0 349.5 Q 284.0 344.0 282.5 350.0 Q 281.0 356.1 280.8 367.8 Q 280.7 379.5 283.4 393.8 Q 286.0 408.1 289.0 418.4 Q 292.0 428.8 294.0 434.4 Q 296.0 440.0 296.6 434.1 Q 297.1 428.2 297.5 417.4 Q 298.0 406.6 297.0 392.1 Q 296.1 377.6 293.1 366.3 Q 290.0 354.9 287.0 349.5 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 42,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 290.0,
+        "y": 392.0
+      },
+      "boundingBox": {
+        "x": 280.7,
+        "y": 344.0,
+        "width": 17.3,
+        "height": 96.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_palmaris_longus_right_muscles_anterior_superficial",
+      "structureId": "m_palmaris_longus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 116.1 351.6 Q 118.0 346.0 118.9 351.9 Q 119.8 357.8 119.9 369.4 Q 119.9 381.0 118.2 395.3 Q 116.4 409.7 114.5 420.1 Q 112.6 430.6 111.3 436.3 Q 110.0 442.0 109.7 436.2 Q 109.4 430.3 109.1 419.7 Q 108.9 409.0 109.6 394.6 Q 110.2 380.2 112.2 368.7 Q 114.2 357.3 116.1 351.6 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 44,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 114.0,
+        "y": 394.0
+      },
+      "boundingBox": {
+        "x": 108.9,
+        "y": 346.0,
+        "width": 11.0,
+        "height": 96.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_palmaris_longus_left_muscles_anterior_superficial",
+      "structureId": "m_palmaris_longus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 283.9 351.6 Q 282.0 346.0 281.1 351.9 Q 280.2 357.8 280.1 369.4 Q 280.1 381.0 281.8 395.3 Q 283.6 409.7 285.5 420.1 Q 287.4 430.6 288.7 436.3 Q 290.0 442.0 290.3 436.2 Q 290.6 430.3 290.9 419.7 Q 291.1 409.0 290.4 394.6 Q 289.8 380.2 287.8 368.7 Q 285.8 357.3 283.9 351.6 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 44,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 286.0,
+        "y": 394.0
+      },
+      "boundingBox": {
+        "x": 280.1,
+        "y": 346.0,
+        "width": 11.0,
+        "height": 96.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_flexor_carpi_ulnaris_right_muscles_anterior_superficial",
+      "structureId": "m_flexor_carpi_ulnaris",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 119.2 349.8 Q 122.0 344.0 123.8 350.2 Q 125.5 356.4 126.1 368.5 Q 126.8 380.6 124.7 395.5 Q 122.6 410.5 120.1 421.3 Q 117.5 432.2 115.8 438.1 Q 114.0 444.0 113.2 437.9 Q 112.4 431.8 111.5 420.7 Q 110.7 409.5 111.0 394.4 Q 111.3 379.4 113.9 367.5 Q 116.4 355.6 119.2 349.8 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 46,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 118.0,
+        "y": 394.0
+      },
+      "boundingBox": {
+        "x": 110.7,
+        "y": 344.0,
+        "width": 16.1,
+        "height": 100.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_flexor_carpi_ulnaris_left_muscles_anterior_superficial",
+      "structureId": "m_flexor_carpi_ulnaris",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 280.8 349.8 Q 278.0 344.0 276.2 350.2 Q 274.5 356.4 273.9 368.5 Q 273.2 380.6 275.3 395.5 Q 277.4 410.5 279.9 421.3 Q 282.5 432.2 284.2 438.1 Q 286.0 444.0 286.8 437.9 Q 287.6 431.8 288.5 420.7 Q 289.3 409.5 289.0 394.4 Q 288.7 379.4 286.1 367.5 Q 283.6 355.6 280.8 349.8 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 46,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 282.0,
+        "y": 394.0
+      },
+      "boundingBox": {
+        "x": 273.2,
+        "y": 344.0,
+        "width": 16.1,
+        "height": 100.0
+      },
+      "transform": null
+    },
+    {
+      "id": "thenar_right_muscles_anterior_superficial",
+      "structureId": "thenar",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 85.0 474.0 C 85.0 467.4 89.0 462.0 94.0 462.0 C 99.0 462.0 103.0 467.4 103.0 474.0 C 103.0 480.6 99.0 486.0 94.0 486.0 C 89.0 486.0 85.0 480.6 85.0 474.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 48,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 94.0,
+        "y": 474
+      },
+      "boundingBox": {
+        "x": 85.0,
+        "y": 462,
+        "width": 18,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "thenar_left_muscles_anterior_superficial",
+      "structureId": "thenar",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 297.0 474.0 C 297.0 467.4 301.0 462.0 306.0 462.0 C 311.0 462.0 315.0 467.4 315.0 474.0 C 315.0 480.6 311.0 486.0 306.0 486.0 C 301.0 486.0 297.0 480.6 297.0 474.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 48,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 306.0,
+        "y": 474
+      },
+      "boundingBox": {
+        "x": 297.0,
+        "y": 462,
+        "width": 18,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "m_tensor_fasciae_latae_right_muscles_anterior_superficial",
+      "structureId": "m_tensor_fasciae_latae",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 134.0 448.0 C 134.0 434.7 138.5 424.0 144.0 424.0 C 149.5 424.0 154.0 434.7 154.0 448.0 C 154.0 461.3 149.5 472.0 144.0 472.0 C 138.5 472.0 134.0 461.3 134.0 448.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 50,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 144.0,
+        "y": 448
+      },
+      "boundingBox": {
+        "x": 134.0,
+        "y": 424,
+        "width": 20,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "m_tensor_fasciae_latae_left_muscles_anterior_superficial",
+      "structureId": "m_tensor_fasciae_latae",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 246.0 448.0 C 246.0 434.7 250.5 424.0 256.0 424.0 C 261.5 424.0 266.0 434.7 266.0 448.0 C 266.0 461.3 261.5 472.0 256.0 472.0 C 250.5 472.0 246.0 461.3 246.0 448.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 50,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 256.0,
+        "y": 448
+      },
+      "boundingBox": {
+        "x": 246.0,
+        "y": 424,
+        "width": 20,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "m_sartorius_right_muscles_anterior_superficial",
+      "structureId": "m_sartorius",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 145.9 444.1 Q 146.0 434.0 150.3 443.1 Q 154.7 452.2 160.6 471.1 Q 166.5 489.9 171.0 514.1 Q 175.5 538.3 177.9 556.3 Q 180.2 574.2 181.1 584.1 Q 182.0 594.0 178.6 584.7 Q 175.2 575.4 169.5 558.1 Q 163.8 540.9 157.6 517.1 Q 151.3 493.3 148.6 473.8 Q 145.8 454.2 145.9 444.1 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 52,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 164.0,
+        "y": 514.0
+      },
+      "boundingBox": {
+        "x": 145.8,
+        "y": 434.0,
+        "width": 36.2,
+        "height": 160.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_sartorius_left_muscles_anterior_superficial",
+      "structureId": "m_sartorius",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 254.1 444.1 Q 254.0 434.0 249.7 443.1 Q 245.3 452.2 239.4 471.1 Q 233.5 489.9 229.0 514.1 Q 224.5 538.3 222.1 556.3 Q 219.8 574.2 218.9 584.1 Q 218.0 594.0 221.4 584.7 Q 224.8 575.4 230.5 558.1 Q 236.2 540.9 242.4 517.1 Q 248.7 493.3 251.4 473.8 Q 254.2 454.2 254.1 444.1 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 52,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 236.0,
+        "y": 514.0
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 434.0,
+        "width": 36.2,
+        "height": 160.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_rectus_femoris_right_muscles_anterior_superficial",
+      "structureId": "m_rectus_femoris",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 154.4 463.9 Q 158.0 456.0 162.4 463.4 Q 166.8 470.9 170.5 486.1 Q 174.3 501.2 174.0 520.5 Q 173.6 539.8 171.6 554.1 Q 169.5 568.4 167.8 576.2 Q 166.0 584.0 163.3 576.5 Q 160.6 568.9 156.6 555.0 Q 152.7 541.1 149.9 522.0 Q 147.2 502.9 149.0 487.4 Q 150.9 471.9 154.4 463.9 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 54,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 162.0,
+        "y": 520.0
+      },
+      "boundingBox": {
+        "x": 147.2,
+        "y": 456.0,
+        "width": 27.1,
+        "height": 128.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_rectus_femoris_left_muscles_anterior_superficial",
+      "structureId": "m_rectus_femoris",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 245.6 463.9 Q 242.0 456.0 237.6 463.4 Q 233.2 470.9 229.5 486.1 Q 225.7 501.2 226.0 520.5 Q 226.4 539.8 228.4 554.1 Q 230.5 568.4 232.2 576.2 Q 234.0 584.0 236.7 576.5 Q 239.4 568.9 243.4 555.0 Q 247.3 541.1 250.1 522.0 Q 252.8 502.9 251.0 487.4 Q 249.1 471.9 245.6 463.9 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 54,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 238.0,
+        "y": 520.0
+      },
+      "boundingBox": {
+        "x": 225.7,
+        "y": 456.0,
+        "width": 27.1,
+        "height": 128.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_vastus_lateralis_right_muscles_anterior_superficial",
+      "structureId": "m_vastus_lateralis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 142.7 473.1 Q 146.0 466.0 150.1 472.6 Q 154.2 479.2 157.8 492.7 Q 161.3 506.2 161.1 523.4 Q 160.9 540.6 159.0 553.3 Q 157.2 566.0 155.6 573.0 Q 154.0 580.0 151.4 573.3 Q 148.9 566.6 145.2 554.3 Q 141.4 541.9 138.8 524.9 Q 136.2 507.9 137.8 494.1 Q 139.4 480.2 142.7 473.1 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 56,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 150.0,
+        "y": 523.0
+      },
+      "boundingBox": {
+        "x": 136.2,
+        "y": 466.0,
+        "width": 25.2,
+        "height": 114.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_vastus_lateralis_left_muscles_anterior_superficial",
+      "structureId": "m_vastus_lateralis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 257.3 473.1 Q 254.0 466.0 249.9 472.6 Q 245.8 479.2 242.2 492.7 Q 238.7 506.2 238.9 523.4 Q 239.1 540.6 241.0 553.3 Q 242.8 566.0 244.4 573.0 Q 246.0 580.0 248.6 573.3 Q 251.1 566.6 254.8 554.3 Q 258.6 541.9 261.2 524.9 Q 263.8 507.9 262.2 494.1 Q 260.6 480.2 257.3 473.1 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 56,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 250.0,
+        "y": 523.0
+      },
+      "boundingBox": {
+        "x": 238.7,
+        "y": 466.0,
+        "width": 25.2,
+        "height": 114.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_vastus_medialis_right_muscles_anterior_superficial",
+      "structureId": "m_vastus_medialis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 170.6 518.4 Q 174.0 514.0 177.5 518.2 Q 181.0 522.5 183.6 531.0 Q 186.2 539.6 185.2 550.4 Q 184.2 561.3 181.9 569.3 Q 179.6 577.3 177.8 581.6 Q 176.0 586.0 174.0 581.7 Q 171.9 577.5 169.1 569.6 Q 166.2 561.8 164.6 551.0 Q 163.0 540.2 165.1 531.5 Q 167.3 522.8 170.6 518.4 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 58,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 175.0,
+        "y": 550.0
+      },
+      "boundingBox": {
+        "x": 163.0,
+        "y": 514.0,
+        "width": 23.3,
+        "height": 72.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_vastus_medialis_left_muscles_anterior_superficial",
+      "structureId": "m_vastus_medialis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 229.4 518.4 Q 226.0 514.0 222.5 518.2 Q 219.0 522.5 216.4 531.0 Q 213.8 539.6 214.8 550.4 Q 215.8 561.3 218.1 569.3 Q 220.4 577.3 222.2 581.6 Q 224.0 586.0 226.0 581.7 Q 228.1 577.5 230.9 569.6 Q 233.8 561.8 235.4 551.0 Q 237.0 540.2 234.9 531.5 Q 232.7 522.8 229.4 518.4 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 58,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 225.0,
+        "y": 550.0
+      },
+      "boundingBox": {
+        "x": 213.8,
+        "y": 514.0,
+        "width": 23.3,
+        "height": 72.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_gracilis_right_muscles_anterior_superficial",
+      "structureId": "m_gracilis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 183.7 463.7 Q 186.0 456.0 187.7 463.9 Q 189.4 471.7 190.4 487.4 Q 191.3 503.0 189.9 522.5 Q 188.5 542.0 186.6 556.2 Q 184.7 570.5 183.4 578.2 Q 182.0 586.0 181.1 578.2 Q 180.2 570.3 179.1 556.0 Q 178.0 541.6 177.9 522.1 Q 177.7 502.6 179.6 487.0 Q 181.5 471.5 183.7 463.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 60,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 184.0,
+        "y": 521.0
+      },
+      "boundingBox": {
+        "x": 177.7,
+        "y": 456.0,
+        "width": 13.6,
+        "height": 130.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_gracilis_left_muscles_anterior_superficial",
+      "structureId": "m_gracilis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 216.3 463.7 Q 214.0 456.0 212.3 463.9 Q 210.6 471.7 209.6 487.4 Q 208.7 503.0 210.1 522.5 Q 211.5 542.0 213.4 556.2 Q 215.3 570.5 216.6 578.2 Q 218.0 586.0 218.9 578.2 Q 219.8 570.3 220.9 556.0 Q 222.0 541.6 222.1 522.1 Q 222.3 502.6 220.4 487.0 Q 218.5 471.5 216.3 463.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 60,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 216.0,
+        "y": 521.0
+      },
+      "boundingBox": {
+        "x": 208.7,
+        "y": 456.0,
+        "width": 13.6,
+        "height": 130.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_adductor_longus_right_muscles_anterior_superficial",
+      "structureId": "m_adductor_longus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 174.6 456.3 Q 178.0 452.0 180.8 456.6 Q 183.7 461.2 185.4 470.2 Q 187.1 479.2 185.3 490.2 Q 183.5 501.3 180.7 509.3 Q 178.0 517.3 176.0 521.7 Q 174.0 526.0 172.5 521.5 Q 171.0 516.9 169.0 508.7 Q 167.0 500.4 166.4 489.2 Q 165.8 478.1 168.5 469.3 Q 171.1 460.5 174.6 456.3 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 62,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 176.0,
+        "y": 489.0
+      },
+      "boundingBox": {
+        "x": 165.8,
+        "y": 452.0,
+        "width": 21.3,
+        "height": 74.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_adductor_longus_left_muscles_anterior_superficial",
+      "structureId": "m_adductor_longus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 225.4 456.3 Q 222.0 452.0 219.2 456.6 Q 216.3 461.2 214.6 470.2 Q 212.9 479.2 214.7 490.2 Q 216.5 501.3 219.3 509.3 Q 222.0 517.3 224.0 521.7 Q 226.0 526.0 227.5 521.5 Q 229.0 516.9 231.0 508.7 Q 233.0 500.4 233.6 489.2 Q 234.2 478.1 231.5 469.3 Q 228.9 460.5 225.4 456.3 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 62,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 224.0,
+        "y": 489.0
+      },
+      "boundingBox": {
+        "x": 212.9,
+        "y": 452.0,
+        "width": 21.3,
+        "height": 74.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_tibialis_anterior_right_muscles_anterior_superficial",
+      "structureId": "m_tibialis_anterior",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 164.8 635.0 Q 168.0 628.0 171.6 634.7 Q 175.2 641.4 178.1 655.0 Q 181.0 668.6 180.2 685.8 Q 179.5 702.9 177.4 715.6 Q 175.4 728.2 173.7 735.1 Q 172.0 742.0 169.8 735.2 Q 167.7 728.5 164.6 716.0 Q 161.5 703.6 159.6 686.5 Q 157.7 669.5 159.6 655.7 Q 161.5 641.9 164.8 635.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 64,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 170.0,
+        "y": 685.0
+      },
+      "boundingBox": {
+        "x": 157.7,
+        "y": 628.0,
+        "width": 23.3,
+        "height": 114.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_tibialis_anterior_left_muscles_anterior_superficial",
+      "structureId": "m_tibialis_anterior",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 235.2 635.0 Q 232.0 628.0 228.4 634.7 Q 224.8 641.4 221.9 655.0 Q 219.0 668.6 219.8 685.8 Q 220.5 702.9 222.6 715.6 Q 224.6 728.2 226.3 735.1 Q 228.0 742.0 230.2 735.2 Q 232.3 728.5 235.4 716.0 Q 238.5 703.6 240.4 686.5 Q 242.3 669.5 240.4 655.7 Q 238.5 641.9 235.2 635.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 64,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 230.0,
+        "y": 685.0
+      },
+      "boundingBox": {
+        "x": 219.0,
+        "y": 628.0,
+        "width": 23.3,
+        "height": 114.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_extensor_digitorum_longus_right_muscles_anterior_superficial",
+      "structureId": "m_extensor_digitorum_longus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 155.9 642.7 Q 158.0 636.0 160.5 642.5 Q 163.0 649.0 165.0 662.2 Q 167.1 675.3 166.8 691.9 Q 166.6 708.4 165.3 720.5 Q 164.1 732.7 163.0 739.4 Q 162.0 746.0 160.5 739.4 Q 159.0 732.9 156.8 720.9 Q 154.6 708.8 153.1 692.4 Q 151.6 675.9 152.7 662.6 Q 153.8 649.4 155.9 642.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 66,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 160.0,
+        "y": 691.0
+      },
+      "boundingBox": {
+        "x": 151.6,
+        "y": 636.0,
+        "width": 15.5,
+        "height": 110.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_extensor_digitorum_longus_left_muscles_anterior_superficial",
+      "structureId": "m_extensor_digitorum_longus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 244.1 642.7 Q 242.0 636.0 239.5 642.5 Q 237.0 649.0 235.0 662.2 Q 232.9 675.3 233.2 691.9 Q 233.4 708.4 234.7 720.5 Q 235.9 732.7 237.0 739.4 Q 238.0 746.0 239.5 739.4 Q 241.0 732.9 243.2 720.9 Q 245.4 708.8 246.9 692.4 Q 248.4 675.9 247.3 662.6 Q 246.2 649.4 244.1 642.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 66,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 240.0,
+        "y": 691.0
+      },
+      "boundingBox": {
+        "x": 232.9,
+        "y": 636.0,
+        "width": 15.5,
+        "height": 110.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_fibularis_longus_right_muscles_anterior_superficial",
+      "structureId": "m_fibularis_longus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 149.9 638.7 Q 152.0 632.0 154.5 638.5 Q 157.0 645.0 159.0 658.2 Q 161.1 671.3 160.8 687.9 Q 160.6 704.4 159.3 716.5 Q 158.1 728.7 157.0 735.4 Q 156.0 742.0 154.5 735.4 Q 153.0 728.9 150.8 716.9 Q 148.6 704.8 147.1 688.4 Q 145.6 671.9 146.7 658.6 Q 147.8 645.4 149.9 638.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 68,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 154.0,
+        "y": 687.0
+      },
+      "boundingBox": {
+        "x": 145.6,
+        "y": 632.0,
+        "width": 15.5,
+        "height": 110.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_fibularis_longus_left_muscles_anterior_superficial",
+      "structureId": "m_fibularis_longus",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 250.1 638.7 Q 248.0 632.0 245.5 638.5 Q 243.0 645.0 241.0 658.2 Q 238.9 671.3 239.2 687.9 Q 239.4 704.4 240.7 716.5 Q 241.9 728.7 243.0 735.4 Q 244.0 742.0 245.5 735.4 Q 247.0 728.9 249.2 716.9 Q 251.4 704.8 252.9 688.4 Q 254.4 671.9 253.3 658.6 Q 252.2 645.4 250.1 638.7 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 68,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 246.0,
+        "y": 687.0
+      },
+      "boundingBox": {
+        "x": 238.9,
+        "y": 632.0,
+        "width": 15.5,
+        "height": 110.0
+      },
+      "transform": null
+    },
+    {
+      "id": "m_extensor_digitorum_brevis_right_muscles_anterior_superficial",
+      "structureId": "m_extensor_digitorum_brevis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 150.0 788.0 C 150.0 783.6 155.4 780.0 162.0 780.0 C 168.6 780.0 174.0 783.6 174.0 788.0 C 174.0 792.4 168.6 796.0 162.0 796.0 C 155.4 796.0 150.0 792.4 150.0 788.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 70,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 162.0,
+        "y": 788
+      },
+      "boundingBox": {
+        "x": 150.0,
+        "y": 780,
+        "width": 24,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "m_extensor_digitorum_brevis_left_muscles_anterior_superficial",
+      "structureId": "m_extensor_digitorum_brevis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 226.0 788.0 C 226.0 783.6 231.4 780.0 238.0 780.0 C 244.6 780.0 250.0 783.6 250.0 788.0 C 250.0 792.4 244.6 796.0 238.0 796.0 C 231.4 796.0 226.0 792.4 226.0 788.0 Z",
+      "fillHex": "#BA5543",
+      "strokeHex": "#732A1F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 70,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 238.0,
+        "y": 788
+      },
+      "boundingBox": {
+        "x": 226.0,
+        "y": 780,
+        "width": 24,
+        "height": 16
+      },
+      "transform": null
+    }
+  ]
+}

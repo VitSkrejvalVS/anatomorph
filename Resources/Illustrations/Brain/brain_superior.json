@@ -1,0 +1,255 @@
+{
+  "id": "brain_superior",
+  "titleCs": "Mozek – shora",
+  "moduleId": "brain",
+  "perspective": "superior",
+  "availableLayers": [
+    "external"
+  ],
+  "defaultLayer": "external",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_brain_superior",
+      "svgPath": "M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "lobus_frontalis_left_brain_superior",
+      "structureId": "lobus_frontalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 181.3 141.5 Q 181.3 92.3 164.2 90.7 Q 147.2 89.1 135.7 105.3 Q 124.2 121.5 123.9 142.0 Q 123.6 162.5 133.9 178.7 Q 144.1 194.9 162.7 192.8 Q 181.3 190.6 181.3 141.5 Z",
+      "fillHex": "#C89AC9",
+      "strokeHex": "#6B4170",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 150.3,
+        "y": 141.8
+      },
+      "boundingBox": {
+        "x": 123.6,
+        "y": 89.1,
+        "width": 57.7,
+        "height": 105.8
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_frontalis_right_brain_superior",
+      "structureId": "lobus_frontalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 218.7 141.5 Q 218.7 92.3 235.8 90.7 Q 252.8 89.1 264.3 105.3 Q 275.8 121.5 276.1 142.0 Q 276.4 162.5 266.1 178.7 Q 255.9 194.9 237.3 192.8 Q 218.7 190.6 218.7 141.5 Z",
+      "fillHex": "#C89AC9",
+      "strokeHex": "#6B4170",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 249.7,
+        "y": 141.8
+      },
+      "boundingBox": {
+        "x": 218.7,
+        "y": 89.1,
+        "width": 57.7,
+        "height": 105.8
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_parietalis_left_brain_superior",
+      "structureId": "lobus_parietalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 181.0 293.4 Q 181.0 240.6 162.9 238.9 Q 144.7 237.2 132.5 254.6 Q 120.3 272.0 120.0 294.0 Q 119.7 316.0 130.6 333.4 Q 141.4 350.8 161.2 348.5 Q 181.0 346.2 181.0 293.4 Z",
+      "fillHex": "#A5B5D9",
+      "strokeHex": "#485A82",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 148.0,
+        "y": 293.8
+      },
+      "boundingBox": {
+        "x": 119.7,
+        "y": 237.2,
+        "width": 61.4,
+        "height": 113.7
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_parietalis_right_brain_superior",
+      "structureId": "lobus_parietalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 219.0 293.4 Q 219.0 240.6 237.1 238.9 Q 255.3 237.2 267.5 254.6 Q 279.7 272.0 280.0 294.0 Q 280.3 316.0 269.4 333.4 Q 258.6 350.8 238.8 348.5 Q 219.0 346.2 219.0 293.4 Z",
+      "fillHex": "#A5B5D9",
+      "strokeHex": "#485A82",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 252.0,
+        "y": 293.8
+      },
+      "boundingBox": {
+        "x": 219.0,
+        "y": 237.2,
+        "width": 61.4,
+        "height": 113.7
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_occipitalis_left_brain_superior",
+      "structureId": "lobus_occipitalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 124.0 412.0 C 124.0 386.6 142.8 366.0 166.0 366.0 C 189.2 366.0 208.0 386.6 208.0 412.0 C 208.0 437.4 189.2 458.0 166.0 458.0 C 142.8 458.0 124.0 437.4 124.0 412.0 Z",
+      "fillHex": "#D9AE94",
+      "strokeHex": "#80553B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 166.0,
+        "y": 412
+      },
+      "boundingBox": {
+        "x": 124.0,
+        "y": 366,
+        "width": 84,
+        "height": 92
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_occipitalis_right_brain_superior",
+      "structureId": "lobus_occipitalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 192.0 412.0 C 192.0 386.6 210.8 366.0 234.0 366.0 C 257.2 366.0 276.0 386.6 276.0 412.0 C 276.0 437.4 257.2 458.0 234.0 458.0 C 210.8 458.0 192.0 437.4 192.0 412.0 Z",
+      "fillHex": "#D9AE94",
+      "strokeHex": "#80553B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 234.0,
+        "y": 412
+      },
+      "boundingBox": {
+        "x": 192.0,
+        "y": 366,
+        "width": 84,
+        "height": 92
+      },
+      "transform": null
+    },
+    {
+      "id": "sulcus_centralis_left_brain_superior",
+      "structureId": "sulcus_centralis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 196.0 234.0 Q 144.0 224.0 120.0 217.0 L 96.0 210.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 144,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 90.0,
+        "y": 204.0,
+        "width": 112.0,
+        "height": 36.0
+      },
+      "transform": null
+    },
+    {
+      "id": "sulcus_centralis_right_brain_superior",
+      "structureId": "sulcus_centralis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 204.0 234.0 Q 256.0 224.0 280.0 217.0 L 304.0 210.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 256.0,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 198.0,
+        "y": 204.0,
+        "width": 112.0,
+        "height": 36.0
+      },
+      "transform": null
+    },
+    {
+      "id": "fissura_longitudinalis_cerebri_midline_brain_superior",
+      "structureId": "fissura_longitudinalis_cerebri",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 200.0 56.0 Q 200.0 240.0 200.0 342.0 L 200.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 240
+      },
+      "boundingBox": {
+        "x": 194.0,
+        "y": 50.0,
+        "width": 12.0,
+        "height": 400.0
+      },
+      "transform": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 430" data-plate-id="micro_vir_morphology">
+  <title>Symetrie a typy virových částic</title>
+  <g id="context" opacity="0.18">
+    <path id="ctx_micro_micro_vir_morphology" d="M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  </g>
+  <g id="structures">
+    <path id="vir_enveloped_midline_micro_vir_morphology" data-structure-id="vir_enveloped" data-side="midline" data-layer="internal" d="M 52.0 125.0 C 52.0 93.0 78.0 67.0 110.0 67.0 C 142.0 67.0 168.0 93.0 168.0 125.0 C 168.0 157.0 142.0 183.0 110.0 183.0 C 78.0 183.0 52.0 157.0 52.0 125.0 Z M 77.5 125.0 C 77.5 107.1 92.1 92.5 110.0 92.5 C 127.9 92.5 142.5 107.1 142.5 125.0 C 142.5 142.9 127.9 157.5 110.0 157.5 C 92.1 157.5 77.5 142.9 77.5 125.0 Z" fill="#8D5CF6" fill-rule="evenodd" stroke="#4B22A3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="vir_non_enveloped_midline_micro_vir_morphology" data-structure-id="vir_non_enveloped" data-side="midline" data-layer="internal" d="M 363.5 97.0 L 363.5 153.0 L 315.0 181.0 L 266.5 153.0 L 266.5 97.0 L 315.0 69.0 Z" fill="#8D5CF6" fill-rule="nonzero" stroke="#4B22A3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="vir_helical_midline_micro_vir_morphology" data-structure-id="vir_helical" data-side="midline" data-layer="internal" d="M 45.5 326.0 Q 61.6 264.0 69.7 295.0 Q 77.8 326.0 85.8 295.0 Q 93.9 264.0 101.9 295.0 Q 110.0 326.0 118.1 295.0 Q 126.1 264.0 134.2 295.0 Q 142.2 326.0 150.3 295.0 Q 158.4 264.0 166.4 295.0 L 174.5 326.0" fill="none" fill-rule="nonzero" stroke="#4B22A3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="vir_complex_midline_micro_vir_morphology" data-structure-id="vir_complex" data-side="midline" data-layer="internal" d="M 289.2 263.1 C 289.2 247.1 300.7 234.2 315.0 234.2 C 329.3 234.2 340.8 247.1 340.8 263.1 C 340.8 279.0 329.3 292.0 315.0 292.0 C 300.7 292.0 289.2 279.0 289.2 263.1 Z M 312.1 283.6 L 317.9 283.6 Q 323.4 283.6 323.4 289.0 L 323.4 325.3 Q 323.4 330.7 317.9 330.7 L 312.1 330.7 Q 306.6 330.7 306.6 325.3 L 306.6 289.0 Q 306.6 283.6 312.1 283.6 Z" fill="#8D5CF6" fill-rule="nonzero" stroke="#4B22A3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

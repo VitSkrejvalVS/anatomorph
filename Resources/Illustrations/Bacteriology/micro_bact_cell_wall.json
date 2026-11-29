@@ -1,0 +1,139 @@
+{
+  "id": "micro_bact_cell_wall",
+  "titleCs": "Srovnání buněčné stěny (G+ vs. G−)",
+  "moduleId": "bacteriology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "microbial",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 420
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_bact_cell_wall",
+      "svgPath": "M 143.2 16.8 L 296.8 16.8 Q 422.4 16.8 422.4 142.4 L 422.4 277.6 Q 422.4 403.2 296.8 403.2 L 143.2 403.2 Q 17.6 403.2 17.6 277.6 L 17.6 142.4 Q 17.6 16.8 143.2 16.8 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "bact_plasma_membrane_midline_micro_bact_cell_wall",
+      "structureId": "bact_plasma_membrane",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 58.5 327.0 L 381.6 327.0 Q 390.0 327.0 390.0 335.4 L 390.0 344.6 Q 390.0 353.0 381.6 353.0 L 58.5 353.0 Q 50.0 353.0 50.0 344.6 L 50.0 335.4 Q 50.0 327.0 58.5 327.0 Z",
+      "fillHex": "#7EA144",
+      "strokeHex": "#3F571C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 340
+      },
+      "boundingBox": {
+        "x": 50.0,
+        "y": 327.0,
+        "width": 340,
+        "height": 26
+      },
+      "transform": null
+    },
+    {
+      "id": "bact_outer_membrane_midline_micro_bact_cell_wall",
+      "structureId": "bact_outer_membrane",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 253.6 133.0 L 376.4 133.0 Q 387.5 133.0 387.5 144.1 L 387.5 155.9 Q 387.5 167.0 376.4 167.0 L 253.6 167.0 Q 242.5 167.0 242.5 155.9 L 242.5 144.1 Q 242.5 133.0 253.6 133.0 Z",
+      "fillHex": "#D46187",
+      "strokeHex": "#7D2443",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 150
+      },
+      "boundingBox": {
+        "x": 242.5,
+        "y": 133.0,
+        "width": 145,
+        "height": 34
+      },
+      "transform": null
+    },
+    {
+      "id": "bact_periplasmic_space_midline_micro_bact_cell_wall",
+      "structureId": "bact_periplasmic_space",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 267.2 207.0 L 362.8 207.0 Q 387.5 207.0 387.5 231.7 L 387.5 258.3 Q 387.5 283.0 362.8 283.0 L 267.2 283.0 Q 242.5 283.0 242.5 258.3 L 242.5 231.7 Q 242.5 207.0 267.2 207.0 Z",
+      "fillHex": "#F0B7C9",
+      "strokeHex": "#A15570",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 245
+      },
+      "boundingBox": {
+        "x": 242.5,
+        "y": 207.0,
+        "width": 145,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "bact_peptidoglycan_midline_micro_bact_cell_wall",
+      "structureId": "bact_peptidoglycan",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 80.8 140.0 L 149.2 140.0 Q 185.0 140.0 185.0 175.8 L 185.0 214.2 Q 185.0 250.0 149.2 250.0 L 80.8 250.0 Q 45.0 250.0 45.0 214.2 L 45.0 175.8 Q 45.0 140.0 80.8 140.0 Z",
+      "fillHex": "#7A52B3",
+      "strokeHex": "#40236B",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 115,
+        "y": 195
+      },
+      "boundingBox": {
+        "x": 45.0,
+        "y": 140.0,
+        "width": 140,
+        "height": 110
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

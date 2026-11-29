@@ -1,0 +1,613 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6376A1B61F2D577853B032A2 /* AnatomyCatalogRepository.swift */ = {isa = PBXBuildFile; fileRef = 8942CFA0E62E5E95A928C343 /* AnatomyCatalogRepository.swift */; };
+		ED8249B083BF754CB8C5FA2D /* LabelLayoutEngine.swift */ = {isa = PBXBuildFile; fileRef = C08330A895930BB3089FE712 /* LabelLayoutEngine.swift */; };
+		717872AFC1A2A9A6F364A96E /* SVGPathParser.swift */ = {isa = PBXBuildFile; fileRef = 5D74DE0B43D3CD3EF90EEC59 /* SVGPathParser.swift */; };
+		29908809AC08567CC73C529F /* HitTestEngine.swift */ = {isa = PBXBuildFile; fileRef = 4F504E7E9DB5B53FDAEEBBE4 /* HitTestEngine.swift */; };
+		C7103F522A53AC70310206B6 /* AnatomicalStructure.swift */ = {isa = PBXBuildFile; fileRef = 2AC755ADA6CF7AD3BB423C20 /* AnatomicalStructure.swift */; };
+		A16FE7B6C409837272CFB3BD /* AnatomyTaxonomy.swift */ = {isa = PBXBuildFile; fileRef = 5633E65AABFEBD9D6265AD21 /* AnatomyTaxonomy.swift */; };
+		114A2597B097B893AB4AF37D /* IllustrationModels.swift */ = {isa = PBXBuildFile; fileRef = 46C518749AC8A86ADB931C4F /* IllustrationModels.swift */; };
+		79277A1A53C586E7E8C3B1B0 /* QuizAndProgressModels.swift */ = {isa = PBXBuildFile; fileRef = 67802C88CF1EADAA4F2F4D17 /* QuizAndProgressModels.swift */; };
+		6B047472944AC5182DA0C3E2 /* ProgressBackupCodec.swift */ = {isa = PBXBuildFile; fileRef = DF5453EB3529B351A18611A2 /* ProgressBackupCodec.swift */; };
+		C8E4D8DD5F067F2E978EFEE4 /* ProgressionEngine.swift */ = {isa = PBXBuildFile; fileRef = AB01A67CCF44136F13CAB8AD /* ProgressionEngine.swift */; };
+		451056BC7E29A09F1B19A279 /* QuizEngine.swift */ = {isa = PBXBuildFile; fileRef = CD1516E7AE7CA353520F28F1 /* QuizEngine.swift */; };
+		473354C1097E1E115F607C0F /* AnatomySceneProtocol.swift */ = {isa = PBXBuildFile; fileRef = E65E8C20602A50DBCD14267D /* AnatomySceneProtocol.swift */; };
+		1CCC628371EFCE8EC9533F5B /* HighlightManager.swift */ = {isa = PBXBuildFile; fileRef = F4947C17F39E60E6A9686C41 /* HighlightManager.swift */; };
+		45EF2AC84A7B1525047DFF3A /* ViewportTransform.swift */ = {isa = PBXBuildFile; fileRef = B73EACBD051A8E4C471347C0 /* ViewportTransform.swift */; };
+		35703246737BFA958FEC3E87 /* StatisticsEngine.swift */ = {isa = PBXBuildFile; fileRef = 2FBD88D483ED7A0944B32D59 /* StatisticsEngine.swift */; };
+		5827087C2C280EFD797518E5 /* StudyEngine.swift */ = {isa = PBXBuildFile; fileRef = 1DFA6B0DA80F19484FB85849 /* StudyEngine.swift */; };
+		05BE244D6DF27124F3A8FFB9 /* AnatomorfResources.swift */ = {isa = PBXBuildFile; fileRef = 385B968ECB9A196D0909AB6C /* AnatomorfResources.swift */; };
+		2D8C3A8AE1CA666E4E60B422 /* AnatomorfApp.swift */ = {isa = PBXBuildFile; fileRef = 2D032C15AD1B52F195832692 /* AnatomorfApp.swift */; };
+		E408CAFD8D296840C1E94674 /* AnatomorfStore.swift */ = {isa = PBXBuildFile; fileRef = 634322D8CC4C6F1EB11F2EAF /* AnatomorfStore.swift */; };
+		021002F72F03A0FCDB873B03 /* ColorTheme.swift */ = {isa = PBXBuildFile; fileRef = E22D2A8EEA45DCD0A4E4A819 /* ColorTheme.swift */; };
+		E1ED45F410547A1D727A9A81 /* FeedbackManager.swift */ = {isa = PBXBuildFile; fileRef = 5256ABB3C38527B5C06E9750 /* FeedbackManager.swift */; };
+		0352AB14C7E80B03C3D871BD /* SwiftDataModels.swift */ = {isa = PBXBuildFile; fileRef = B42D16E5E8E26374B3A4CC3C /* SwiftDataModels.swift */; };
+		A2F75B443C5A3ADE1DB84135 /* InteractiveIllustrationView.swift */ = {isa = PBXBuildFile; fileRef = 6E9B1916D73D99C2DB7D61E3 /* InteractiveIllustrationView.swift */; };
+		9403F80E4A773AA48E2F0E2B /* PerspectiveControlsBar.swift */ = {isa = PBXBuildFile; fileRef = 8AFE626B633DEE1560DAB6D0 /* PerspectiveControlsBar.swift */; };
+		B1D9BDC3144A90C7C6957BE0 /* DictionaryView.swift */ = {isa = PBXBuildFile; fileRef = 111AF9AB851F0E05EEEDD15E /* DictionaryView.swift */; };
+		C8739B3079CF9413AAB07AEE /* HomeView.swift */ = {isa = PBXBuildFile; fileRef = C45EFBA4057386321889FFC1 /* HomeView.swift */; };
+		3E55485184ABE69BC6B3C55B /* VirtualMicroscopeView.swift */ = {isa = PBXBuildFile; fileRef = E5D89B7582782AEB495A31BF /* VirtualMicroscopeView.swift */; };
+		5A6247F52D6BA7F5640DE722 /* OnboardingView.swift */ = {isa = PBXBuildFile; fileRef = 998F90493FBFA1BA8B5AD5DC /* OnboardingView.swift */; };
+		83CBEFE87370D4709D53AD14 /* QuizView.swift */ = {isa = PBXBuildFile; fileRef = 1C4A74595A3D428F1E8A25C9 /* QuizView.swift */; };
+		030EED296E65785A6F2E6684 /* QuizResultsView.swift */ = {isa = PBXBuildFile; fileRef = E234E007A2599B713B95ADF7 /* QuizResultsView.swift */; };
+		76E79130B6C78F5EB6DEB2FC /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = 502C468524C1D4C3D1104802 /* SettingsView.swift */; };
+		A80DB3CEAB4F450E19F3B3D1 /* StatisticsView.swift */ = {isa = PBXBuildFile; fileRef = 295047CB3ECC33C044E5C637 /* StatisticsView.swift */; };
+		1469C6D3640C71D31B16C09D /* StudyAtlasView.swift */ = {isa = PBXBuildFile; fileRef = FDA99D99BCEE0F915884F763 /* StudyAtlasView.swift */; };
+		41BAEFA66CE62069BC6544E3 /* AnatomorfUITests.swift */ = {isa = PBXBuildFile; fileRef = DF9C73AB17AF97EC239B12E9 /* AnatomorfUITests.swift */; };
+		63470918147C60AB8DC214A8 /* AnatomyCatalog */ = {isa = PBXBuildFile; fileRef = 18FE003533108C7340A1999F /* AnatomyCatalog */; };
+		BED5D21C3C465419D7459751 /* Illustrations */ = {isa = PBXBuildFile; fileRef = 1FFD7E783FED69B5A925AB35 /* Illustrations */; };
+		C6988A32E49F2180E4695783 /* AssetManifest */ = {isa = PBXBuildFile; fileRef = 183B248649B2B06D6F47BBD0 /* AssetManifest */; };
+		4617A8B202C7F54A06B96920 /* Licenses */ = {isa = PBXBuildFile; fileRef = 85907536EDA2E97867AF7E9C /* Licenses */; };
+		CE7E2522A1D5060D57A92703 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 34015C8BB8E5DF546B7F3370 /* Assets.xcassets */; };
+		07612D21028F130945AA04B4 /* Localizable.xcstrings */ = {isa = PBXBuildFile; fileRef = F5830E36739B8BA66952786D /* Localizable.xcstrings */; };
+		60B7876D8ECDBFD2DDAAF9CA /* libAnatomorfCore.a */ = {isa = PBXBuildFile; fileRef = AB4CD549EF29D4C212D3F90A /* libAnatomorfCore.a */; };
+		E696B17131F9888F43C4A2AA /* libAnatomorfResources.a */ = {isa = PBXBuildFile; fileRef = D45D0713E9C6168F50D771F2 /* libAnatomorfResources.a */; };
+		44E4D5E28984E9AC3614C206 /* libAnatomorfResources.a */ = {isa = PBXBuildFile; fileRef = D45D0713E9C6168F50D771F2 /* libAnatomorfResources.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CFEB070A52609F3013418570 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 102B99FEBAB2BB3E82E79D44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B9E55A95820D5A013389611C;
+			remoteInfo = AnatomorfCore;
+		};
+		9E39C032036F91EAE4DDF3C9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 102B99FEBAB2BB3E82E79D44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8CF108B13C37430B4DC45310;
+			remoteInfo = AnatomorfResources;
+		};
+		051B5D8CB97219E5302A7248 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 102B99FEBAB2BB3E82E79D44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E2D2BD8857810C716E526C03;
+			remoteInfo = Anatomorf;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E7325F621C4C0DB4A48E6C15 /* Anatomorf.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Anatomorf.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB4CD549EF29D4C212D3F90A /* libAnatomorfCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libAnatomorfCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		D45D0713E9C6168F50D771F2 /* libAnatomorfResources.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libAnatomorfResources.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4FB2D34859CFC2915AFC48E /* AnatomorfUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnatomorfUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC1E96619D4A1C5FCE77A9F2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Sources/AnatomorfApp/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
+		8942CFA0E62E5E95A928C343 /* AnatomyCatalogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomyCatalogRepository.swift"; path = "Sources/AnatomorfCore/Catalog/AnatomyCatalogRepository.swift"; sourceTree = SOURCE_ROOT; };
+		C08330A895930BB3089FE712 /* LabelLayoutEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LabelLayoutEngine.swift"; path = "Sources/AnatomorfCore/Geometry/LabelLayoutEngine.swift"; sourceTree = SOURCE_ROOT; };
+		5D74DE0B43D3CD3EF90EEC59 /* SVGPathParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SVGPathParser.swift"; path = "Sources/AnatomorfCore/Geometry/SVGPathParser.swift"; sourceTree = SOURCE_ROOT; };
+		4F504E7E9DB5B53FDAEEBBE4 /* HitTestEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HitTestEngine.swift"; path = "Sources/AnatomorfCore/HitTesting/HitTestEngine.swift"; sourceTree = SOURCE_ROOT; };
+		2AC755ADA6CF7AD3BB423C20 /* AnatomicalStructure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomicalStructure.swift"; path = "Sources/AnatomorfCore/Models/AnatomicalStructure.swift"; sourceTree = SOURCE_ROOT; };
+		5633E65AABFEBD9D6265AD21 /* AnatomyTaxonomy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomyTaxonomy.swift"; path = "Sources/AnatomorfCore/Models/AnatomyTaxonomy.swift"; sourceTree = SOURCE_ROOT; };
+		46C518749AC8A86ADB931C4F /* IllustrationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "IllustrationModels.swift"; path = "Sources/AnatomorfCore/Models/IllustrationModels.swift"; sourceTree = SOURCE_ROOT; };
+		67802C88CF1EADAA4F2F4D17 /* QuizAndProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuizAndProgressModels.swift"; path = "Sources/AnatomorfCore/Models/QuizAndProgressModels.swift"; sourceTree = SOURCE_ROOT; };
+		DF5453EB3529B351A18611A2 /* ProgressBackupCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ProgressBackupCodec.swift"; path = "Sources/AnatomorfCore/Persistence/ProgressBackupCodec.swift"; sourceTree = SOURCE_ROOT; };
+		AB01A67CCF44136F13CAB8AD /* ProgressionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ProgressionEngine.swift"; path = "Sources/AnatomorfCore/ProgressionEngine/ProgressionEngine.swift"; sourceTree = SOURCE_ROOT; };
+		CD1516E7AE7CA353520F28F1 /* QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuizEngine.swift"; path = "Sources/AnatomorfCore/QuizEngine/QuizEngine.swift"; sourceTree = SOURCE_ROOT; };
+		E65E8C20602A50DBCD14267D /* AnatomySceneProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomySceneProtocol.swift"; path = "Sources/AnatomorfCore/Rendering/AnatomySceneProtocol.swift"; sourceTree = SOURCE_ROOT; };
+		F4947C17F39E60E6A9686C41 /* HighlightManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HighlightManager.swift"; path = "Sources/AnatomorfCore/Rendering/HighlightManager.swift"; sourceTree = SOURCE_ROOT; };
+		B73EACBD051A8E4C471347C0 /* ViewportTransform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ViewportTransform.swift"; path = "Sources/AnatomorfCore/Rendering/ViewportTransform.swift"; sourceTree = SOURCE_ROOT; };
+		2FBD88D483ED7A0944B32D59 /* StatisticsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StatisticsEngine.swift"; path = "Sources/AnatomorfCore/StatisticsEngine/StatisticsEngine.swift"; sourceTree = SOURCE_ROOT; };
+		1DFA6B0DA80F19484FB85849 /* StudyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudyEngine.swift"; path = "Sources/AnatomorfCore/StudyEngine/StudyEngine.swift"; sourceTree = SOURCE_ROOT; };
+		385B968ECB9A196D0909AB6C /* AnatomorfResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomorfResources.swift"; path = "Resources/AnatomorfResources.swift"; sourceTree = SOURCE_ROOT; };
+		2D032C15AD1B52F195832692 /* AnatomorfApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomorfApp.swift"; path = "Sources/AnatomorfApp/App/AnatomorfApp.swift"; sourceTree = SOURCE_ROOT; };
+		634322D8CC4C6F1EB11F2EAF /* AnatomorfStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomorfStore.swift"; path = "Sources/AnatomorfApp/App/AnatomorfStore.swift"; sourceTree = SOURCE_ROOT; };
+		E22D2A8EEA45DCD0A4E4A819 /* ColorTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ColorTheme.swift"; path = "Sources/AnatomorfApp/App/ColorTheme.swift"; sourceTree = SOURCE_ROOT; };
+		5256ABB3C38527B5C06E9750 /* FeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FeedbackManager.swift"; path = "Sources/AnatomorfApp/App/FeedbackManager.swift"; sourceTree = SOURCE_ROOT; };
+		B42D16E5E8E26374B3A4CC3C /* SwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SwiftDataModels.swift"; path = "Sources/AnatomorfApp/App/SwiftDataModels.swift"; sourceTree = SOURCE_ROOT; };
+		6E9B1916D73D99C2DB7D61E3 /* InteractiveIllustrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InteractiveIllustrationView.swift"; path = "Sources/AnatomorfApp/Components/InteractiveIllustrationView.swift"; sourceTree = SOURCE_ROOT; };
+		8AFE626B633DEE1560DAB6D0 /* PerspectiveControlsBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PerspectiveControlsBar.swift"; path = "Sources/AnatomorfApp/Components/PerspectiveControlsBar.swift"; sourceTree = SOURCE_ROOT; };
+		111AF9AB851F0E05EEEDD15E /* DictionaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DictionaryView.swift"; path = "Sources/AnatomorfApp/Features/Dictionary/DictionaryView.swift"; sourceTree = SOURCE_ROOT; };
+		C45EFBA4057386321889FFC1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HomeView.swift"; path = "Sources/AnatomorfApp/Features/Home/HomeView.swift"; sourceTree = SOURCE_ROOT; };
+		E5D89B7582782AEB495A31BF /* VirtualMicroscopeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VirtualMicroscopeView.swift"; path = "Sources/AnatomorfApp/Features/Microscope/VirtualMicroscopeView.swift"; sourceTree = SOURCE_ROOT; };
+		998F90493FBFA1BA8B5AD5DC /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OnboardingView.swift"; path = "Sources/AnatomorfApp/Features/Onboarding/OnboardingView.swift"; sourceTree = SOURCE_ROOT; };
+		1C4A74595A3D428F1E8A25C9 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuizView.swift"; path = "Sources/AnatomorfApp/Features/Quiz/QuizView.swift"; sourceTree = SOURCE_ROOT; };
+		E234E007A2599B713B95ADF7 /* QuizResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuizResultsView.swift"; path = "Sources/AnatomorfApp/Features/Results/QuizResultsView.swift"; sourceTree = SOURCE_ROOT; };
+		502C468524C1D4C3D1104802 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "Sources/AnatomorfApp/Features/Settings/SettingsView.swift"; sourceTree = SOURCE_ROOT; };
+		295047CB3ECC33C044E5C637 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StatisticsView.swift"; path = "Sources/AnatomorfApp/Features/Statistics/StatisticsView.swift"; sourceTree = SOURCE_ROOT; };
+		FDA99D99BCEE0F915884F763 /* StudyAtlasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudyAtlasView.swift"; path = "Sources/AnatomorfApp/Features/Study/StudyAtlasView.swift"; sourceTree = SOURCE_ROOT; };
+		DF9C73AB17AF97EC239B12E9 /* AnatomorfUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnatomorfUITests.swift"; path = "Tests/AnatomorfUITests/AnatomorfUITests.swift"; sourceTree = SOURCE_ROOT; };
+		18FE003533108C7340A1999F /* AnatomyCatalog */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "AnatomyCatalog"; path = "Resources/AnatomyCatalog"; sourceTree = SOURCE_ROOT; };
+		1FFD7E783FED69B5A925AB35 /* Illustrations */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Illustrations"; path = "Resources/Illustrations"; sourceTree = SOURCE_ROOT; };
+		183B248649B2B06D6F47BBD0 /* AssetManifest */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "AssetManifest"; path = "Resources/AssetManifest"; sourceTree = SOURCE_ROOT; };
+		85907536EDA2E97867AF7E9C /* Licenses */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Licenses"; path = "Resources/Licenses"; sourceTree = SOURCE_ROOT; };
+		34015C8BB8E5DF546B7F3370 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "Sources/AnatomorfApp/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		F5830E36739B8BA66952786D /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; name = "Localizable.xcstrings"; path = "Sources/AnatomorfApp/Resources/Localizable.xcstrings"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3E518596E7064BE8FB6BBAD7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60B7876D8ECDBFD2DDAAF9CA,
+				E696B17131F9888F43C4A2AA,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		741EB2F64B1F5447E7FBE3B2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44E4D5E28984E9AC3614C206,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5C9F7DBDB6ED995E004292C4 = {
+			isa = PBXGroup;
+			children = (
+				AC06861BFCA7A1215E0AF30F /* AnatomorfApp */,
+				6798AB6D0F190080B4EB31AF /* AnatomorfCore */,
+				0F8D3F992A8F6E2F059FB961 /* Resources */,
+				34F872AD0E881237A493FAA2 /* Tests */,
+				0F5BE64A1AC73625683817C8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0F5BE64A1AC73625683817C8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E7325F621C4C0DB4A48E6C15,
+				AB4CD549EF29D4C212D3F90A,
+				D45D0713E9C6168F50D771F2,
+				A4FB2D34859CFC2915AFC48E,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AC06861BFCA7A1215E0AF30F /* AnatomorfApp */ = {
+			isa = PBXGroup;
+			children = (
+				2D032C15AD1B52F195832692,
+				634322D8CC4C6F1EB11F2EAF,
+				E22D2A8EEA45DCD0A4E4A819,
+				5256ABB3C38527B5C06E9750,
+				B42D16E5E8E26374B3A4CC3C,
+				6E9B1916D73D99C2DB7D61E3,
+				8AFE626B633DEE1560DAB6D0,
+				111AF9AB851F0E05EEEDD15E,
+				C45EFBA4057386321889FFC1,
+				E5D89B7582782AEB495A31BF,
+				998F90493FBFA1BA8B5AD5DC,
+				1C4A74595A3D428F1E8A25C9,
+				E234E007A2599B713B95ADF7,
+				502C468524C1D4C3D1104802,
+				295047CB3ECC33C044E5C637,
+				FDA99D99BCEE0F915884F763,
+				AC1E96619D4A1C5FCE77A9F2,
+			);
+			name = AnatomorfApp;
+			sourceTree = "<group>";
+		};
+		6798AB6D0F190080B4EB31AF /* AnatomorfCore */ = {
+			isa = PBXGroup;
+			children = (
+				8942CFA0E62E5E95A928C343,
+				C08330A895930BB3089FE712,
+				5D74DE0B43D3CD3EF90EEC59,
+				4F504E7E9DB5B53FDAEEBBE4,
+				2AC755ADA6CF7AD3BB423C20,
+				5633E65AABFEBD9D6265AD21,
+				46C518749AC8A86ADB931C4F,
+				67802C88CF1EADAA4F2F4D17,
+				DF5453EB3529B351A18611A2,
+				AB01A67CCF44136F13CAB8AD,
+				CD1516E7AE7CA353520F28F1,
+				E65E8C20602A50DBCD14267D,
+				F4947C17F39E60E6A9686C41,
+				B73EACBD051A8E4C471347C0,
+				2FBD88D483ED7A0944B32D59,
+				1DFA6B0DA80F19484FB85849,
+			);
+			name = AnatomorfCore;
+			sourceTree = "<group>";
+		};
+		0F8D3F992A8F6E2F059FB961 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				385B968ECB9A196D0909AB6C,
+				18FE003533108C7340A1999F,
+				1FFD7E783FED69B5A925AB35,
+				183B248649B2B06D6F47BBD0,
+				85907536EDA2E97867AF7E9C,
+				34015C8BB8E5DF546B7F3370,
+				F5830E36739B8BA66952786D,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		34F872AD0E881237A493FAA2 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				DF9C73AB17AF97EC239B12E9,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8CF108B13C37430B4DC45310 /* AnatomorfResources */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F039A2640D4795060B84732C;
+			buildPhases = (
+				2736ABB49ECB732E33C3027C,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AnatomorfResources;
+			productName = AnatomorfResources;
+			productReference = D45D0713E9C6168F50D771F2;
+			productType = "com.apple.product-type.library.static";
+		};
+		B9E55A95820D5A013389611C /* AnatomorfCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9F5F52EE4EC90906B7BEB04;
+			buildPhases = (
+				CFF8F7D58D159F994367651E,
+				741EB2F64B1F5447E7FBE3B2,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				505738C9BFE90F8D7E1EAF11,
+			);
+			name = AnatomorfCore;
+			productName = AnatomorfCore;
+			productReference = AB4CD549EF29D4C212D3F90A;
+			productType = "com.apple.product-type.library.static";
+		};
+		E2D2BD8857810C716E526C03 /* Anatomorf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 178A5557DEBD636ADB1282A9;
+			buildPhases = (
+				EA521E1F1EE6F309250A71A4,
+				3E518596E7064BE8FB6BBAD7,
+				774A55ACC37A45D866A2605E,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				35F582345E1655C94C57D448,
+				02D4D909CB9C91F6035A7795,
+			);
+			name = Anatomorf;
+			productName = Anatomorf;
+			productReference = E7325F621C4C0DB4A48E6C15;
+			productType = "com.apple.product-type.application";
+		};
+		4C6F06A5D8B35E35AC517C88 /* AnatomorfUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1EFA935CB1C781F1AEC2F002;
+			buildPhases = (
+				6C63C50C0AA657C4A3F81D84,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D63E26FFD371B740C08076F2,
+			);
+			name = AnatomorfUITests;
+			productName = AnatomorfUITests;
+			productReference = A4FB2D34859CFC2915AFC48E;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		102B99FEBAB2BB3E82E79D44 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4C6F06A5D8B35E35AC517C88 = {
+						TestTargetID = E2D2BD8857810C716E526C03;
+					};
+				};
+			};
+			buildConfigurationList = 84521FC9818EF99BC1547513;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = cs;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				cs,
+				Base,
+			);
+			mainGroup = 5C9F7DBDB6ED995E004292C4;
+			productRefGroup = 0F5BE64A1AC73625683817C8;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E2D2BD8857810C716E526C03,
+				B9E55A95820D5A013389611C,
+				8CF108B13C37430B4DC45310,
+				4C6F06A5D8B35E35AC517C88,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		774A55ACC37A45D866A2605E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63470918147C60AB8DC214A8,
+				BED5D21C3C465419D7459751,
+				C6988A32E49F2180E4695783,
+				4617A8B202C7F54A06B96920,
+				CE7E2522A1D5060D57A92703,
+				07612D21028F130945AA04B4,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2736ABB49ECB732E33C3027C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05BE244D6DF27124F3A8FFB9,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFF8F7D58D159F994367651E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6376A1B61F2D577853B032A2,
+				ED8249B083BF754CB8C5FA2D,
+				717872AFC1A2A9A6F364A96E,
+				29908809AC08567CC73C529F,
+				C7103F522A53AC70310206B6,
+				A16FE7B6C409837272CFB3BD,
+				114A2597B097B893AB4AF37D,
+				79277A1A53C586E7E8C3B1B0,
+				6B047472944AC5182DA0C3E2,
+				C8E4D8DD5F067F2E978EFEE4,
+				451056BC7E29A09F1B19A279,
+				473354C1097E1E115F607C0F,
+				1CCC628371EFCE8EC9533F5B,
+				45EF2AC84A7B1525047DFF3A,
+				35703246737BFA958FEC3E87,
+				5827087C2C280EFD797518E5,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA521E1F1EE6F309250A71A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D8C3A8AE1CA666E4E60B422,
+				E408CAFD8D296840C1E94674,
+				021002F72F03A0FCDB873B03,
+				E1ED45F410547A1D727A9A81,
+				0352AB14C7E80B03C3D871BD,
+				A2F75B443C5A3ADE1DB84135,
+				9403F80E4A773AA48E2F0E2B,
+				B1D9BDC3144A90C7C6957BE0,
+				C8739B3079CF9413AAB07AEE,
+				3E55485184ABE69BC6B3C55B,
+				5A6247F52D6BA7F5640DE722,
+				83CBEFE87370D4709D53AD14,
+				030EED296E65785A6F2E6684,
+				76E79130B6C78F5EB6DEB2FC,
+				A80DB3CEAB4F450E19F3B3D1,
+				1469C6D3640C71D31B16C09D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C63C50C0AA657C4A3F81D84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41BAEFA66CE62069BC6544E3,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		505738C9BFE90F8D7E1EAF11 = {
+			isa = PBXTargetDependency;
+			target = 8CF108B13C37430B4DC45310;
+			targetProxy = 9E39C032036F91EAE4DDF3C9;
+		};
+		35F582345E1655C94C57D448 = {
+			isa = PBXTargetDependency;
+			target = B9E55A95820D5A013389611C;
+			targetProxy = CFEB070A52609F3013418570;
+		};
+		02D4D909CB9C91F6035A7795 = {
+			isa = PBXTargetDependency;
+			target = 8CF108B13C37430B4DC45310;
+			targetProxy = 9E39C032036F91EAE4DDF3C9;
+		};
+		D63E26FFD371B740C08076F2 = {
+			isa = PBXTargetDependency;
+			target = E2D2BD8857810C716E526C03;
+			targetProxy = 051B5D8CB97219E5302A7248;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1906E0EF4085ACA632BF8391 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		435E92C4F9FC9F53BD40882D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FEA7B6D4632870BFBB17EB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_MODULE_NAME = AnatomorfResources;
+				PRODUCT_NAME = AnatomorfResources;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		1FBF524F99333C9D6B4EAA54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_MODULE_NAME = AnatomorfResources;
+				PRODUCT_NAME = AnatomorfResources;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		DE10C4000E66EEE463D6862E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_MODULE_NAME = AnatomorfCore;
+				PRODUCT_NAME = AnatomorfCore;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		4E8C6A7C25CDBE5FDE79C20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_MODULE_NAME = AnatomorfCore;
+				PRODUCT_NAME = AnatomorfCore;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		EE43E9F7E76FB9FE3E4E6FD7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				INFOPLIST_FILE = Sources/AnatomorfApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anatomorf.app;
+				PRODUCT_NAME = Anatomorf;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		38AE71A90B4FAA181219A58E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				INFOPLIST_FILE = Sources/AnatomorfApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anatomorf.app;
+				PRODUCT_NAME = Anatomorf;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		059CDD1C756DD82EAEE68380 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anatomorf.uitests;
+				PRODUCT_NAME = AnatomorfUITests;
+				TEST_TARGET_NAME = Anatomorf;
+			};
+			name = Debug;
+		};
+		EA778BA16203E90FDC6C957C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.anatomorf.uitests;
+				PRODUCT_NAME = AnatomorfUITests;
+				TEST_TARGET_NAME = Anatomorf;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		84521FC9818EF99BC1547513 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1906E0EF4085ACA632BF8391,
+				435E92C4F9FC9F53BD40882D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F039A2640D4795060B84732C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEA7B6D4632870BFBB17EB5C,
+				1FBF524F99333C9D6B4EAA54,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A9F5F52EE4EC90906B7BEB04 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE10C4000E66EEE463D6862E,
+				4E8C6A7C25CDBE5FDE79C20B,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		178A5557DEBD636ADB1282A9 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE43E9F7E76FB9FE3E4E6FD7,
+				38AE71A90B4FAA181219A58E,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1EFA935CB1C781F1AEC2F002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				059CDD1C756DD82EAEE68380,
+				EA778BA16203E90FDC6C957C,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 102B99FEBAB2BB3E82E79D44 /* Project object */;
+}

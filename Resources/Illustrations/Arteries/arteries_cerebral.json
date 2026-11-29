@@ -1,0 +1,405 @@
+{
+  "id": "arteries_cerebral",
+  "titleCs": "Mozkové tepny a Willisův okruh",
+  "moduleId": "arteries",
+  "perspective": "inferior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_arteries_cerebral",
+      "svgPath": "M 200.0 44.9 C 309.2 20.7 368.0 129.6 368.0 230.4 C 368.0 355.4 304.2 440.1 200.0 411.8 C 95.8 440.1 32.0 355.4 32.0 230.4 C 32.0 129.6 90.8 20.7 200.0 44.9 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "a_carotis_interna_right_arteries_cerebral",
+      "structureId": "a_carotis_interna",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 150.0 232.0 C 150.0 225.4 155.4 220.0 162.0 220.0 C 168.6 220.0 174.0 225.4 174.0 232.0 C 174.0 238.6 168.6 244.0 162.0 244.0 C 155.4 244.0 150.0 238.6 150.0 232.0 Z",
+      "fillHex": "#C92F36",
+      "strokeHex": "#B52028",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 162.0,
+        "y": 232
+      },
+      "boundingBox": {
+        "x": 150.0,
+        "y": 220,
+        "width": 24,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "a_carotis_interna_left_arteries_cerebral",
+      "structureId": "a_carotis_interna",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 226.0 232.0 C 226.0 225.4 231.4 220.0 238.0 220.0 C 244.6 220.0 250.0 225.4 250.0 232.0 C 250.0 238.6 244.6 244.0 238.0 244.0 C 231.4 244.0 226.0 238.6 226.0 232.0 Z",
+      "fillHex": "#C92F36",
+      "strokeHex": "#B52028",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 238.0,
+        "y": 232
+      },
+      "boundingBox": {
+        "x": 226.0,
+        "y": 220,
+        "width": 24,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "a_vertebralis_right_arteries_cerebral",
+      "structureId": "a_vertebralis",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 164.0 444.0 Q 181.2 420.2 180.3 408.3 Q 179.4 396.4 185.7 386.2 L 192.0 376.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 179.4,
+        "y": 396.4
+      },
+      "boundingBox": {
+        "x": 158.0,
+        "y": 370.0,
+        "width": 40.0,
+        "height": 80.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_vertebralis_left_arteries_cerebral",
+      "structureId": "a_vertebralis",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 236.0 444.0 Q 218.8 420.2 219.7 408.3 Q 220.6 396.4 214.3 386.2 L 208.0 376.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 220.6,
+        "y": 396.4
+      },
+      "boundingBox": {
+        "x": 202.0,
+        "y": 370.0,
+        "width": 40.0,
+        "height": 80.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_basilaris_midline_arteries_cerebral",
+      "structureId": "a_basilaris",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 200.0 376.0 Q 200.0 330.0 200.0 308.0 L 200.0 286.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 330
+      },
+      "boundingBox": {
+        "x": 194.0,
+        "y": 280.0,
+        "width": 12.0,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "circulus_arteriosus_cerebri_midline_arteries_cerebral",
+      "structureId": "circulus_arteriosus_cerebri",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 182.8 192.5 Q 200.0 180.0 217.2 192.5 Q 234.3 205.0 238.3 224.2 Q 242.2 243.4 233.4 260.6 Q 224.6 277.8 212.3 280.9 Q 200.0 284.0 187.7 280.9 Q 175.4 277.8 166.6 260.6 Q 157.8 243.4 161.7 224.2 Q 165.7 205.0 182.8 192.5 Z",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200.0,
+        "y": 239.5
+      },
+      "boundingBox": {
+        "x": 157.8,
+        "y": 180,
+        "width": 84.5,
+        "height": 104
+      },
+      "transform": null
+    },
+    {
+      "id": "a_cerebri_anterior_right_arteries_cerebral",
+      "structureId": "a_cerebri_anterior",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 162.0 224.0 Q 176.0 174.0 181.0 144.0 L 186.0 114.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 176,
+        "y": 174
+      },
+      "boundingBox": {
+        "x": 156.0,
+        "y": 108.0,
+        "width": 36.0,
+        "height": 122.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_cerebri_anterior_left_arteries_cerebral",
+      "structureId": "a_cerebri_anterior",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 238.0 224.0 Q 224.0 174.0 219.0 144.0 L 214.0 114.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 224.0,
+        "y": 174
+      },
+      "boundingBox": {
+        "x": 208.0,
+        "y": 108.0,
+        "width": 36.0,
+        "height": 122.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_cerebri_media_right_arteries_cerebral",
+      "structureId": "a_cerebri_media",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 160.0 232.0 Q 110.0 220.0 86.0 209.0 L 62.0 198.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 110,
+        "y": 220
+      },
+      "boundingBox": {
+        "x": 56.0,
+        "y": 192.0,
+        "width": 110.0,
+        "height": 46.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_cerebri_media_left_arteries_cerebral",
+      "structureId": "a_cerebri_media",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 240.0 232.0 Q 290.0 220.0 314.0 209.0 L 338.0 198.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 290.0,
+        "y": 220
+      },
+      "boundingBox": {
+        "x": 234.0,
+        "y": 192.0,
+        "width": 110.0,
+        "height": 46.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_cerebri_posterior_right_arteries_cerebral",
+      "structureId": "a_cerebri_posterior",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 200.0 286.0 Q 154.0 294.0 125.0 310.0 L 96.0 326.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 154,
+        "y": 294
+      },
+      "boundingBox": {
+        "x": 90.0,
+        "y": 280.0,
+        "width": 116.0,
+        "height": 52.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_cerebri_posterior_left_arteries_cerebral",
+      "structureId": "a_cerebri_posterior",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 200.0 286.0 Q 246.0 294.0 275.0 310.0 L 304.0 326.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 246.0,
+        "y": 294
+      },
+      "boundingBox": {
+        "x": 194.0,
+        "y": 280.0,
+        "width": 116.0,
+        "height": 52.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_communicans_anterior_midline_arteries_cerebral",
+      "structureId": "a_communicans_anterior",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 180.0 174.0 Q 200.0 172.0 210.0 173.0 L 220.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 172
+      },
+      "boundingBox": {
+        "x": 174.0,
+        "y": 166.0,
+        "width": 52.0,
+        "height": 14.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_communicans_posterior_right_arteries_cerebral",
+      "structureId": "a_communicans_posterior",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 166.0 238.0 Q 167.8 254.1 168.7 262.1 Q 169.6 270.2 172.8 277.1 L 176.0 284.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 169.6,
+        "y": 270.2
+      },
+      "boundingBox": {
+        "x": 160.0,
+        "y": 232.0,
+        "width": 22.0,
+        "height": 58.0
+      },
+      "transform": null
+    },
+    {
+      "id": "a_communicans_posterior_left_arteries_cerebral",
+      "structureId": "a_communicans_posterior",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 234.0 238.0 Q 232.2 254.1 231.3 262.1 Q 230.4 270.2 227.2 277.1 L 224.0 284.0",
+      "fillHex": null,
+      "strokeHex": "#B52028",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 230.4,
+        "y": 270.2
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 232.0,
+        "width": 22.0,
+        "height": 58.0
+      },
+      "transform": null
+    }
+  ]
+}

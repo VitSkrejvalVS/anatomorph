@@ -1,0 +1,264 @@
+{
+  "id": "micro_par_lifecycles",
+  "titleCs": "Vývojová stadia parazitů",
+  "moduleId": "parasitology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "microbial",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 460
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_par_lifecycles",
+      "svgPath": "M 149.2 18.4 L 290.8 18.4 Q 422.4 18.4 422.4 150.0 L 422.4 310.0 Q 422.4 441.6 290.8 441.6 L 149.2 441.6 Q 17.6 441.6 17.6 310.0 L 17.6 150.0 Q 17.6 18.4 149.2 18.4 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "par_trophozoite_midline_micro_par_lifecycles",
+      "structureId": "par_trophozoite",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 66.0 118.0 C 66.0 98.1 81.2 82.0 100.0 82.0 C 118.8 82.0 134.0 98.1 134.0 118.0 C 134.0 137.9 118.8 154.0 100.0 154.0 C 81.2 154.0 66.0 137.9 66.0 118.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 100,
+        "y": 118
+      },
+      "boundingBox": {
+        "x": 66.0,
+        "y": 82.0,
+        "width": 68,
+        "height": 72
+      },
+      "transform": null
+    },
+    {
+      "id": "par_cyst_midline_micro_par_lifecycles",
+      "structureId": "par_cyst",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 189.0 118.0 C 189.0 103.1 202.9 91.0 220.0 91.0 C 237.1 91.0 251.0 103.1 251.0 118.0 C 251.0 132.9 237.1 145.0 220.0 145.0 C 202.9 145.0 189.0 132.9 189.0 118.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 118
+      },
+      "boundingBox": {
+        "x": 189.0,
+        "y": 91.0,
+        "width": 62,
+        "height": 54
+      },
+      "transform": null
+    },
+    {
+      "id": "par_oocyst_midline_micro_par_lifecycles",
+      "structureId": "par_oocyst",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 311.0 118.0 C 311.0 102.0 324.0 89.0 340.0 89.0 C 356.0 89.0 369.0 102.0 369.0 118.0 C 369.0 134.0 356.0 147.0 340.0 147.0 C 324.0 147.0 311.0 134.0 311.0 118.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 340,
+        "y": 118
+      },
+      "boundingBox": {
+        "x": 311.0,
+        "y": 89.0,
+        "width": 58,
+        "height": 58
+      },
+      "transform": null
+    },
+    {
+      "id": "par_sporozoite_midline_micro_par_lifecycles",
+      "structureId": "par_sporozoite",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 62.0 260.0 C 62.0 253.4 79.0 248.0 100.0 248.0 C 121.0 248.0 138.0 253.4 138.0 260.0 C 138.0 266.6 121.0 272.0 100.0 272.0 C 79.0 272.0 62.0 266.6 62.0 260.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 100,
+        "y": 260
+      },
+      "boundingBox": {
+        "x": 62.0,
+        "y": 248.0,
+        "width": 76,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "par_merozoite_midline_micro_par_lifecycles",
+      "structureId": "par_merozoite",
+      "side": "midline",
+      "kind": "node_cluster",
+      "svgPath": "M 224.2 260.0 C 224.2 257.9 225.9 256.2 228.0 256.2 C 230.1 256.2 231.8 257.9 231.8 260.0 C 231.8 262.1 230.1 263.8 228.0 263.8 C 225.9 263.8 224.2 262.1 224.2 260.0 Z M 226.2 272.5 C 226.2 270.4 227.9 268.7 230.0 268.7 C 232.1 268.7 233.8 270.4 233.8 272.5 C 233.8 274.6 232.1 276.3 230.0 276.3 C 227.9 276.3 226.2 274.6 226.2 272.5 Z M 210.9 283.4 C 210.9 281.3 212.6 279.6 214.7 279.6 C 216.8 279.6 218.5 281.3 218.5 283.4 C 218.5 285.5 216.8 287.2 214.7 287.2 C 212.6 287.2 210.9 285.5 210.9 283.4 Z M 209.0 263.5 C 209.0 261.4 210.7 259.7 212.8 259.7 C 214.9 259.7 216.6 261.4 216.6 263.5 C 216.6 265.6 214.9 267.3 212.8 267.3 C 210.7 267.3 209.0 265.6 209.0 263.5 Z M 201.8 253.1 C 201.8 251.0 203.5 249.3 205.6 249.3 C 207.7 249.3 209.4 251.0 209.4 253.1 C 209.4 255.2 207.7 256.9 205.6 256.9 C 203.5 256.9 201.8 255.2 201.8 253.1 Z M 210.9 236.6 C 210.9 234.5 212.6 232.8 214.7 232.8 C 216.8 232.8 218.5 234.5 218.5 236.6 C 218.5 238.7 216.8 240.4 214.7 240.4 C 212.6 240.4 210.9 238.7 210.9 236.6 Z M 221.2 253.7 C 221.2 251.6 222.9 249.9 225.0 249.9 C 227.1 249.9 228.8 251.6 228.8 253.7 C 228.8 255.8 227.1 257.5 225.0 257.5 C 222.9 257.5 221.2 255.8 221.2 253.7 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 260
+      },
+      "boundingBox": {
+        "x": 182,
+        "y": 222,
+        "width": 76,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "par_gametocyte_midline_micro_par_lifecycles",
+      "structureId": "par_gametocyte",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 317.2 265.6 Q 305.0 264.2 319.0 255.1 Q 333.0 246.0 343.5 248.1 Q 354.0 250.2 364.5 257.9 Q 375.0 265.6 361.0 264.2 Q 347.0 262.8 338.2 264.9 Q 329.5 267.0 317.2 265.6 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 340.6,
+        "y": 259.3
+      },
+      "boundingBox": {
+        "x": 305.0,
+        "y": 246.0,
+        "width": 70.0,
+        "height": 21.0
+      },
+      "transform": null
+    },
+    {
+      "id": "par_cercaria_midline_micro_par_lifecycles",
+      "structureId": "par_cercaria",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 85.7 383.6 C 85.7 375.6 92.1 369.0 100.0 369.0 C 107.9 369.0 114.3 375.6 114.3 383.6 C 114.3 391.6 107.9 398.2 100.0 398.2 C 92.1 398.2 85.7 391.6 85.7 383.6 Z M 100.0 396.2 L 100.0 410.2 L 84.0 420.0 M 100.0 410.2 L 116.0 420.0",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 100,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 66.0,
+        "y": 364.0,
+        "width": 68,
+        "height": 56
+      },
+      "transform": null
+    },
+    {
+      "id": "par_miracidium_midline_micro_par_lifecycles",
+      "structureId": "par_miracidium",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 196.0 392.0 C 196.0 382.6 206.7 375.0 220.0 375.0 C 233.3 375.0 244.0 382.6 244.0 392.0 C 244.0 401.4 233.3 409.0 220.0 409.0 C 206.7 409.0 196.0 401.4 196.0 392.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 196.0,
+        "y": 375.0,
+        "width": 48,
+        "height": 34
+      },
+      "transform": null
+    },
+    {
+      "id": "par_cysticercus_midline_micro_par_lifecycles",
+      "structureId": "par_cysticercus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 308.0 392.0 C 308.0 379.3 322.3 369.0 340.0 369.0 C 357.7 369.0 372.0 379.3 372.0 392.0 C 372.0 404.7 357.7 415.0 340.0 415.0 C 322.3 415.0 308.0 404.7 308.0 392.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 340,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 308.0,
+        "y": 369.0,
+        "width": 64,
+        "height": 46
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

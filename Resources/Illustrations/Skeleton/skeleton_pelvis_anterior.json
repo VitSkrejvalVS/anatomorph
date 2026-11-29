@@ -1,0 +1,530 @@
+{
+  "id": "skeleton_pelvis_anterior",
+  "titleCs": "Pánev – zepředu",
+  "moduleId": "skeletal",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "pelvis",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 380
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_frame_skeleton_pelvis_anterior",
+      "svgPath": "M 135.2 19.0 L 264.9 19.0 Q 376.0 19.0 376.0 130.2 L 376.0 249.8 Q 376.0 361.0 264.9 361.0 L 135.2 361.0 Q 24.0 361.0 24.0 249.8 L 24.0 130.2 Q 24.0 19.0 135.2 19.0 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.07
+    }
+  ],
+  "elements": [
+    {
+      "id": "os_sacrum_midline_skeleton_pelvis_anterior",
+      "structureId": "os_sacrum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 157.0 128.3 Q 200.0 139.1 243.0 128.3 C 239.6 169.9 222.4 213.1 200.0 232.0 C 177.6 213.1 160.4 169.9 157.0 128.3 Z M 178.1 153.2 C 178.1 151.3 179.8 149.9 181.9 149.9 C 184.1 149.9 185.8 151.3 185.8 153.2 C 185.8 155.0 184.1 156.4 181.9 156.4 C 179.8 156.4 178.1 155.0 178.1 153.2 Z M 214.2 153.2 C 214.2 151.3 215.9 149.9 218.1 149.9 C 220.2 149.9 221.9 151.3 221.9 153.2 C 221.9 155.0 220.2 156.4 218.1 156.4 C 215.9 156.4 214.2 155.0 214.2 153.2 Z M 181.1 171.5 C 181.1 169.7 182.8 168.2 184.9 168.2 C 187.1 168.2 188.8 169.7 188.8 171.5 C 188.8 173.3 187.1 174.8 184.9 174.8 C 182.8 174.8 181.1 173.3 181.1 171.5 Z M 211.2 171.5 C 211.2 169.7 212.9 168.2 215.1 168.2 C 217.2 168.2 218.9 169.7 218.9 171.5 C 218.9 173.3 217.2 174.8 215.1 174.8 C 212.9 174.8 211.2 173.3 211.2 171.5 Z M 184.1 189.9 C 184.1 188.1 185.8 186.6 188.0 186.6 C 190.1 186.6 191.8 188.1 191.8 189.9 C 191.8 191.7 190.1 193.2 188.0 193.2 C 185.8 193.2 184.1 191.7 184.1 189.9 Z M 208.2 189.9 C 208.2 188.1 209.9 186.6 212.0 186.6 C 214.2 186.6 215.9 188.1 215.9 189.9 C 215.9 191.7 214.2 193.2 212.0 193.2 C 209.9 193.2 208.2 191.7 208.2 189.9 Z M 187.1 208.2 C 187.1 206.4 188.8 205.0 191.0 205.0 C 193.1 205.0 194.8 206.4 194.8 208.2 C 194.8 210.1 193.1 211.5 191.0 211.5 C 188.8 211.5 187.1 210.1 187.1 208.2 Z M 205.2 208.2 C 205.2 206.4 206.9 205.0 209.0 205.0 C 211.2 205.0 212.9 206.4 212.9 208.2 C 212.9 210.1 211.2 211.5 209.0 211.5 C 206.9 211.5 205.2 210.1 205.2 208.2 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 178
+      },
+      "boundingBox": {
+        "x": 157.0,
+        "y": 124.0,
+        "width": 86,
+        "height": 108
+      },
+      "transform": null
+    },
+    {
+      "id": "os_ilium_right_skeleton_pelvis_anterior",
+      "structureId": "os_ilium",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 135.6 161.2 Q 141.9 135.9 130.5 120.5 Q 119.1 105.1 100.9 112.0 Q 82.7 118.9 81.7 138.9 Q 80.7 158.9 90.9 178.0 Q 101.1 197.1 115.2 191.8 Q 129.3 186.5 135.6 161.2 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 109.1,
+        "y": 150.4
+      },
+      "boundingBox": {
+        "x": 80.7,
+        "y": 105.1,
+        "width": 61.2,
+        "height": 92.0
+      },
+      "transform": null
+    },
+    {
+      "id": "os_ilium_left_skeleton_pelvis_anterior",
+      "structureId": "os_ilium",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 264.4 161.2 Q 258.1 135.9 269.5 120.5 Q 280.9 105.1 299.1 112.0 Q 317.3 118.9 318.3 138.9 Q 319.3 158.9 309.1 178.0 Q 298.9 197.1 284.8 191.8 Q 270.7 186.5 264.4 161.2 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 290.9,
+        "y": 150.4
+      },
+      "boundingBox": {
+        "x": 258.1,
+        "y": 105.1,
+        "width": 61.2,
+        "height": 92.0
+      },
+      "transform": null
+    },
+    {
+      "id": "os_ischii_right_skeleton_pelvis_anterior",
+      "structureId": "os_ischii",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 122.7 284.4 Q 119.2 271.2 115.5 284.4 Q 111.8 297.6 115.0 307.6 Q 118.1 317.5 130.6 314.4 Q 143.0 311.3 140.4 305.6 Q 137.9 300.0 132.1 298.8 Q 126.3 297.6 122.7 284.4 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 126.0,
+        "y": 299.2
+      },
+      "boundingBox": {
+        "x": 111.8,
+        "y": 271.2,
+        "width": 31.1,
+        "height": 46.3
+      },
+      "transform": null
+    },
+    {
+      "id": "os_ischii_left_skeleton_pelvis_anterior",
+      "structureId": "os_ischii",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 277.3 284.4 Q 280.8 271.2 284.5 284.4 Q 288.1 297.6 285.0 307.6 Q 281.9 317.5 269.5 314.4 Q 257.0 311.3 259.6 305.6 Q 262.1 300.0 267.9 298.8 Q 273.7 297.6 277.3 284.4 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 274.0,
+        "y": 299.2
+      },
+      "boundingBox": {
+        "x": 257.0,
+        "y": 271.2,
+        "width": 31.1,
+        "height": 46.3
+      },
+      "transform": null
+    },
+    {
+      "id": "os_coccygis_midline_skeleton_pelvis_anterior",
+      "structureId": "os_coccygis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 187.0 233.0 Q 200.0 231.7 213.0 233.0 Q 205.2 249.9 200.0 259.0 Q 194.8 249.9 187.0 233.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 246
+      },
+      "boundingBox": {
+        "x": 187.0,
+        "y": 233.0,
+        "width": 26,
+        "height": 26
+      },
+      "transform": null
+    },
+    {
+      "id": "crista_iliaca_right_skeleton_pelvis_anterior",
+      "structureId": "crista_iliaca",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 143.4 100.8 C 121.8 86.4 97.0 87.6 84.5 99.2 L 89.8 103.6 C 101.0 94.0 120.8 93.2 137.2 103.6 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 114.0,
+        "y": 96
+      },
+      "boundingBox": {
+        "x": 83.0,
+        "y": 88.0,
+        "width": 62,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "crista_iliaca_left_skeleton_pelvis_anterior",
+      "structureId": "crista_iliaca",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 256.6 100.8 C 278.2 86.4 303.1 87.6 315.4 99.2 L 310.2 103.6 C 299.0 94.0 279.2 93.2 262.8 103.6 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 286.0,
+        "y": 96
+      },
+      "boundingBox": {
+        "x": 255.0,
+        "y": 88.0,
+        "width": 62,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "os_pubis_right_skeleton_pelvis_anterior",
+      "structureId": "os_pubis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 182.9 275.8 Q 182.6 269.1 165.7 266.3 Q 148.9 263.6 150.1 268.0 Q 151.2 272.4 159.7 278.6 Q 168.2 284.8 175.7 283.7 Q 183.3 282.6 182.9 275.8 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 166.8,
+        "y": 274.5
+      },
+      "boundingBox": {
+        "x": 148.9,
+        "y": 263.6,
+        "width": 34.4,
+        "height": 21.2
+      },
+      "transform": null
+    },
+    {
+      "id": "os_pubis_left_skeleton_pelvis_anterior",
+      "structureId": "os_pubis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 217.1 275.8 Q 217.4 269.1 234.3 266.3 Q 251.1 263.6 249.9 268.0 Q 248.8 272.4 240.3 278.6 Q 231.8 284.8 224.3 283.7 Q 216.7 282.6 217.1 275.8 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 233.2,
+        "y": 274.5
+      },
+      "boundingBox": {
+        "x": 216.7,
+        "y": 263.6,
+        "width": 34.4,
+        "height": 21.2
+      },
+      "transform": null
+    },
+    {
+      "id": "symphysis_pubica_midline_skeleton_pelvis_anterior",
+      "structureId": "symphysis_pubica",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 197.9 266.0 L 202.1 266.0 Q 206.0 266.0 206.0 269.9 L 206.0 294.1 Q 206.0 298.0 202.1 298.0 L 197.9 298.0 Q 194.0 298.0 194.0 294.1 L 194.0 269.9 Q 194.0 266.0 197.9 266.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 282
+      },
+      "boundingBox": {
+        "x": 194.0,
+        "y": 266.0,
+        "width": 12,
+        "height": 32
+      },
+      "transform": null
+    },
+    {
+      "id": "acetabulum_right_skeleton_pelvis_anterior",
+      "structureId": "acetabulum",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 82.0 240.0 C 82.0 226.7 91.8 216.0 104.0 216.0 C 116.2 216.0 126.0 226.7 126.0 240.0 C 126.0 253.3 116.2 264.0 104.0 264.0 C 91.8 264.0 82.0 253.3 82.0 240.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 104.0,
+        "y": 240
+      },
+      "boundingBox": {
+        "x": 82.0,
+        "y": 216,
+        "width": 44,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "acetabulum_left_skeleton_pelvis_anterior",
+      "structureId": "acetabulum",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 274.0 240.0 C 274.0 226.7 283.8 216.0 296.0 216.0 C 308.2 216.0 318.0 226.7 318.0 240.0 C 318.0 253.3 308.2 264.0 296.0 264.0 C 283.8 264.0 274.0 253.3 274.0 240.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 296.0,
+        "y": 240
+      },
+      "boundingBox": {
+        "x": 274.0,
+        "y": 216,
+        "width": 44,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "foramen_obturatum_right_skeleton_pelvis_anterior",
+      "structureId": "foramen_obturatum",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 124.0 290.0 C 124.0 280.1 133.0 272.0 144.0 272.0 C 155.0 272.0 164.0 280.1 164.0 290.0 C 164.0 299.9 155.0 308.0 144.0 308.0 C 133.0 308.0 124.0 299.9 124.0 290.0 Z M 132.8 290.0 C 132.8 284.4 137.8 279.9 144.0 279.9 C 150.2 279.9 155.2 284.4 155.2 290.0 C 155.2 295.6 150.2 300.1 144.0 300.1 C 137.8 300.1 132.8 295.6 132.8 290.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 144.0,
+        "y": 290
+      },
+      "boundingBox": {
+        "x": 124.0,
+        "y": 272,
+        "width": 40,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "foramen_obturatum_left_skeleton_pelvis_anterior",
+      "structureId": "foramen_obturatum",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 236.0 290.0 C 236.0 280.1 245.0 272.0 256.0 272.0 C 267.0 272.0 276.0 280.1 276.0 290.0 C 276.0 299.9 267.0 308.0 256.0 308.0 C 245.0 308.0 236.0 299.9 236.0 290.0 Z M 244.8 290.0 C 244.8 284.4 249.8 279.9 256.0 279.9 C 262.2 279.9 267.2 284.4 267.2 290.0 C 267.2 295.6 262.2 300.1 256.0 300.1 C 249.8 300.1 244.8 295.6 244.8 290.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 256.0,
+        "y": 290
+      },
+      "boundingBox": {
+        "x": 236.0,
+        "y": 272,
+        "width": 40,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "spina_iliaca_anterior_superior_right_skeleton_pelvis_anterior",
+      "structureId": "spina_iliaca_anterior_superior",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 66.0 176.0 C 66.0 169.4 71.4 164.0 78.0 164.0 C 84.6 164.0 90.0 169.4 90.0 176.0 C 90.0 182.6 84.6 188.0 78.0 188.0 C 71.4 188.0 66.0 182.6 66.0 176.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 78.0,
+        "y": 176
+      },
+      "boundingBox": {
+        "x": 66.0,
+        "y": 164,
+        "width": 24,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "spina_iliaca_anterior_superior_left_skeleton_pelvis_anterior",
+      "structureId": "spina_iliaca_anterior_superior",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 310.0 176.0 C 310.0 169.4 315.4 164.0 322.0 164.0 C 328.6 164.0 334.0 169.4 334.0 176.0 C 334.0 182.6 328.6 188.0 322.0 188.0 C 315.4 188.0 310.0 182.6 310.0 176.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 322.0,
+        "y": 176
+      },
+      "boundingBox": {
+        "x": 310.0,
+        "y": 164,
+        "width": 24,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "tuber_ischiadicum_right_skeleton_pelvis_anterior",
+      "structureId": "tuber_ischiadicum",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 112.0 326.0 C 112.0 318.8 119.2 313.0 128.0 313.0 C 136.8 313.0 144.0 318.8 144.0 326.0 C 144.0 333.2 136.8 339.0 128.0 339.0 C 119.2 339.0 112.0 333.2 112.0 326.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 128.0,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 112.0,
+        "y": 313,
+        "width": 32,
+        "height": 26
+      },
+      "transform": null
+    },
+    {
+      "id": "tuber_ischiadicum_left_skeleton_pelvis_anterior",
+      "structureId": "tuber_ischiadicum",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 256.0 326.0 C 256.0 318.8 263.2 313.0 272.0 313.0 C 280.8 313.0 288.0 318.8 288.0 326.0 C 288.0 333.2 280.8 339.0 272.0 339.0 C 263.2 339.0 256.0 333.2 256.0 326.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 272.0,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 256.0,
+        "y": 313,
+        "width": 32,
+        "height": 26
+      },
+      "transform": null
+    },
+    {
+      "id": "promontorium_midline_skeleton_pelvis_anterior",
+      "structureId": "promontorium",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 174.0 132.0 C 174.0 125.4 185.6 120.0 200.0 120.0 C 214.4 120.0 226.0 125.4 226.0 132.0 C 226.0 138.6 214.4 144.0 200.0 144.0 C 185.6 144.0 174.0 138.6 174.0 132.0 Z",
+      "fillHex": "#EAE2CE",
+      "strokeHex": "#7E6F54",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 200,
+        "y": 132
+      },
+      "boundingBox": {
+        "x": 174,
+        "y": 120,
+        "width": 52,
+        "height": 24
+      },
+      "transform": null
+    }
+  ]
+}

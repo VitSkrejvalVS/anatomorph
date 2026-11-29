@@ -1,0 +1,264 @@
+{
+  "id": "micro_hist_organs",
+  "titleCs": "Orgánová histologie – klíčové mikrostruktury (schéma)",
+  "moduleId": "histology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "histological",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 450
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_hist_organs",
+      "svgPath": "M 149.2 18.0 L 290.8 18.0 Q 422.4 18.0 422.4 149.6 L 422.4 300.4 Q 422.4 432.0 290.8 432.0 L 149.2 432.0 Q 17.6 432.0 17.6 300.4 L 17.6 149.6 Q 17.6 18.0 149.2 18.0 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "hist_renal_glomerulus_midline_micro_hist_organs",
+      "structureId": "hist_renal_glomerulus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 22.0 88.0 C 22.0 57.1 47.1 32.0 78.0 32.0 C 108.9 32.0 134.0 57.1 134.0 88.0 C 134.0 118.9 108.9 144.0 78.0 144.0 C 47.1 144.0 22.0 118.9 22.0 88.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 78,
+        "y": 88
+      },
+      "boundingBox": {
+        "x": 22,
+        "y": 32,
+        "width": 112,
+        "height": 112
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_hepatic_lobule_midline_micro_hist_organs",
+      "structureId": "hist_hepatic_lobule",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 256.0 88.0 L 227.0 138.2 L 169.0 138.2 L 140.0 88.0 L 169.0 37.8 L 227.0 37.8 Z M 190.0 88.0 C 190.0 83.6 193.6 80.0 198.0 80.0 C 202.4 80.0 206.0 83.6 206.0 88.0 C 206.0 92.4 202.4 96.0 198.0 96.0 C 193.6 96.0 190.0 92.4 190.0 88.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 198,
+        "y": 88
+      },
+      "boundingBox": {
+        "x": 140,
+        "y": 30,
+        "width": 116,
+        "height": 116
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_intestinal_villus_midline_micro_hist_organs",
+      "structureId": "hist_intestinal_villus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 283.0 137.0 C 291.6 39.0 360.4 39.0 369.0 137.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 326,
+        "y": 88
+      },
+      "boundingBox": {
+        "x": 283.0,
+        "y": 39.0,
+        "width": 86,
+        "height": 98
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_lung_alveolus_midline_micro_hist_organs",
+      "structureId": "hist_lung_alveolus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 84.2 224.0 C 84.2 211.0 94.7 200.4 107.8 200.4 C 120.8 200.4 131.3 211.0 131.3 224.0 C 131.3 237.0 120.8 247.6 107.8 247.6 C 94.7 247.6 84.2 237.0 84.2 224.0 Z M 63.6 252.3 C 63.6 239.3 74.2 228.7 87.2 228.7 C 100.2 228.7 110.8 239.3 110.8 252.3 C 110.8 265.3 100.2 275.9 87.2 275.9 C 74.2 275.9 63.6 265.3 63.6 252.3 Z M 30.4 241.5 C 30.4 228.5 40.9 217.9 53.9 217.9 C 66.9 217.9 77.5 228.5 77.5 241.5 C 77.5 254.5 66.9 265.1 53.9 265.1 C 40.9 265.1 30.4 254.5 30.4 241.5 Z M 30.4 206.5 C 30.4 193.5 40.9 182.9 53.9 182.9 C 66.9 182.9 77.5 193.5 77.5 206.5 C 77.5 219.5 66.9 230.1 53.9 230.1 C 40.9 230.1 30.4 219.5 30.4 206.5 Z M 63.6 195.7 C 63.6 182.7 74.2 172.1 87.2 172.1 C 100.2 172.1 110.8 182.7 110.8 195.7 C 110.8 208.7 100.2 219.3 87.2 219.3 C 74.2 219.3 63.6 208.7 63.6 195.7 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 78,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 16,
+        "y": 162,
+        "width": 124,
+        "height": 124
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_thyroid_follicle_midline_micro_hist_organs",
+      "structureId": "hist_thyroid_follicle",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 154.0 212.0 C 154.0 199.8 163.8 190.0 176.0 190.0 C 188.2 190.0 198.0 199.8 198.0 212.0 C 198.0 224.2 188.2 234.0 176.0 234.0 C 163.8 234.0 154.0 224.2 154.0 212.0 Z M 163.9 212.0 C 163.9 205.3 169.3 199.9 176.0 199.9 C 182.7 199.9 188.1 205.3 188.1 212.0 C 188.1 218.7 182.7 224.1 176.0 224.1 C 169.3 224.1 163.9 218.7 163.9 212.0 Z M 196.0 236.0 C 196.0 222.7 206.7 212.0 220.0 212.0 C 233.3 212.0 244.0 222.7 244.0 236.0 C 244.0 249.3 233.3 260.0 220.0 260.0 C 206.7 260.0 196.0 249.3 196.0 236.0 Z M 206.8 236.0 C 206.8 228.7 212.7 222.8 220.0 222.8 C 227.3 222.8 233.2 228.7 233.2 236.0 C 233.2 243.3 227.3 249.2 220.0 249.2 C 212.7 249.2 206.8 243.3 206.8 236.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 198,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 138,
+        "y": 164,
+        "width": 120,
+        "height": 120
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_islet_langerhans_midline_micro_hist_organs",
+      "structureId": "hist_islet_langerhans",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 270.0 224.0 C 270.0 193.1 295.1 168.0 326.0 168.0 C 356.9 168.0 382.0 193.1 382.0 224.0 C 382.0 254.9 356.9 280.0 326.0 280.0 C 295.1 280.0 270.0 254.9 270.0 224.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 326,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 270,
+        "y": 168,
+        "width": 112,
+        "height": 112
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_epidermis_midline_micro_hist_organs",
+      "structureId": "hist_epidermis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 49.6 323.0 L 174.3 323.0 Q 188.0 323.0 188.0 336.6 L 188.0 351.4 Q 188.0 365.0 174.3 365.0 L 49.6 365.0 Q 36.0 365.0 36.0 351.4 L 36.0 336.6 Q 36.0 323.0 49.6 323.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 112,
+        "y": 344
+      },
+      "boundingBox": {
+        "x": 36.0,
+        "y": 323.0,
+        "width": 152,
+        "height": 42
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_dermis_midline_micro_hist_organs",
+      "structureId": "hist_dermis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 54.2 368.0 L 169.8 368.0 Q 188.0 368.0 188.0 386.2 L 188.0 405.8 Q 188.0 424.0 169.8 424.0 L 54.2 424.0 Q 36.0 424.0 36.0 405.8 L 36.0 386.2 Q 36.0 368.0 54.2 368.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 112,
+        "y": 396
+      },
+      "boundingBox": {
+        "x": 36.0,
+        "y": 368.0,
+        "width": 152,
+        "height": 56
+      },
+      "transform": null
+    },
+    {
+      "id": "hist_germinal_center_midline_micro_hist_organs",
+      "structureId": "hist_germinal_center",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 270.0 368.0 C 270.0 337.1 295.1 312.0 326.0 312.0 C 356.9 312.0 382.0 337.1 382.0 368.0 C 382.0 398.9 356.9 424.0 326.0 424.0 C 295.1 424.0 270.0 398.9 270.0 368.0 Z",
+      "fillHex": "#D46A92",
+      "strokeHex": "#7D2347",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 326,
+        "y": 368
+      },
+      "boundingBox": {
+        "x": 270,
+        "y": 312,
+        "width": 112,
+        "height": 112
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací schéma (barevná konvence H&E)",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": "micro_mol_chromosome",
+  "titleCs": "Chromatin, nukleosom a chromozom",
+  "moduleId": "molecular_biology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "molecular",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_mol_chromosome",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "mol_chromosome_midline_micro_mol_chromosome",
+      "structureId": "mol_chromosome",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 237.0 95.0 C 266.5 182.5 278.3 210.0 284.0 210.0 C 275.4 235.0 254.7 282.5 237.0 345.0 L 269.4 345.0 L 296.0 238.0 L 322.6 345.0 L 355.0 345.0 C 337.3 282.5 316.6 235.0 308.0 210.0 C 313.7 210.0 325.5 182.5 355.0 95.0 L 322.6 95.0 L 296.0 194.0 L 269.4 95.0 Z",
+      "fillHex": "#4F46E5",
+      "strokeHex": "#241E78",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 296,
+        "y": 220
+      },
+      "boundingBox": {
+        "x": 237.0,
+        "y": 95.0,
+        "width": 118,
+        "height": 250
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_histone_midline_micro_mol_chromosome",
+      "structureId": "mol_histone",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 82.0 152.0 C 82.0 139.8 91.8 130.0 104.0 130.0 C 116.2 130.0 126.0 139.8 126.0 152.0 C 126.0 164.2 116.2 174.0 104.0 174.0 C 91.8 174.0 82.0 164.2 82.0 152.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 104,
+        "y": 152
+      },
+      "boundingBox": {
+        "x": 82,
+        "y": 130,
+        "width": 44,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_nucleosome_midline_micro_mol_chromosome",
+      "structureId": "mol_nucleosome",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 63.4 204.0 L 144.6 204.0 Q 168.0 204.0 168.0 227.4 L 168.0 252.6 Q 168.0 276.0 144.6 276.0 L 63.4 276.0 Q 40.0 276.0 40.0 252.6 L 40.0 227.4 Q 40.0 204.0 63.4 204.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 104,
+        "y": 240
+      },
+      "boundingBox": {
+        "x": 40.0,
+        "y": 204.0,
+        "width": 128,
+        "height": 72
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_chromatid_midline_micro_mol_chromosome",
+      "structureId": "mol_chromatid",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 260.3 100.0 L 275.7 100.0 Q 290.0 100.0 290.0 114.3 L 290.0 325.7 Q 290.0 340.0 275.7 340.0 L 260.3 340.0 Q 246.0 340.0 246.0 325.7 L 246.0 114.3 Q 246.0 100.0 260.3 100.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 268,
+        "y": 220
+      },
+      "boundingBox": {
+        "x": 246.0,
+        "y": 100.0,
+        "width": 44,
+        "height": 240
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_centromere_midline_micro_mol_chromosome",
+      "structureId": "mol_centromere",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 270.0 206.0 C 270.0 196.1 281.6 188.0 296.0 188.0 C 310.4 188.0 322.0 196.1 322.0 206.0 C 322.0 215.9 310.4 224.0 296.0 224.0 C 281.6 224.0 270.0 215.9 270.0 206.0 Z",
+      "fillHex": "#F59E0B",
+      "strokeHex": "#92400E",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 296,
+        "y": 206
+      },
+      "boundingBox": {
+        "x": 270,
+        "y": 188,
+        "width": 52,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_telomere_midline_micro_mol_chromosome",
+      "structureId": "mol_telomere",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 260.1 91.0 L 331.9 91.0 Q 339.0 91.0 339.0 98.2 L 339.0 105.8 Q 339.0 113.0 331.9 113.0 L 260.1 113.0 Q 253.0 113.0 253.0 105.8 L 253.0 98.2 Q 253.0 91.0 260.1 91.0 Z",
+      "fillHex": "#10B981",
+      "strokeHex": "#065F46",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 296,
+        "y": 102
+      },
+      "boundingBox": {
+        "x": 253.0,
+        "y": 91.0,
+        "width": 86,
+        "height": 22
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_gene_midline_micro_mol_chromosome",
+      "structureId": "mol_gene",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 311.9 259.0 L 336.1 259.0 Q 342.0 259.0 342.0 264.9 L 342.0 271.1 Q 342.0 277.0 336.1 277.0 L 311.9 277.0 Q 306.0 277.0 306.0 271.1 L 306.0 264.9 Q 306.0 259.0 311.9 259.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 324,
+        "y": 268
+      },
+      "boundingBox": {
+        "x": 306.0,
+        "y": 259.0,
+        "width": 36,
+        "height": 18
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

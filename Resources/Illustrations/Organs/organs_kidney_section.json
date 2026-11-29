@@ -1,0 +1,180 @@
+{
+  "id": "organs_kidney_section",
+  "titleCs": "Ledvina – frontální řez",
+  "moduleId": "organs",
+  "perspective": "coronal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "abdomen",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 520
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_frame_organs_kidney_section",
+      "svgPath": "M 138.4 26.0 L 261.6 26.0 Q 376.0 26.0 376.0 140.4 L 376.0 379.6 Q 376.0 494.0 261.6 494.0 L 138.4 494.0 Q 24.0 494.0 24.0 379.6 L 24.0 140.4 Q 24.0 26.0 138.4 26.0 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.07
+    }
+  ],
+  "elements": [
+    {
+      "id": "ren_right_organs_kidney_section",
+      "structureId": "ren",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 229.8 254.0 C 276.5 170.0 119.2 164.0 115.0 290.0 C 119.2 416.0 276.5 410.0 229.8 326.0 Q 208.5 290.0 229.8 254.0 Z",
+      "fillHex": "#9C443B",
+      "strokeHex": "#57201A",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 178.8,
+        "y": 290
+      },
+      "boundingBox": {
+        "x": 115.0,
+        "y": 170.0,
+        "width": 170,
+        "height": 240
+      },
+      "transform": null
+    },
+    {
+      "id": "cortex_renalis_right_organs_kidney_section",
+      "structureId": "cortex_renalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 225.9 257.9 C 266.6 183.0 129.7 177.6 126.0 290.0 C 129.7 402.4 266.6 397.0 225.9 322.1 Q 207.4 290.0 225.9 257.9 Z",
+      "fillHex": "#C46A5E",
+      "strokeHex": "#75352C",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 181.5,
+        "y": 290
+      },
+      "boundingBox": {
+        "x": 126.0,
+        "y": 183.0,
+        "width": 148,
+        "height": 214
+      },
+      "transform": null
+    },
+    {
+      "id": "medulla_renalis_right_organs_kidney_section",
+      "structureId": "medulla_renalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 178.7 318.5 L 157.9 359.9 Q 167.7 371.6 182.6 368.1 Z M 171.7 310.4 L 143.2 333.7 Q 146.2 348.6 160.9 352.7 Z M 167.7 297.4 L 138.5 296.7 Q 133.9 311.3 144.9 321.9 Z M 167.7 282.6 L 144.9 258.1 Q 133.9 268.7 138.5 283.3 Z M 171.7 269.6 L 160.9 227.3 Q 146.2 231.4 143.2 246.3 Z M 178.7 261.5 L 182.6 211.9 Q 167.7 208.4 157.9 220.1 Z",
+      "fillHex": "#8C352E",
+      "strokeHex": "#4C1915",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 184,
+        "y": 290
+      },
+      "boundingBox": {
+        "x": 129.4,
+        "y": 203.0,
+        "width": 109.2,
+        "height": 174.0
+      },
+      "transform": null
+    },
+    {
+      "id": "pelvis_renalis_right_organs_kidney_section",
+      "structureId": "pelvis_renalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 190.0 294.0 C 190.0 268.6 208.8 248.0 232.0 248.0 C 255.2 248.0 274.0 268.6 274.0 294.0 C 274.0 319.4 255.2 340.0 232.0 340.0 C 208.8 340.0 190.0 319.4 190.0 294.0 Z",
+      "fillHex": "#E5CE9A",
+      "strokeHex": "#917B49",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 232,
+        "y": 294
+      },
+      "boundingBox": {
+        "x": 190,
+        "y": 248,
+        "width": 84,
+        "height": 92
+      },
+      "transform": null
+    },
+    {
+      "id": "ureter_right_organs_kidney_section",
+      "structureId": "ureter",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 248.5 334.0 L 255.5 334.0 Q 262.0 334.0 262.0 340.5 L 262.0 483.5 Q 262.0 490.0 255.5 490.0 L 248.5 490.0 Q 242.0 490.0 242.0 483.5 L 242.0 340.5 Q 242.0 334.0 248.5 334.0 Z",
+      "fillHex": "#D9C086",
+      "strokeHex": "#877140",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 252,
+        "y": 412
+      },
+      "boundingBox": {
+        "x": 242.0,
+        "y": 334.0,
+        "width": 20,
+        "height": 156
+      },
+      "transform": null
+    },
+    {
+      "id": "glandula_suprarenalis_right_organs_kidney_section",
+      "structureId": "glandula_suprarenalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 196.0 116.0 Q 216.4 137.6 230.0 152.0 Q 196.0 146.6 162.0 152.0 Q 175.6 137.6 196.0 116.0 Z",
+      "fillHex": "#E3B652",
+      "strokeHex": "#8C6921",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 196,
+        "y": 134
+      },
+      "boundingBox": {
+        "x": 162.0,
+        "y": 116.0,
+        "width": 68,
+        "height": 36
+      },
+      "transform": null
+    }
+  ]
+}

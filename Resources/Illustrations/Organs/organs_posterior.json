@@ -1,0 +1,330 @@
+{
+  "id": "organs_posterior",
+  "titleCs": "Vnitřní orgány – zezadu",
+  "moduleId": "organs",
+  "perspective": "posterior",
+  "availableLayers": [
+    "external"
+  ],
+  "defaultLayer": "external",
+  "regionId": "whole_body",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 580
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_torso_organs_posterior",
+      "svgPath": "M 200 68 C 228 68 232 100 222 130 C 266 146 296 176 294 232 L 282 368 C 288 424 282 484 256 538 L 144 538 C 118 484 112 424 118 368 L 106 232 C 104 176 134 146 178 130 C 168 100 172 68 200 68 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.13
+    }
+  ],
+  "elements": [
+    {
+      "id": "ren_left_organs_posterior",
+      "structureId": "ren",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 162.6 332.6 C 167.7 320.0 147.9 319.1 147.0 338.0 C 147.9 356.9 167.7 356.0 162.6 343.4 Q 159.1 338.0 162.6 332.6 Z",
+      "fillHex": "#9C443B",
+      "strokeHex": "#57201A",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 158.0,
+        "y": 338
+      },
+      "boundingBox": {
+        "x": 147.0,
+        "y": 320.0,
+        "width": 22,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "ren_right_organs_posterior",
+      "structureId": "ren",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 237.4 332.6 C 232.3 320.0 252.1 319.1 253.0 338.0 C 252.1 356.9 232.3 356.0 237.4 343.4 Q 240.9 338.0 237.4 332.6 Z",
+      "fillHex": "#9C443B",
+      "strokeHex": "#57201A",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 242.0,
+        "y": 338
+      },
+      "boundingBox": {
+        "x": 231.0,
+        "y": 320.0,
+        "width": 22,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "pulmo_dexter_right_organs_posterior",
+      "structureId": "pulmo_dexter",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 239.9 158.0 C 252.3 158.0 263.8 173.4 266.1 201.2 C 267.9 227.1 266.5 246.3 263.3 254.0 Q 248.1 242.5 234.3 252.1 C 238.5 241.5 241.7 230.0 238.9 219.4 C 233.0 211.8 224.7 207.0 224.7 193.5 C 224.7 171.4 231.6 158.0 239.9 158.0 Z",
+      "fillHex": "#D98F93",
+      "strokeHex": "#8A4B50",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 244,
+        "y": 206
+      },
+      "boundingBox": {
+        "x": 221.0,
+        "y": 158.0,
+        "width": 46,
+        "height": 96
+      },
+      "transform": null
+    },
+    {
+      "id": "pulmo_sinister_left_organs_posterior",
+      "structureId": "pulmo_sinister",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 160.0 159.0 C 173.2 172.2 176.7 202.2 174.5 228.6 C 173.2 242.7 171.0 249.2 166.6 248.3 Q 153.8 239.8 137.1 253.0 C 133.1 225.7 134.4 200.4 137.1 190.0 C 140.2 170.3 149.0 159.0 160.0 159.0 Z",
+      "fillHex": "#D98F93",
+      "strokeHex": "#8A4B50",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 156,
+        "y": 206
+      },
+      "boundingBox": {
+        "x": 134.0,
+        "y": 159.0,
+        "width": 44,
+        "height": 94
+      },
+      "transform": null
+    },
+    {
+      "id": "oesophagus_midline_organs_posterior",
+      "structureId": "oesophagus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 197.9 141.0 L 202.1 141.0 Q 206.0 141.0 206.0 144.9 L 206.0 223.1 Q 206.0 227.0 202.1 227.0 L 197.9 227.0 Q 194.0 227.0 194.0 223.1 L 194.0 144.9 Q 194.0 141.0 197.9 141.0 Z",
+      "fillHex": "#B8555F",
+      "strokeHex": "#6B222B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 184
+      },
+      "boundingBox": {
+        "x": 194.0,
+        "y": 141.0,
+        "width": 12,
+        "height": 86
+      },
+      "transform": null
+    },
+    {
+      "id": "pancreas_midline_organs_posterior",
+      "structureId": "pancreas",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 169.0 324.0 C 168.4 314.2 183.9 311.4 195.0 314.4 C 208.7 315.1 222.3 311.7 231.0 315.0 C 226.0 319.6 207.4 323.8 193.2 327.0 C 181.4 329.4 169.6 328.3 169.0 324.0 Z",
+      "fillHex": "#E0B86A",
+      "strokeHex": "#8A6B2C",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 320
+      },
+      "boundingBox": {
+        "x": 169.0,
+        "y": 311.0,
+        "width": 62,
+        "height": 18
+      },
+      "transform": null
+    },
+    {
+      "id": "rectum_midline_organs_posterior",
+      "structureId": "rectum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 197.2 426.0 L 202.8 426.0 Q 208.0 426.0 208.0 431.2 L 208.0 456.8 Q 208.0 462.0 202.8 462.0 L 197.2 462.0 Q 192.0 462.0 192.0 456.8 L 192.0 431.2 Q 192.0 426.0 197.2 426.0 Z",
+      "fillHex": "#B86F5E",
+      "strokeHex": "#69372B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 200,
+        "y": 444
+      },
+      "boundingBox": {
+        "x": 192.0,
+        "y": 426.0,
+        "width": 16,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "splen_left_organs_posterior",
+      "structureId": "splen",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 140.0 287.5 Q 142.0 274.0 153.5 280.8 Q 165.0 287.5 166.5 301.0 Q 168.0 314.5 161.0 324.2 Q 154.0 334.0 143.5 327.2 Q 133.0 320.5 135.5 310.8 Q 138.0 301.0 140.0 287.5 Z",
+      "fillHex": "#7A3554",
+      "strokeHex": "#451A2D",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 150.0,
+        "y": 305.2
+      },
+      "boundingBox": {
+        "x": 133.0,
+        "y": 274,
+        "width": 35.0,
+        "height": 60
+      },
+      "transform": null
+    },
+    {
+      "id": "ureter_left_organs_posterior",
+      "structureId": "ureter",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 166.0 354.0 Q 171.0 399.0 177.5 421.5 L 184.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#877140",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 171.0,
+        "y": 399.0
+      },
+      "boundingBox": {
+        "x": 160.0,
+        "y": 348.0,
+        "width": 30.0,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ureter_right_organs_posterior",
+      "structureId": "ureter",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 234.0 354.0 Q 229.0 399.0 222.5 421.5 L 216.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#877140",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 229.0,
+        "y": 399.0
+      },
+      "boundingBox": {
+        "x": 210.0,
+        "y": 348.0,
+        "width": 30.0,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "glandula_suprarenalis_left_organs_posterior",
+      "structureId": "glandula_suprarenalis",
+      "side": "left",
+      "kind": "filled_region",
+      "svgPath": "M 166.9 310.2 Q 160.8 299.7 152.6 310.0 Q 160.0 307.0 166.9 310.2 Z",
+      "fillHex": "#E3B652",
+      "strokeHex": "#8C6921",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 160.0,
+        "y": 306
+      },
+      "boundingBox": {
+        "x": 152.0,
+        "y": 300.5,
+        "width": 16,
+        "height": 11
+      },
+      "transform": null
+    },
+    {
+      "id": "glandula_suprarenalis_right_organs_posterior",
+      "structureId": "glandula_suprarenalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 233.1 310.2 Q 239.2 299.7 247.4 310.0 Q 240.0 307.0 233.1 310.2 Z",
+      "fillHex": "#E3B652",
+      "strokeHex": "#8C6921",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "external",
+      "labelAnchor": {
+        "x": 240.0,
+        "y": 306
+      },
+      "boundingBox": {
+        "x": 232.0,
+        "y": 300.5,
+        "width": 16,
+        "height": 11
+      },
+      "transform": null
+    }
+  ]
+}

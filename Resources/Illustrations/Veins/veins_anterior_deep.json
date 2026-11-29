@@ -1,0 +1,1005 @@
+{
+  "id": "veins_anterior_deep",
+  "titleCs": "Žilní soustava – zepředu (hluboká)",
+  "moduleId": "veins",
+  "perspective": "anterior",
+  "availableLayers": [
+    "deep"
+  ],
+  "defaultLayer": "deep",
+  "regionId": "whole_body",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 840
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_body_veins_anterior_deep",
+      "svgPath": "M 200 24 C 228 24 242 54 236 92 C 232 110 222 122 218 132 L 222 154 C 256 160 288 176 298 214 C 304 238 302 276 308 324 L 320 442 C 324 476 318 506 300 508 C 288 508 282 486 284 456 L 274 342 L 266 254 C 258 292 254 328 256 356 C 268 402 272 454 264 516 C 260 554 256 588 252 618 C 258 666 256 716 248 764 L 260 806 L 224 812 L 216 764 C 214 714 214 666 216 618 C 212 564 210 510 206 462 L 194 462 C 190 510 188 564 184 618 C 186 666 186 714 184 764 L 176 812 L 140 806 L 152 764 C 144 716 142 666 148 618 C 144 588 140 554 136 516 C 128 454 132 402 144 356 C 146 328 142 292 134 254 L 126 342 L 116 456 C 118 486 112 508 100 508 C 82 506 76 476 80 442 L 92 324 C 98 276 96 238 102 214 C 112 176 144 160 178 154 L 182 132 C 178 122 168 110 164 92 C 158 54 172 24 200 24 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.13
+    }
+  ],
+  "elements": [
+    {
+      "id": "v_cava_superior_right_veins_anterior_deep",
+      "structureId": "v_cava_superior",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 188.0 174.0 Q 188.0 194.0 189.0 204.0 L 190.0 214.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 4.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 188,
+        "y": 194
+      },
+      "boundingBox": {
+        "x": 182.0,
+        "y": 168.0,
+        "width": 14.0,
+        "height": 52.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_cava_inferior_right_veins_anterior_deep",
+      "structureId": "v_cava_inferior",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 192.0 386.0 Q 192.0 316.0 192.0 279.0 L 192.0 242.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 4.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 192,
+        "y": 316
+      },
+      "boundingBox": {
+        "x": 186.0,
+        "y": 236.0,
+        "width": 12.0,
+        "height": 156.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_brachiocephalica_right_veins_anterior_deep",
+      "structureId": "v_brachiocephalica",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 176.0 162.0 Q 178.8 166.2 179.7 168.3 Q 180.6 170.4 184.3 172.2 L 188.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 180.6,
+        "y": 170.4
+      },
+      "boundingBox": {
+        "x": 170.0,
+        "y": 156.0,
+        "width": 24.0,
+        "height": 24.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_brachiocephalica_left_veins_anterior_deep",
+      "structureId": "v_brachiocephalica",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 224.0 162.0 Q 221.2 166.2 220.3 168.3 Q 219.4 170.4 215.7 172.2 L 212.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 219.4,
+        "y": 170.4
+      },
+      "boundingBox": {
+        "x": 206.0,
+        "y": 156.0,
+        "width": 24.0,
+        "height": 24.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_pulmonales_right_veins_anterior_deep",
+      "structureId": "vv_pulmonales",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 188.0 214.0 Q 167.8 215.4 168.7 216.1 Q 169.6 216.8 161.8 217.4 L 154.0 218.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 169.6,
+        "y": 216.8
+      },
+      "boundingBox": {
+        "x": 148.0,
+        "y": 208.0,
+        "width": 46.0,
+        "height": 16.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_pulmonales_left_veins_anterior_deep",
+      "structureId": "vv_pulmonales",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 212.0 214.0 Q 232.2 215.4 231.3 216.1 Q 230.4 216.8 238.2 217.4 L 246.0 218.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 230.4,
+        "y": 216.8
+      },
+      "boundingBox": {
+        "x": 206.0,
+        "y": 208.0,
+        "width": 46.0,
+        "height": 16.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_thoracica_interna_right_veins_anterior_deep",
+      "structureId": "v_thoracica_interna",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 184.0 264.0 Q 186.2 232.5 185.3 216.8 Q 184.4 201.0 183.2 187.5 L 182.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 184.4,
+        "y": 201.0
+      },
+      "boundingBox": {
+        "x": 176.0,
+        "y": 168.0,
+        "width": 16.2,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_thoracica_interna_left_veins_anterior_deep",
+      "structureId": "v_thoracica_interna",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 216.0 264.0 Q 213.8 232.5 214.7 216.8 Q 215.6 201.0 216.8 187.5 L 218.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 215.6,
+        "y": 201.0
+      },
+      "boundingBox": {
+        "x": 207.8,
+        "y": 168.0,
+        "width": 16.2,
+        "height": 102.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_jugularis_interna_right_veins_anterior_deep",
+      "structureId": "v_jugularis_interna",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 184.0 96.0 Q 179.8 119.1 180.7 130.6 Q 181.6 142.2 181.8 152.1 L 182.0 162.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 181.6,
+        "y": 142.2
+      },
+      "boundingBox": {
+        "x": 173.8,
+        "y": 90.0,
+        "width": 16.2,
+        "height": 78.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_jugularis_interna_left_veins_anterior_deep",
+      "structureId": "v_jugularis_interna",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 216.0 96.0 Q 220.2 119.1 219.3 130.6 Q 218.4 142.2 218.2 152.1 L 218.0 162.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 218.4,
+        "y": 142.2
+      },
+      "boundingBox": {
+        "x": 210.0,
+        "y": 90.0,
+        "width": 16.2,
+        "height": 78.0
+      },
+      "transform": null
+    },
+    {
+      "id": "sinus_sagittalis_superior_midline_veins_anterior_deep",
+      "structureId": "sinus_sagittalis_superior",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 200.0 48.0 Q 200.0 62.0 200.0 69.0 L 200.0 76.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 200,
+        "y": 62
+      },
+      "boundingBox": {
+        "x": 194.0,
+        "y": 42.0,
+        "width": 12.0,
+        "height": 40.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_subclavia_right_veins_anterior_deep",
+      "structureId": "v_subclavia",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 176.0 166.0 Q 154.0 174.0 146.0 181.0 L 138.0 188.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 154,
+        "y": 174
+      },
+      "boundingBox": {
+        "x": 132.0,
+        "y": 160.0,
+        "width": 50.0,
+        "height": 34.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_subclavia_left_veins_anterior_deep",
+      "structureId": "v_subclavia",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 224.0 166.0 Q 246.0 174.0 254.0 181.0 L 262.0 188.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 246.0,
+        "y": 174
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 160.0,
+        "width": 50.0,
+        "height": 34.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_axillaris_right_veins_anterior_deep",
+      "structureId": "v_axillaris",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 138.0 188.0 Q 129.8 202.0 130.7 209.0 Q 131.6 216.0 129.8 222.0 L 128.0 228.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 131.6,
+        "y": 216.0
+      },
+      "boundingBox": {
+        "x": 122.0,
+        "y": 182.0,
+        "width": 22.0,
+        "height": 52.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_axillaris_left_veins_anterior_deep",
+      "structureId": "v_axillaris",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 262.0 188.0 Q 270.2 202.0 269.3 209.0 Q 268.4 216.0 270.2 222.0 L 272.0 228.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 268.4,
+        "y": 216.0
+      },
+      "boundingBox": {
+        "x": 256.0,
+        "y": 182.0,
+        "width": 22.0,
+        "height": 52.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_brachiales_right_veins_anterior_deep",
+      "structureId": "vv_brachiales",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 128.0 228.0 Q 118.8 265.8 119.7 284.7 Q 120.6 303.6 118.3 319.8 L 116.0 336.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 120.6,
+        "y": 303.6
+      },
+      "boundingBox": {
+        "x": 110.0,
+        "y": 222.0,
+        "width": 24.0,
+        "height": 120.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_brachiales_left_veins_anterior_deep",
+      "structureId": "vv_brachiales",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 272.0 228.0 Q 281.2 265.8 280.3 284.7 Q 279.4 303.6 281.7 319.8 L 284.0 336.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 279.4,
+        "y": 303.6
+      },
+      "boundingBox": {
+        "x": 266.0,
+        "y": 222.0,
+        "width": 24.0,
+        "height": 120.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_radiales_right_veins_anterior_deep",
+      "structureId": "vv_radiales",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 114.0 336.0 Q 103.8 378.0 104.7 399.0 Q 105.6 420.0 102.8 438.0 L 100.0 456.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 105.6,
+        "y": 420.0
+      },
+      "boundingBox": {
+        "x": 94.0,
+        "y": 330.0,
+        "width": 26.0,
+        "height": 132.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_radiales_left_veins_anterior_deep",
+      "structureId": "vv_radiales",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 286.0 336.0 Q 296.2 378.0 295.3 399.0 Q 294.4 420.0 297.2 438.0 L 300.0 456.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 294.4,
+        "y": 420.0
+      },
+      "boundingBox": {
+        "x": 280.0,
+        "y": 330.0,
+        "width": 26.0,
+        "height": 132.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_ulnares_right_veins_anterior_deep",
+      "structureId": "vv_ulnares",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 118.0 336.0 Q 111.8 378.0 112.7 399.0 Q 113.6 420.0 112.8 438.0 L 112.0 456.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 113.6,
+        "y": 420.0
+      },
+      "boundingBox": {
+        "x": 105.8,
+        "y": 330.0,
+        "width": 18.2,
+        "height": 132.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_ulnares_left_veins_anterior_deep",
+      "structureId": "vv_ulnares",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 282.0 336.0 Q 288.2 378.0 287.3 399.0 Q 286.4 420.0 287.2 438.0 L 288.0 456.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 286.4,
+        "y": 420.0
+      },
+      "boundingBox": {
+        "x": 276.0,
+        "y": 330.0,
+        "width": 18.2,
+        "height": 132.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_portae_hepatis_midline_veins_anterior_deep",
+      "structureId": "v_portae_hepatis",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 204.0 322.0 Q 190.0 308.0 182.0 301.0 L 174.0 294.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 190,
+        "y": 308
+      },
+      "boundingBox": {
+        "x": 168.0,
+        "y": 288.0,
+        "width": 42.0,
+        "height": 40.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_hepaticae_midline_veins_anterior_deep",
+      "structureId": "vv_hepaticae",
+      "side": "midline",
+      "kind": "vessel_stroke",
+      "svgPath": "M 162.0 286.0 Q 176.0 280.0 184.0 278.0 L 192.0 276.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 176,
+        "y": 280
+      },
+      "boundingBox": {
+        "x": 156.0,
+        "y": 270.0,
+        "width": 42.0,
+        "height": 22.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_renalis_right_veins_anterior_deep",
+      "structureId": "v_renalis",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 192.0 328.0 Q 171.8 328.7 172.7 329.0 Q 173.6 329.4 165.8 329.7 L 158.0 330.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 173.6,
+        "y": 329.4
+      },
+      "boundingBox": {
+        "x": 152.0,
+        "y": 322.0,
+        "width": 46.0,
+        "height": 14.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_renalis_left_veins_anterior_deep",
+      "structureId": "v_renalis",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 208.0 328.0 Q 228.2 328.7 227.3 329.0 Q 226.4 329.4 234.2 329.7 L 242.0 330.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 226.4,
+        "y": 329.4
+      },
+      "boundingBox": {
+        "x": 202.0,
+        "y": 322.0,
+        "width": 46.0,
+        "height": 14.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_gonadalis_right_veins_anterior_deep",
+      "structureId": "v_gonadalis",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 188.0 336.0 Q 176.8 370.3 177.7 387.5 Q 178.6 404.6 175.3 419.3 L 172.0 434.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 40,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 178.6,
+        "y": 404.6
+      },
+      "boundingBox": {
+        "x": 166.0,
+        "y": 330.0,
+        "width": 28.0,
+        "height": 110.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_gonadalis_left_veins_anterior_deep",
+      "structureId": "v_gonadalis",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 212.0 336.0 Q 223.2 370.3 222.3 387.5 Q 221.4 404.6 224.7 419.3 L 228.0 434.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 40,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 221.4,
+        "y": 404.6
+      },
+      "boundingBox": {
+        "x": 206.0,
+        "y": 330.0,
+        "width": 28.0,
+        "height": 110.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_iliaca_communis_right_veins_anterior_deep",
+      "structureId": "v_iliaca_communis",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 192.0 386.0 Q 180.8 395.8 181.7 400.7 Q 182.6 405.6 179.3 409.8 L 176.0 414.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 42,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 182.6,
+        "y": 405.6
+      },
+      "boundingBox": {
+        "x": 170.0,
+        "y": 380.0,
+        "width": 28.0,
+        "height": 40.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_iliaca_communis_left_veins_anterior_deep",
+      "structureId": "v_iliaca_communis",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 208.0 386.0 Q 219.2 395.8 218.3 400.7 Q 217.4 405.6 220.7 409.8 L 224.0 414.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 42,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 217.4,
+        "y": 405.6
+      },
+      "boundingBox": {
+        "x": 202.0,
+        "y": 380.0,
+        "width": 28.0,
+        "height": 40.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_iliaca_externa_right_veins_anterior_deep",
+      "structureId": "v_iliaca_externa",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 176.0 414.0 Q 166.8 424.5 167.7 429.8 Q 168.6 435.0 166.3 439.5 L 164.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 44,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 168.6,
+        "y": 435.0
+      },
+      "boundingBox": {
+        "x": 158.0,
+        "y": 408.0,
+        "width": 24.0,
+        "height": 42.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_iliaca_externa_left_veins_anterior_deep",
+      "structureId": "v_iliaca_externa",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 224.0 414.0 Q 233.2 424.5 232.3 429.8 Q 231.4 435.0 233.7 439.5 L 236.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 44,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 231.4,
+        "y": 435.0
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 408.0,
+        "width": 24.0,
+        "height": 42.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_iliaca_interna_right_veins_anterior_deep",
+      "structureId": "v_iliaca_interna",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 176.0 414.0 Q 176.8 425.9 177.7 431.9 Q 178.6 437.8 181.3 442.9 L 184.0 448.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 46,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 178.6,
+        "y": 437.8
+      },
+      "boundingBox": {
+        "x": 170.0,
+        "y": 408.0,
+        "width": 20.0,
+        "height": 46.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_iliaca_interna_left_veins_anterior_deep",
+      "structureId": "v_iliaca_interna",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 224.0 414.0 Q 223.2 425.9 222.3 431.9 Q 221.4 437.8 218.7 442.9 L 216.0 448.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 46,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 221.4,
+        "y": 437.8
+      },
+      "boundingBox": {
+        "x": 210.0,
+        "y": 408.0,
+        "width": 20.0,
+        "height": 46.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_femoralis_right_veins_anterior_deep",
+      "structureId": "v_femoralis",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 164.0 444.0 Q 162.8 493.0 163.7 517.5 Q 164.6 542.0 166.3 563.0 L 168.0 584.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 48,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 164.6,
+        "y": 542.0
+      },
+      "boundingBox": {
+        "x": 156.8,
+        "y": 438.0,
+        "width": 17.2,
+        "height": 152.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_femoralis_left_veins_anterior_deep",
+      "structureId": "v_femoralis",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 236.0 444.0 Q 237.2 493.0 236.3 517.5 Q 235.4 542.0 233.7 563.0 L 232.0 584.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 48,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 235.4,
+        "y": 542.0
+      },
+      "boundingBox": {
+        "x": 226.0,
+        "y": 438.0,
+        "width": 17.2,
+        "height": 152.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_profunda_femoris_right_veins_anterior_deep",
+      "structureId": "v_profunda_femoris",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 164.0 468.0 Q 154.8 498.1 155.7 513.2 Q 156.6 528.2 154.3 541.1 L 152.0 554.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 50,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 156.6,
+        "y": 528.2
+      },
+      "boundingBox": {
+        "x": 146.0,
+        "y": 462.0,
+        "width": 24.0,
+        "height": 98.0
+      },
+      "transform": null
+    },
+    {
+      "id": "v_profunda_femoris_left_veins_anterior_deep",
+      "structureId": "v_profunda_femoris",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 236.0 468.0 Q 245.2 498.1 244.3 513.2 Q 243.4 528.2 245.7 541.1 L 248.0 554.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 50,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 243.4,
+        "y": 528.2
+      },
+      "boundingBox": {
+        "x": 230.0,
+        "y": 462.0,
+        "width": 24.0,
+        "height": 98.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_tibiales_anteriores_right_veins_anterior_deep",
+      "structureId": "vv_tibiales_anteriores",
+      "side": "right",
+      "kind": "vessel_stroke",
+      "svgPath": "M 166.0 622.0 Q 162.8 673.1 163.7 698.7 Q 164.6 724.2 165.3 746.1 L 166.0 768.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 52,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 164.6,
+        "y": 724.2
+      },
+      "boundingBox": {
+        "x": 156.8,
+        "y": 616.0,
+        "width": 15.2,
+        "height": 158.0
+      },
+      "transform": null
+    },
+    {
+      "id": "vv_tibiales_anteriores_left_veins_anterior_deep",
+      "structureId": "vv_tibiales_anteriores",
+      "side": "left",
+      "kind": "vessel_stroke",
+      "svgPath": "M 234.0 622.0 Q 237.2 673.1 236.3 698.7 Q 235.4 724.2 234.7 746.1 L 234.0 768.0",
+      "fillHex": null,
+      "strokeHex": "#184A80",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 52,
+      "layer": "deep",
+      "labelAnchor": {
+        "x": 235.4,
+        "y": 724.2
+      },
+      "boundingBox": {
+        "x": 228.0,
+        "y": 616.0,
+        "width": 15.2,
+        "height": 158.0
+      },
+      "transform": null
+    }
+  ]
+}

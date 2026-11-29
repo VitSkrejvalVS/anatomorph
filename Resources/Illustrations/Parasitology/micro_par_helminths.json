@@ -1,0 +1,214 @@
+{
+  "id": "micro_par_helminths",
+  "titleCs": "Anatomie helmintů (tasemnice, hlístice, motolice)",
+  "moduleId": "parasitology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "microbial",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 450
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_par_helminths",
+      "svgPath": "M 149.2 18.0 L 290.8 18.0 Q 422.4 18.0 422.4 149.6 L 422.4 300.4 Q 422.4 432.0 290.8 432.0 L 149.2 432.0 Q 17.6 432.0 17.6 300.4 L 17.6 149.6 Q 17.6 18.0 149.2 18.0 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "par_enterobius_midline_micro_par_helminths",
+      "structureId": "par_enterobius",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 273.7 132.9 Q 256.0 138.0 273.7 127.4 Q 291.4 116.8 312.0 128.9 Q 332.7 141.0 353.4 132.5 Q 374.0 124.0 353.4 136.9 Q 332.7 149.8 312.0 138.8 Q 291.4 127.8 273.7 132.9 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 130
+      },
+      "boundingBox": {
+        "x": 256.0,
+        "y": 108.0,
+        "width": 118,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "par_schistosoma_midline_micro_par_helminths",
+      "structureId": "par_schistosoma",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 261.0 290.0 C 261.0 264.6 285.2 244.0 315.0 244.0 C 344.8 244.0 369.0 264.6 369.0 290.0 C 369.0 315.4 344.8 336.0 315.0 336.0 C 285.2 336.0 261.0 315.4 261.0 290.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 290
+      },
+      "boundingBox": {
+        "x": 261.0,
+        "y": 244.0,
+        "width": 108,
+        "height": 92
+      },
+      "transform": null
+    },
+    {
+      "id": "par_scolex_midline_micro_par_helminths",
+      "structureId": "par_scolex",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 84.0 96.0 C 84.0 78.9 99.2 65.0 118.0 65.0 C 136.8 65.0 152.0 78.9 152.0 96.0 C 152.0 113.1 136.8 127.0 118.0 127.0 C 99.2 127.0 84.0 113.1 84.0 96.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 118,
+        "y": 96
+      },
+      "boundingBox": {
+        "x": 84.0,
+        "y": 65.0,
+        "width": 68,
+        "height": 62
+      },
+      "transform": null
+    },
+    {
+      "id": "par_suckers_midline_micro_par_helminths",
+      "structureId": "par_suckers",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 92.2 100.0 C 92.2 93.4 97.6 88.0 104.2 88.0 C 110.9 88.0 116.2 93.4 116.2 100.0 C 116.2 106.6 110.9 112.0 104.2 112.0 C 97.6 112.0 92.2 106.6 92.2 100.0 Z M 119.8 100.0 C 119.8 93.4 125.1 88.0 131.8 88.0 C 138.4 88.0 143.8 93.4 143.8 100.0 C 143.8 106.6 138.4 112.0 131.8 112.0 C 125.1 112.0 119.8 106.6 119.8 100.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 118,
+        "y": 100
+      },
+      "boundingBox": {
+        "x": 93.0,
+        "y": 89.0,
+        "width": 50,
+        "height": 22
+      },
+      "transform": null
+    },
+    {
+      "id": "par_rostellum_midline_micro_par_helminths",
+      "structureId": "par_rostellum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 97.0 56.0 C 97.0 49.4 106.4 44.0 118.0 44.0 C 129.6 44.0 139.0 49.4 139.0 56.0 C 139.0 62.6 129.6 68.0 118.0 68.0 C 106.4 68.0 97.0 62.6 97.0 56.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 118,
+        "y": 56
+      },
+      "boundingBox": {
+        "x": 97.0,
+        "y": 44.0,
+        "width": 42,
+        "height": 24
+      },
+      "transform": null
+    },
+    {
+      "id": "par_proglottid_midline_micro_par_helminths",
+      "structureId": "par_proglottid",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 106.3 171.0 L 129.7 171.0 Q 141.4 171.0 141.4 182.7 L 141.4 195.3 Q 141.4 207.0 129.7 207.0 L 106.3 207.0 Q 94.6 207.0 94.6 195.3 L 94.6 182.7 Q 94.6 171.0 106.3 171.0 Z M 102.0 215.0 L 134.0 215.0 Q 145.7 215.0 145.7 226.7 L 145.7 239.3 Q 145.7 251.0 134.0 251.0 L 102.0 251.0 Q 90.3 251.0 90.3 239.3 L 90.3 226.7 Q 90.3 215.0 102.0 215.0 Z M 97.7 259.0 L 138.3 259.0 Q 150.0 259.0 150.0 270.7 L 150.0 283.3 Q 150.0 295.0 138.3 295.0 L 97.7 295.0 Q 86.0 295.0 86.0 283.3 L 86.0 270.7 Q 86.0 259.0 97.7 259.0 Z M 93.3 303.0 L 142.7 303.0 Q 154.4 303.0 154.4 314.7 L 154.4 327.3 Q 154.4 339.0 142.7 339.0 L 93.3 339.0 Q 81.6 339.0 81.6 327.3 L 81.6 314.7 Q 81.6 303.0 93.3 303.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 118,
+        "y": 255
+      },
+      "boundingBox": {
+        "x": 82.0,
+        "y": 165.0,
+        "width": 72,
+        "height": 180
+      },
+      "transform": null
+    },
+    {
+      "id": "par_helminth_egg_midline_micro_par_helminths",
+      "structureId": "par_helminth_egg",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 286.0 395.0 C 286.0 384.5 299.0 376.0 315.0 376.0 C 331.0 376.0 344.0 384.5 344.0 395.0 C 344.0 405.5 331.0 414.0 315.0 414.0 C 299.0 414.0 286.0 405.5 286.0 395.0 Z",
+      "fillHex": "#E39624",
+      "strokeHex": "#875109",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 315,
+        "y": 395
+      },
+      "boundingBox": {
+        "x": 286.0,
+        "y": 376.0,
+        "width": 58,
+        "height": 38
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

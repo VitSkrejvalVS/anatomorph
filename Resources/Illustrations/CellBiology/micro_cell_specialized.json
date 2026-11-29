@@ -1,0 +1,214 @@
+{
+  "id": "micro_cell_specialized",
+  "titleCs": "Specializované lidské buňky",
+  "moduleId": "cell_biology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "cellular",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 460
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_cell_specialized",
+      "svgPath": "M 149.2 18.4 L 290.8 18.4 Q 422.4 18.4 422.4 150.0 L 422.4 310.0 Q 422.4 441.6 290.8 441.6 L 149.2 441.6 Q 17.6 441.6 17.6 310.0 L 17.6 150.0 Q 17.6 18.4 149.2 18.4 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "cell_neuron_midline_micro_cell_specialized",
+      "structureId": "cell_neuron",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 71.0 98.0 Q 79.0 82.0 90.0 92.0 Q 101.0 102.0 112.0 91.0 Q 123.0 80.0 121.0 96.0 Q 119.0 112.0 143.0 116.0 Q 167.0 120.0 167.0 125.0 Q 167.0 130.0 142.0 131.0 Q 117.0 132.0 120.0 145.0 Q 123.0 158.0 111.0 147.0 Q 99.0 136.0 86.0 145.0 Q 73.0 154.0 81.0 139.0 Q 89.0 124.0 76.0 119.0 Q 63.0 114.0 71.0 98.0 Z",
+      "fillHex": "#D99B26",
+      "strokeHex": "#7A520B",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 105,
+        "y": 118
+      },
+      "boundingBox": {
+        "x": 41.0,
+        "y": 59.0,
+        "width": 128,
+        "height": 118
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_cardiomyocyte_midline_micro_cell_specialized",
+      "structureId": "cell_cardiomyocyte",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 212.0 119.1 Q 212.0 103.0 257.6 101.9 Q 303.2 100.8 330.6 90.0 Q 358.0 79.3 358.0 93.3 Q 358.0 107.2 336.8 112.6 Q 315.7 118.0 336.8 123.4 Q 358.0 128.8 358.0 142.7 Q 358.0 156.7 328.8 146.4 Q 299.6 136.1 255.8 135.6 Q 212.0 135.2 212.0 119.1 Z",
+      "fillHex": "#C4525E",
+      "strokeHex": "#6E1F29",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 308.3,
+        "y": 118.3
+      },
+      "boundingBox": {
+        "x": 212.0,
+        "y": 79.3,
+        "width": 146.0,
+        "height": 77.4
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_erythrocyte_midline_micro_cell_specialized",
+      "structureId": "cell_erythrocyte",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 57.0 255.0 C 57.0 234.0 74.0 217.0 95.0 217.0 C 116.0 217.0 133.0 234.0 133.0 255.0 C 133.0 276.0 116.0 293.0 95.0 293.0 C 74.0 293.0 57.0 276.0 57.0 255.0 Z M 79.0 255.0 C 79.0 246.2 86.2 239.0 95.0 239.0 C 103.8 239.0 111.0 246.2 111.0 255.0 C 111.0 263.8 103.8 271.0 95.0 271.0 C 86.2 271.0 79.0 263.8 79.0 255.0 Z",
+      "fillHex": "#CC3B43",
+      "strokeHex": "#781B21",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 95,
+        "y": 255
+      },
+      "boundingBox": {
+        "x": 57.0,
+        "y": 217.0,
+        "width": 76,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_leukocyte_midline_micro_cell_specialized",
+      "structureId": "cell_leukocyte",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 177.0 255.0 C 177.0 234.0 194.0 217.0 215.0 217.0 C 236.0 217.0 253.0 234.0 253.0 255.0 C 253.0 276.0 236.0 293.0 215.0 293.0 C 194.0 293.0 177.0 276.0 177.0 255.0 Z",
+      "fillHex": "#2DA89C",
+      "strokeHex": "#135952",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 215,
+        "y": 255
+      },
+      "boundingBox": {
+        "x": 177.0,
+        "y": 217.0,
+        "width": 76,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_hepatocyte_midline_micro_cell_specialized",
+      "structureId": "cell_hepatocyte",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 376.5 238.1 Q 387.0 255.0 376.5 271.9 Q 366.0 288.8 345.0 288.8 Q 324.0 288.8 313.5 271.9 Q 303.0 255.0 313.5 238.1 Q 324.0 221.2 345.0 221.2 Q 366.0 221.2 376.5 238.1 Z",
+      "fillHex": "#A35443",
+      "strokeHex": "#59261B",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 345.0,
+        "y": 255.0
+      },
+      "boundingBox": {
+        "x": 303.0,
+        "y": 221.2,
+        "width": 84.0,
+        "height": 67.5
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_adipocyte_midline_micro_cell_specialized",
+      "structureId": "cell_adipocyte",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 89.0 385.0 C 89.0 361.3 109.6 342.0 135.0 342.0 C 160.4 342.0 181.0 361.3 181.0 385.0 C 181.0 408.7 160.4 428.0 135.0 428.0 C 109.6 428.0 89.0 408.7 89.0 385.0 Z M 97.9 385.0 C 97.9 367.9 112.7 354.0 131.0 354.0 C 149.3 354.0 164.1 367.9 164.1 385.0 C 164.1 402.1 149.3 416.0 131.0 416.0 C 112.7 416.0 97.9 402.1 97.9 385.0 Z",
+      "fillHex": "#E8C65A",
+      "strokeHex": "#8F741D",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 135,
+        "y": 385
+      },
+      "boundingBox": {
+        "x": 89.0,
+        "y": 342.0,
+        "width": 92,
+        "height": 86
+      },
+      "transform": null
+    },
+    {
+      "id": "cell_epithelial_midline_micro_cell_specialized",
+      "structureId": "cell_epithelial",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 255.2 342.0 L 266.4 342.0 Q 276.8 342.0 276.8 352.4 L 276.8 417.6 Q 276.8 428.0 266.4 428.0 L 255.2 428.0 Q 244.8 428.0 244.8 417.6 L 244.8 352.4 Q 244.8 342.0 255.2 342.0 Z M 289.4 342.0 L 300.6 342.0 Q 311.0 342.0 311.0 352.4 L 311.0 417.6 Q 311.0 428.0 300.6 428.0 L 289.4 428.0 Q 279.0 428.0 279.0 417.6 L 279.0 352.4 Q 279.0 342.0 289.4 342.0 Z M 323.6 342.0 L 334.8 342.0 Q 345.2 342.0 345.2 352.4 L 345.2 417.6 Q 345.2 428.0 334.8 428.0 L 323.6 428.0 Q 313.2 428.0 313.2 417.6 L 313.2 352.4 Q 313.2 342.0 323.6 342.0 Z",
+      "fillHex": "#2DA89C",
+      "strokeHex": "#135952",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 295,
+        "y": 385
+      },
+      "boundingBox": {
+        "x": 238.0,
+        "y": 342.0,
+        "width": 114,
+        "height": 86
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

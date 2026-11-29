@@ -1,0 +1,239 @@
+{
+  "id": "micro_imm_antibody",
+  "titleCs": "Struktura protilátky a třídy imunoglobulinů",
+  "moduleId": "immunology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "molecular",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 450
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_imm_antibody",
+      "svgPath": "M 149.2 18.0 L 290.8 18.0 Q 422.4 18.0 422.4 149.6 L 422.4 300.4 Q 422.4 432.0 290.8 432.0 L 149.2 432.0 Q 17.6 432.0 17.6 300.4 L 17.6 149.6 Q 17.6 18.0 149.2 18.0 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "imm_antibody_midline_micro_imm_antibody",
+      "structureId": "imm_antibody",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 198.0 331.0 L 242.0 331.0 L 242.0 240.0 L 308.0 154.6 L 280.0 121.0 L 220.0 208.0 L 160.0 121.0 L 132.0 154.6 L 198.0 240.0 Z",
+      "fillHex": "#2563EB",
+      "strokeHex": "#133B94",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 226
+      },
+      "boundingBox": {
+        "x": 132.0,
+        "y": 121.0,
+        "width": 176,
+        "height": 210
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_antigen_midline_micro_imm_antibody",
+      "structureId": "imm_antigen",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 110.0 75.0 L 133.9 75.0 Q 145.0 75.0 145.0 86.0 L 145.0 98.0 Q 145.0 109.0 133.9 109.0 L 110.0 109.0 Q 99.0 109.0 99.0 98.0 L 99.0 86.0 Q 99.0 75.0 110.0 75.0 Z",
+      "fillHex": "#DC2626",
+      "strokeHex": "#7F1D1D",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 122,
+        "y": 92
+      },
+      "boundingBox": {
+        "x": 99.0,
+        "y": 75.0,
+        "width": 46,
+        "height": 34
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_epitope_midline_micro_imm_antibody",
+      "structureId": "imm_epitope",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 130.0 114.0 C 130.0 108.5 135.4 104.0 142.0 104.0 C 148.6 104.0 154.0 108.5 154.0 114.0 C 154.0 119.5 148.6 124.0 142.0 124.0 C 135.4 124.0 130.0 119.5 130.0 114.0 Z",
+      "fillHex": "#F59E0B",
+      "strokeHex": "#92400E",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 142,
+        "y": 114
+      },
+      "boundingBox": {
+        "x": 130,
+        "y": 104,
+        "width": 24,
+        "height": 20
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_fab_fragment_midline_micro_imm_antibody",
+      "structureId": "imm_fab_fragment",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 150.1 116.0 L 173.9 116.0 Q 196.0 116.0 196.0 138.1 L 196.0 165.9 Q 196.0 188.0 173.9 188.0 L 150.1 188.0 Q 128.0 188.0 128.0 165.9 L 128.0 138.1 Q 128.0 116.0 150.1 116.0 Z",
+      "fillHex": "#3B82F6",
+      "strokeHex": "#184699",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 162,
+        "y": 152
+      },
+      "boundingBox": {
+        "x": 128.0,
+        "y": 116.0,
+        "width": 68,
+        "height": 72
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_fc_fragment_midline_micro_imm_antibody",
+      "structureId": "imm_fc_fragment",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 212.3 248.0 L 227.7 248.0 Q 242.0 248.0 242.0 262.3 L 242.0 325.7 Q 242.0 340.0 227.7 340.0 L 212.3 340.0 Q 198.0 340.0 198.0 325.7 L 198.0 262.3 Q 198.0 248.0 212.3 248.0 Z",
+      "fillHex": "#1D4ED8",
+      "strokeHex": "#0F2C7A",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220,
+        "y": 294
+      },
+      "boundingBox": {
+        "x": 198.0,
+        "y": 248.0,
+        "width": 44,
+        "height": 92
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_igg_midline_micro_imm_antibody",
+      "structureId": "imm_igg",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 80.7 371.0 L 95.3 371.0 Q 109.0 371.0 109.0 384.6 L 109.0 399.4 Q 109.0 413.0 95.3 413.0 L 80.7 413.0 Q 67.0 413.0 67.0 399.4 L 67.0 384.6 Q 67.0 371.0 80.7 371.0 Z",
+      "fillHex": "#3B82F6",
+      "strokeHex": "#1A4BA0",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 88,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 67.0,
+        "y": 371.0,
+        "width": 42,
+        "height": 42
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_iga_midline_micro_imm_antibody",
+      "structureId": "imm_iga",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 176.0 392.0 C 176.0 383.2 184.1 376.0 194.0 376.0 C 203.9 376.0 212.0 383.2 212.0 392.0 C 212.0 400.8 203.9 408.0 194.0 408.0 C 184.1 408.0 176.0 400.8 176.0 392.0 Z M 216.0 392.0 C 216.0 383.2 224.1 376.0 234.0 376.0 C 243.9 376.0 252.0 383.2 252.0 392.0 C 252.0 400.8 243.9 408.0 234.0 408.0 C 224.1 408.0 216.0 400.8 216.0 392.0 Z",
+      "fillHex": "#3B82F6",
+      "strokeHex": "#1A4BA0",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 214,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 173.0,
+        "y": 372.0,
+        "width": 82,
+        "height": 40
+      },
+      "transform": null
+    },
+    {
+      "id": "imm_igm_midline_micro_imm_antibody",
+      "structureId": "imm_igm",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 360.0 392.0 C 360.0 385.4 365.4 380.0 372.0 380.0 C 378.6 380.0 384.0 385.4 384.0 392.0 C 384.0 398.6 378.6 404.0 372.0 404.0 C 365.4 404.0 360.0 398.6 360.0 392.0 Z M 346.2 411.0 C 346.2 404.4 351.6 399.0 358.2 399.0 C 364.8 399.0 370.2 404.4 370.2 411.0 C 370.2 417.6 364.8 423.0 358.2 423.0 C 351.6 423.0 346.2 417.6 346.2 411.0 Z M 323.8 403.8 C 323.8 397.1 329.2 391.8 335.8 391.8 C 342.4 391.8 347.8 397.1 347.8 403.8 C 347.8 410.4 342.4 415.8 335.8 415.8 C 329.2 415.8 323.8 410.4 323.8 403.8 Z M 323.8 380.2 C 323.8 373.6 329.2 368.2 335.8 368.2 C 342.4 368.2 347.8 373.6 347.8 380.2 C 347.8 386.9 342.4 392.2 335.8 392.2 C 329.2 392.2 323.8 386.9 323.8 380.2 Z M 346.2 373.0 C 346.2 366.4 351.6 361.0 358.2 361.0 C 364.8 361.0 370.2 366.4 370.2 373.0 C 370.2 379.6 364.8 385.0 358.2 385.0 C 351.6 385.0 346.2 379.6 346.2 373.0 Z",
+      "fillHex": "#3B82F6",
+      "strokeHex": "#1A4BA0",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 352,
+        "y": 392
+      },
+      "boundingBox": {
+        "x": 318.0,
+        "y": 358.0,
+        "width": 68,
+        "height": 68
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

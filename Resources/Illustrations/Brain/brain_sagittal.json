@@ -1,0 +1,505 @@
+{
+  "id": "brain_sagittal",
+  "titleCs": "Mozek – sagittální řez",
+  "moduleId": "brain",
+  "perspective": "sagittal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 440
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_brain_sagittal",
+      "svgPath": "M 46 226 C 42 126 112 58 214 58 C 304 58 358 118 356 208 C 356 254 334 288 308 302 C 312 340 280 374 238 368 C 214 364 198 346 190 326 L 182 376 L 154 374 L 158 312 C 104 306 50 282 46 226 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "lobus_frontalis_right_brain_sagittal",
+      "structureId": "lobus_frontalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 83.4 214.0 Q 72.6 199.2 73.8 177.4 Q 75.1 155.6 93.7 138.5 Q 112.2 121.4 141.0 120.8 Q 169.8 120.2 182.6 132.6 Q 195.4 145.0 188.4 176.8 Q 181.4 208.7 161.5 220.5 Q 141.7 232.3 118.0 230.5 Q 94.3 228.7 83.4 214.0 Z",
+      "fillHex": "#C89AC9",
+      "strokeHex": "#6B4170",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 130.3,
+        "y": 176.4
+      },
+      "boundingBox": {
+        "x": 72.6,
+        "y": 120.2,
+        "width": 122.9,
+        "height": 112.1
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_parietalis_right_brain_sagittal",
+      "structureId": "lobus_parietalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 209.8 131.9 Q 212.7 110.3 231.4 105.7 Q 250.2 101.1 270.8 107.1 Q 291.4 113.0 296.2 134.7 Q 301.0 156.3 286.6 174.2 Q 272.2 192.2 246.8 190.3 Q 221.4 188.5 214.2 171.0 Q 207.0 153.5 209.8 131.9 Z",
+      "fillHex": "#A5B5D9",
+      "strokeHex": "#485A82",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 250.8,
+        "y": 145.0
+      },
+      "boundingBox": {
+        "x": 207.0,
+        "y": 101.1,
+        "width": 94.1,
+        "height": 91.1
+      },
+      "transform": null
+    },
+    {
+      "id": "cerebellum_midline_brain_sagittal",
+      "structureId": "cerebellum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 262.3 329.7 Q 262.3 315.7 276.0 308.1 Q 289.7 300.6 305.9 304.2 Q 322.1 307.8 326.0 318.5 Q 330.0 329.1 324.2 340.6 Q 318.5 352.1 303.0 353.8 Q 287.5 355.4 274.9 349.6 Q 262.3 343.7 262.3 329.7 Z",
+      "fillHex": "#C28F7C",
+      "strokeHex": "#6B4537",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 296.1,
+        "y": 329.2
+      },
+      "boundingBox": {
+        "x": 262.3,
+        "y": 300.6,
+        "width": 67.7,
+        "height": 54.9
+      },
+      "transform": null
+    },
+    {
+      "id": "mesencephalon_midline_brain_sagittal",
+      "structureId": "mesencephalon",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 190.0 286.0 C 190.0 272.7 201.6 262.0 216.0 262.0 C 230.4 262.0 242.0 272.7 242.0 286.0 C 242.0 299.3 230.4 310.0 216.0 310.0 C 201.6 310.0 190.0 299.3 190.0 286.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 216,
+        "y": 286
+      },
+      "boundingBox": {
+        "x": 190,
+        "y": 262,
+        "width": 52,
+        "height": 48
+      },
+      "transform": null
+    },
+    {
+      "id": "hypothalamus_midline_brain_sagittal",
+      "structureId": "hypothalamus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 162.0 272.0 C 162.0 262.1 171.8 254.0 184.0 254.0 C 196.2 254.0 206.0 262.1 206.0 272.0 C 206.0 281.9 196.2 290.0 184.0 290.0 C 171.8 290.0 162.0 281.9 162.0 272.0 Z",
+      "fillHex": "#D1879A",
+      "strokeHex": "#783B4B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 184,
+        "y": 272
+      },
+      "boundingBox": {
+        "x": 162,
+        "y": 254,
+        "width": 44,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "lobus_occipitalis_right_brain_sagittal",
+      "structureId": "lobus_occipitalis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 296.3 188.2 Q 300.2 172.7 317.7 174.4 Q 335.2 176.2 345.8 192.9 Q 356.3 209.7 354.7 227.3 Q 353.0 245.0 339.2 250.6 Q 325.3 256.1 309.5 246.2 Q 293.6 236.4 293.0 220.0 Q 292.3 203.7 296.3 188.2 Z",
+      "fillHex": "#D9AE94",
+      "strokeHex": "#80553B",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 322.3,
+        "y": 214.2
+      },
+      "boundingBox": {
+        "x": 292.3,
+        "y": 172.7,
+        "width": 64.0,
+        "height": 83.4
+      },
+      "transform": null
+    },
+    {
+      "id": "gyrus_cinguli_right_brain_sagittal",
+      "structureId": "gyrus_cinguli",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 140.0 196.9 C 136.2 166.0 269.3 166.0 268.0 195.3 C 265.4 200.7 246.2 201.0 243.7 194.6 C 238.6 180.4 166.9 180.4 160.5 195.3 C 157.9 200.7 142.6 200.7 140.0 196.9 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 204,
+        "y": 182.8
+      },
+      "boundingBox": {
+        "x": 140.0,
+        "y": 170.0,
+        "width": 128,
+        "height": 48.0
+      },
+      "transform": null
+    },
+    {
+      "id": "pons_midline_brain_sagittal",
+      "structureId": "pons",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 178.0 326.0 C 178.0 307.2 192.3 292.0 210.0 292.0 C 227.7 292.0 242.0 307.2 242.0 326.0 C 242.0 344.8 227.7 360.0 210.0 360.0 C 192.3 360.0 178.0 344.8 178.0 326.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 210,
+        "y": 326
+      },
+      "boundingBox": {
+        "x": 178,
+        "y": 292,
+        "width": 64,
+        "height": 68
+      },
+      "transform": null
+    },
+    {
+      "id": "medulla_oblongata_midline_brain_sagittal",
+      "structureId": "medulla_oblongata",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 219.8 358.0 L 228.2 358.0 Q 236.0 358.0 236.0 365.8 L 236.0 406.2 Q 236.0 414.0 228.2 414.0 L 219.8 414.0 Q 212.0 414.0 212.0 406.2 L 212.0 365.8 Q 212.0 358.0 219.8 358.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 224,
+        "y": 386
+      },
+      "boundingBox": {
+        "x": 212.0,
+        "y": 358.0,
+        "width": 24,
+        "height": 56
+      },
+      "transform": null
+    },
+    {
+      "id": "corpus_callosum_midline_brain_sagittal",
+      "structureId": "corpus_callosum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 145.0 225.6 C 141.5 192.8 264.2 192.8 263.0 223.9 C 260.6 229.6 242.9 230.0 240.6 223.2 C 235.9 208.1 169.8 208.1 163.9 223.9 C 161.5 229.6 147.4 229.6 145.0 225.6 Z",
+      "fillHex": "#EFE6D6",
+      "strokeHex": "#8F8470",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 204,
+        "y": 210.6
+      },
+      "boundingBox": {
+        "x": 145.0,
+        "y": 197.0,
+        "width": 118,
+        "height": 51.0
+      },
+      "transform": null
+    },
+    {
+      "id": "thalamus_right_brain_sagittal",
+      "structureId": "thalamus",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 180.0 246.0 C 180.0 233.8 196.1 224.0 216.0 224.0 C 235.9 224.0 252.0 233.8 252.0 246.0 C 252.0 258.2 235.9 268.0 216.0 268.0 C 196.1 268.0 180.0 258.2 180.0 246.0 Z",
+      "fillHex": "#B599CF",
+      "strokeHex": "#5A3F73",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 216,
+        "y": 246
+      },
+      "boundingBox": {
+        "x": 180,
+        "y": 224,
+        "width": 72,
+        "height": 44
+      },
+      "transform": null
+    },
+    {
+      "id": "hypophysis_midline_brain_sagittal",
+      "structureId": "hypophysis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 160.0 306.0 C 160.0 298.3 166.3 292.0 174.0 292.0 C 181.7 292.0 188.0 298.3 188.0 306.0 C 188.0 313.7 181.7 320.0 174.0 320.0 C 166.3 320.0 160.0 313.7 160.0 306.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 174,
+        "y": 306
+      },
+      "boundingBox": {
+        "x": 160,
+        "y": 292,
+        "width": 28,
+        "height": 28
+      },
+      "transform": null
+    },
+    {
+      "id": "glandula_pinealis_midline_brain_sagittal",
+      "structureId": "glandula_pinealis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 241.0 254.0 C 241.0 249.0 245.9 245.0 252.0 245.0 C 258.1 245.0 263.0 249.0 263.0 254.0 C 263.0 259.0 258.1 263.0 252.0 263.0 C 245.9 263.0 241.0 259.0 241.0 254.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 34,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 252,
+        "y": 254
+      },
+      "boundingBox": {
+        "x": 241,
+        "y": 245,
+        "width": 22,
+        "height": 18
+      },
+      "transform": null
+    },
+    {
+      "id": "fornix_midline_brain_sagittal",
+      "structureId": "fornix",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 246.0 226.0 Q 206.0 218.0 194.0 233.0 Q 182.0 248.0 185.0 262.0 L 188.0 276.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 36,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 182,
+        "y": 248
+      },
+      "boundingBox": {
+        "x": 176.0,
+        "y": 212.0,
+        "width": 76.0,
+        "height": 70.0
+      },
+      "transform": null
+    },
+    {
+      "id": "ventriculus_quartus_midline_brain_sagittal",
+      "structureId": "ventriculus_quartus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 234.0 321.0 L 250.0 336.0 L 234.0 351.0 Z",
+      "fillHex": "#7DB9E3",
+      "strokeHex": "#34698F",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 38,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 242,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 234.0,
+        "y": 321.0,
+        "width": 16,
+        "height": 30
+      },
+      "transform": null
+    },
+    {
+      "id": "aqueductus_mesencephali_midline_brain_sagittal",
+      "structureId": "aqueductus_mesencephali",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 232.0 266.0 Q 236.0 294.0 239.0 307.0 L 242.0 320.0",
+      "fillHex": null,
+      "strokeHex": "#664075",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 40,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 236,
+        "y": 294
+      },
+      "boundingBox": {
+        "x": 226.0,
+        "y": 260.0,
+        "width": 22.0,
+        "height": 66.0
+      },
+      "transform": null
+    },
+    {
+      "id": "chiasma_opticum_midline_brain_sagittal",
+      "structureId": "chiasma_opticum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 150.0 286.0 C 150.0 281.6 155.4 278.0 162.0 278.0 C 168.6 278.0 174.0 281.6 174.0 286.0 C 174.0 290.4 168.6 294.0 162.0 294.0 C 155.4 294.0 150.0 290.4 150.0 286.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 42,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 162,
+        "y": 286
+      },
+      "boundingBox": {
+        "x": 150,
+        "y": 278,
+        "width": 24,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "corpus_mammillare_right_brain_sagittal",
+      "structureId": "corpus_mammillare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 186.0 284.0 C 186.0 279.6 189.6 276.0 194.0 276.0 C 198.4 276.0 202.0 279.6 202.0 284.0 C 202.0 288.4 198.4 292.0 194.0 292.0 C 189.6 292.0 186.0 288.4 186.0 284.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 44,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 194,
+        "y": 284
+      },
+      "boundingBox": {
+        "x": 186,
+        "y": 276,
+        "width": 16,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "septum_pellucidum_midline_brain_sagittal",
+      "structureId": "septum_pellucidum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 172.0 224.0 C 172.0 216.3 182.7 210.0 196.0 210.0 C 209.3 210.0 220.0 216.3 220.0 224.0 C 220.0 231.7 209.3 238.0 196.0 238.0 C 182.7 238.0 172.0 231.7 172.0 224.0 Z",
+      "fillHex": "#C8A0C4",
+      "strokeHex": "#664075",
+      "strokeWidth": 1.45,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 46,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 196,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 172,
+        "y": 210,
+        "width": 48,
+        "height": 28
+      },
+      "transform": null
+    }
+  ]
+}

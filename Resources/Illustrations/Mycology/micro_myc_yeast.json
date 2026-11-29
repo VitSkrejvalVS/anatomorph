@@ -1,0 +1,139 @@
+{
+  "id": "micro_myc_yeast",
+  "titleCs": "Kvasinka – stavba, pučení a pseudohýfa",
+  "moduleId": "mycology",
+  "perspective": "cross_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "microbial",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_myc_yeast",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "myc_cell_wall_midline_micro_myc_yeast",
+      "structureId": "myc_cell_wall",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 67.0 225.0 C 67.0 151.0 119.8 91.0 185.0 91.0 C 250.2 91.0 303.0 151.0 303.0 225.0 C 303.0 299.0 250.2 359.0 185.0 359.0 C 119.8 359.0 67.0 299.0 67.0 225.0 Z M 77.0 225.0 C 77.0 156.5 125.4 101.0 185.0 101.0 C 244.6 101.0 293.0 156.5 293.0 225.0 C 293.0 293.5 244.6 349.0 185.0 349.0 C 125.4 349.0 77.0 293.5 77.0 225.0 Z",
+      "fillHex": "#B8743B",
+      "strokeHex": "#693B14",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "even_odd",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 298,
+        "y": 225
+      },
+      "boundingBox": {
+        "x": 67,
+        "y": 91,
+        "width": 236,
+        "height": 268
+      },
+      "transform": null
+    },
+    {
+      "id": "myc_budding_yeast_midline_micro_myc_yeast",
+      "structureId": "myc_budding_yeast",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 288.0 134.0 C 288.0 122.4 298.7 113.0 312.0 113.0 C 325.3 113.0 336.0 122.4 336.0 134.0 C 336.0 145.6 325.3 155.0 312.0 155.0 C 298.7 155.0 288.0 145.6 288.0 134.0 Z",
+      "fillHex": "#B8743B",
+      "strokeHex": "#693B14",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 312,
+        "y": 134
+      },
+      "boundingBox": {
+        "x": 288,
+        "y": 108.8,
+        "width": 48,
+        "height": 50.4
+      },
+      "transform": null
+    },
+    {
+      "id": "myc_pseudohypha_midline_micro_myc_yeast",
+      "structureId": "myc_pseudohypha",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 255.9 312.0 C 255.9 302.3 266.5 294.4 279.5 294.4 C 292.6 294.4 303.1 302.3 303.1 312.0 C 303.1 321.7 292.6 329.6 279.5 329.6 C 266.5 329.6 255.9 321.7 255.9 312.0 Z M 298.4 312.0 C 298.4 302.3 309.0 294.4 322.0 294.4 C 335.0 294.4 345.6 302.3 345.6 312.0 C 345.6 321.7 335.0 329.6 322.0 329.6 C 309.0 329.6 298.4 321.7 298.4 312.0 Z M 340.9 312.0 C 340.9 302.3 351.4 294.4 364.5 294.4 C 377.5 294.4 388.1 302.3 388.1 312.0 C 388.1 321.7 377.5 329.6 364.5 329.6 C 351.4 329.6 340.9 321.7 340.9 312.0 Z",
+      "fillHex": "#B8743B",
+      "strokeHex": "#693B14",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 322,
+        "y": 312
+      },
+      "boundingBox": {
+        "x": 253.6,
+        "y": 291.0,
+        "width": 136.9,
+        "height": 42
+      },
+      "transform": null
+    },
+    {
+      "id": "myc_nucleus_midline_micro_myc_yeast",
+      "structureId": "myc_nucleus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 130.0 218.0 C 130.0 194.8 149.7 176.0 174.0 176.0 C 198.3 176.0 218.0 194.8 218.0 218.0 C 218.0 241.2 198.3 260.0 174.0 260.0 C 149.7 260.0 130.0 241.2 130.0 218.0 Z",
+      "fillHex": "#B8743B",
+      "strokeHex": "#693B14",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 174,
+        "y": 218
+      },
+      "boundingBox": {
+        "x": 130,
+        "y": 176,
+        "width": 88,
+        "height": 84
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

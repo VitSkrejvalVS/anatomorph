@@ -1,0 +1,56 @@
+{
+  "sourceLanguage" : "cs",
+  "strings" : {
+    "Anatomorf" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Anatomorf" } }
+      }
+    },
+    "Přehled" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Přehled" } }
+      }
+    },
+    "Atlas" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Atlas" } }
+      }
+    },
+    "Statistiky" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Statistiky" } }
+      }
+    },
+    "Nastavení" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Nastavení" } }
+      }
+    },
+    "Anatomické soustavy" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Anatomické soustavy" } }
+      }
+    },
+    "Spustit kvíz" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Spustit kvíz" } }
+      }
+    },
+    "Režim studia" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Režim studia" } }
+      }
+    },
+    "Výsledky kvízu" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Výsledky kvízu" } }
+      }
+    },
+    "Zobrazit správnou odpověď" : {
+      "localizations" : {
+        "cs" : { "stringUnit" : { "state" : "translated", "value" : "Zobrazit správnou odpověď" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" data-plate-id="arteries_coronary">
+  <title>Věnčité tepny srdce</title>
+  <g id="context" opacity="0.18">
+    <path id="ctx_heart_arteries_coronary" d="M 186 142 C 254 106 318 182 296 276 C 274 358 228 406 206 416 C 144 384 96 306 106 218 C 114 148 158 124 186 142 Z" fill="#B83846" stroke="#6E1D27" stroke-width="1.8" />
+  </g>
+  <g id="structures">
+    <path id="a_coronaria_sinistra_left_arteries_coronary" data-structure-id="a_coronaria_sinistra" data-side="left" data-layer="superficial" d="M 212.0 188.0 Q 228.0 198.0 235.0 205.0 L 242.0 212.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="a_coronaria_dextra_right_arteries_coronary" data-structure-id="a_coronaria_dextra" data-side="right" data-layer="superficial" d="M 184.0 192.0 Q 144.0 224.0 134.0 250.0 Q 124.0 276.0 131.0 306.0 L 138.0 336.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="aorta_ascendens_midline_arteries_coronary" data-structure-id="aorta_ascendens" data-side="midline" data-layer="superficial" d="M 196.0 174.0 Q 192.0 134.0 194.0 116.0 L 196.0 98.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="arcus_aortae_midline_arteries_coronary" data-structure-id="arcus_aortae" data-side="midline" data-layer="superficial" d="M 196.0 98.0 Q 208.0 68.0 225.0 71.0 Q 242.0 74.0 244.0 94.0 L 246.0 114.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="truncus_pulmonalis_midline_arteries_coronary" data-structure-id="truncus_pulmonalis" data-side="midline" data-layer="superficial" d="M 212.0 186.0 Q 220.0 140.0 227.0 124.0 L 234.0 108.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="ramus_interventricularis_anterior_left_arteries_coronary" data-structure-id="ramus_interventricularis_anterior" data-side="left" data-layer="superficial" d="M 242.0 212.0 Q 234.0 274.0 229.0 305.0 Q 224.0 336.0 221.0 364.0 L 218.0 392.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="ramus_circumflexus_left_arteries_coronary" data-structure-id="ramus_circumflexus" data-side="left" data-layer="superficial" d="M 242.0 212.0 Q 274.0 224.0 284.0 240.0 Q 294.0 256.0 291.0 275.0 L 288.0 294.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="ramus_marginalis_dexter_right_arteries_coronary" data-structure-id="ramus_marginalis_dexter" data-side="right" data-layer="superficial" d="M 130.0 298.0 Q 156.0 336.0 171.0 352.0 L 186.0 368.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="ramus_interventricularis_posterior_midline_arteries_coronary" data-structure-id="ramus_interventricularis_posterior" data-side="midline" data-layer="superficial" d="M 144.0 344.0 Q 168.0 376.0 182.0 390.0 L 196.0 404.0" fill="none" fill-rule="nonzero" stroke="#B52028" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

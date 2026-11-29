@@ -1,0 +1,630 @@
+{
+  "id": "nerves_cranial",
+  "titleCs": "Hlavové nervy (I–XII)",
+  "moduleId": "nerves",
+  "perspective": "inferior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "head_neck",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 500
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_brain_nerves_cranial",
+      "svgPath": "M 200.0 46.8 C 309.2 21.6 368.0 135.0 368.0 240.0 C 368.0 370.2 304.2 458.4 200.0 429.0 C 95.8 458.4 32.0 370.2 32.0 240.0 C 32.0 135.0 90.8 21.6 200.0 46.8 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.5,
+      "opacity": 0.12
+    }
+  ],
+  "elements": [
+    {
+      "id": "n_olfactorius_right_nerves_cranial",
+      "structureId": "n_olfactorius",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 182.0 118.0 Q 179.8 137.6 180.7 147.4 Q 181.6 157.2 182.8 165.6 L 184.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 181.6,
+        "y": 157.2
+      },
+      "boundingBox": {
+        "x": 173.8,
+        "y": 112.0,
+        "width": 16.2,
+        "height": 68.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_olfactorius_left_nerves_cranial",
+      "structureId": "n_olfactorius",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 218.0 118.0 Q 220.2 137.6 219.3 147.4 Q 218.4 157.2 217.2 165.6 L 216.0 174.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 218.4,
+        "y": 157.2
+      },
+      "boundingBox": {
+        "x": 210.0,
+        "y": 112.0,
+        "width": 16.2,
+        "height": 68.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_opticus_right_nerves_cranial",
+      "structureId": "n_opticus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 146.0 178.0 Q 161.8 194.1 162.7 202.1 Q 163.6 210.2 173.8 217.1 L 184.0 224.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 163.6,
+        "y": 210.2
+      },
+      "boundingBox": {
+        "x": 140.0,
+        "y": 172.0,
+        "width": 50.0,
+        "height": 58.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_opticus_left_nerves_cranial",
+      "structureId": "n_opticus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 254.0 178.0 Q 238.2 194.1 237.3 202.1 Q 236.4 210.2 226.2 217.1 L 216.0 224.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 236.4,
+        "y": 210.2
+      },
+      "boundingBox": {
+        "x": 210.0,
+        "y": 172.0,
+        "width": 50.0,
+        "height": 58.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_oculomotorius_right_nerves_cranial",
+      "structureId": "n_oculomotorius",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 182.0 256.0 Q 168.2 244.1 167.3 238.1 Q 166.4 232.2 157.2 227.1 L 148.0 222.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 166.4,
+        "y": 232.2
+      },
+      "boundingBox": {
+        "x": 142.0,
+        "y": 216.0,
+        "width": 46.0,
+        "height": 46.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_oculomotorius_left_nerves_cranial",
+      "structureId": "n_oculomotorius",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 218.0 256.0 Q 231.8 244.1 232.7 238.1 Q 233.6 232.2 242.8 227.1 L 252.0 222.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 233.6,
+        "y": 232.2
+      },
+      "boundingBox": {
+        "x": 212.0,
+        "y": 216.0,
+        "width": 46.0,
+        "height": 46.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_trochlearis_right_nerves_cranial",
+      "structureId": "n_trochlearis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 172.0 274.0 Q 156.2 264.9 155.3 260.4 Q 154.4 255.8 144.2 251.9 L 134.0 248.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 154.4,
+        "y": 255.8
+      },
+      "boundingBox": {
+        "x": 128.0,
+        "y": 242.0,
+        "width": 50.0,
+        "height": 38.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_trochlearis_left_nerves_cranial",
+      "structureId": "n_trochlearis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 228.0 274.0 Q 243.8 264.9 244.7 260.4 Q 245.6 255.8 255.8 251.9 L 266.0 248.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 245.6,
+        "y": 255.8
+      },
+      "boundingBox": {
+        "x": 222.0,
+        "y": 242.0,
+        "width": 50.0,
+        "height": 38.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_trigeminus_right_nerves_cranial",
+      "structureId": "n_trigeminus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 162.0 304.0 Q 138.0 292.0 114.0 280.0 M 162.0 304.0 Q 135.0 304.0 108.0 304.0 M 162.0 304.0 Q 138.0 316.0 114.0 328.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 138.0,
+        "y": 304
+      },
+      "boundingBox": {
+        "x": 104.0,
+        "y": 276,
+        "width": 62,
+        "height": 56
+      },
+      "transform": null
+    },
+    {
+      "id": "n_trigeminus_left_nerves_cranial",
+      "structureId": "n_trigeminus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 238.0 304.0 Q 262.0 292.0 286.0 280.0 M 238.0 304.0 Q 265.0 304.0 292.0 304.0 M 238.0 304.0 Q 262.0 316.0 286.0 328.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 262.0,
+        "y": 304
+      },
+      "boundingBox": {
+        "x": 234.0,
+        "y": 276,
+        "width": 62,
+        "height": 56
+      },
+      "transform": null
+    },
+    {
+      "id": "n_abducens_right_nerves_cranial",
+      "structureId": "n_abducens",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 184.0 336.0 Q 164.2 332.5 163.3 330.8 Q 162.4 329.0 150.2 327.5 L 138.0 326.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 162.4,
+        "y": 329.0
+      },
+      "boundingBox": {
+        "x": 132.0,
+        "y": 320.0,
+        "width": 58.0,
+        "height": 22.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_abducens_left_nerves_cranial",
+      "structureId": "n_abducens",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 216.0 336.0 Q 235.8 332.5 236.7 330.8 Q 237.6 329.0 249.8 327.5 L 262.0 326.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 237.6,
+        "y": 329.0
+      },
+      "boundingBox": {
+        "x": 210.0,
+        "y": 320.0,
+        "width": 58.0,
+        "height": 22.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_facialis_right_nerves_cranial",
+      "structureId": "n_facialis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 172.0 348.0 Q 143.2 346.6 142.3 345.9 Q 141.4 345.2 124.7 344.6 L 108.0 344.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 141.4,
+        "y": 345.2
+      },
+      "boundingBox": {
+        "x": 102.0,
+        "y": 338.0,
+        "width": 76.0,
+        "height": 16.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_facialis_left_nerves_cranial",
+      "structureId": "n_facialis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 228.0 348.0 Q 256.8 346.6 257.7 345.9 Q 258.6 345.2 275.3 344.6 L 292.0 344.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 258.6,
+        "y": 345.2
+      },
+      "boundingBox": {
+        "x": 222.0,
+        "y": 338.0,
+        "width": 76.0,
+        "height": 16.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_vestibulocochlearis_right_nerves_cranial",
+      "structureId": "n_vestibulocochlearis",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 162.0 362.0 Q 133.2 362.0 132.3 362.0 Q 131.4 362.0 114.7 362.0 L 98.0 362.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 131.4,
+        "y": 362.0
+      },
+      "boundingBox": {
+        "x": 92.0,
+        "y": 356.0,
+        "width": 76.0,
+        "height": 12.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_vestibulocochlearis_left_nerves_cranial",
+      "structureId": "n_vestibulocochlearis",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 238.0 362.0 Q 266.8 362.0 267.7 362.0 Q 268.6 362.0 285.3 362.0 L 302.0 362.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 268.6,
+        "y": 362.0
+      },
+      "boundingBox": {
+        "x": 232.0,
+        "y": 356.0,
+        "width": 76.0,
+        "height": 12.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_glossopharyngeus_right_nerves_cranial",
+      "structureId": "n_glossopharyngeus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 174.0 384.0 Q 137.8 386.1 138.7 387.1 Q 139.6 388.2 123.8 389.1 L 108.0 390.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 139.6,
+        "y": 388.2
+      },
+      "boundingBox": {
+        "x": 102.0,
+        "y": 378.0,
+        "width": 78.0,
+        "height": 18.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_glossopharyngeus_left_nerves_cranial",
+      "structureId": "n_glossopharyngeus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 226.0 384.0 Q 262.2 386.1 261.3 387.1 Q 260.4 388.2 276.2 389.1 L 292.0 390.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 260.4,
+        "y": 388.2
+      },
+      "boundingBox": {
+        "x": 220.0,
+        "y": 378.0,
+        "width": 78.0,
+        "height": 18.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_vagus_right_nerves_cranial",
+      "structureId": "n_vagus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 176.0 404.0 Q 136.8 411.0 137.7 414.5 Q 138.6 418.0 121.3 421.0 L 104.0 424.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 138.6,
+        "y": 418.0
+      },
+      "boundingBox": {
+        "x": 98.0,
+        "y": 398.0,
+        "width": 84.0,
+        "height": 32.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_vagus_left_nerves_cranial",
+      "structureId": "n_vagus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 224.0 404.0 Q 263.2 411.0 262.3 414.5 Q 261.4 418.0 278.7 421.0 L 296.0 424.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 261.4,
+        "y": 418.0
+      },
+      "boundingBox": {
+        "x": 218.0,
+        "y": 398.0,
+        "width": 84.0,
+        "height": 32.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_accessorius_right_nerves_cranial",
+      "structureId": "n_accessorius",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 178.0 426.0 Q 142.8 436.5 143.7 441.8 Q 144.6 447.0 129.3 451.5 L 114.0 456.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 144.6,
+        "y": 447.0
+      },
+      "boundingBox": {
+        "x": 108.0,
+        "y": 420.0,
+        "width": 76.0,
+        "height": 42.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_accessorius_left_nerves_cranial",
+      "structureId": "n_accessorius",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 222.0 426.0 Q 257.2 436.5 256.3 441.8 Q 255.4 447.0 270.7 451.5 L 286.0 456.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 255.4,
+        "y": 447.0
+      },
+      "boundingBox": {
+        "x": 216.0,
+        "y": 420.0,
+        "width": 76.0,
+        "height": 42.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_hypoglossus_right_nerves_cranial",
+      "structureId": "n_hypoglossus",
+      "side": "right",
+      "kind": "nerve_stroke",
+      "svgPath": "M 188.0 408.0 Q 166.8 420.6 167.7 426.9 Q 168.6 433.2 160.3 438.6 L 152.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 168.6,
+        "y": 433.2
+      },
+      "boundingBox": {
+        "x": 146.0,
+        "y": 402.0,
+        "width": 48.0,
+        "height": 48.0
+      },
+      "transform": null
+    },
+    {
+      "id": "n_hypoglossus_left_nerves_cranial",
+      "structureId": "n_hypoglossus",
+      "side": "left",
+      "kind": "nerve_stroke",
+      "svgPath": "M 212.0 408.0 Q 233.2 420.6 232.3 426.9 Q 231.4 433.2 239.7 438.6 L 248.0 444.0",
+      "fillHex": null,
+      "strokeHex": "#997200",
+      "strokeWidth": 2.8,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "superficial",
+      "labelAnchor": {
+        "x": 231.4,
+        "y": 433.2
+      },
+      "boundingBox": {
+        "x": 206.0,
+        "y": 402.0,
+        "width": 48.0,
+        "height": 48.0
+      },
+      "transform": null
+    }
+  ]
+}

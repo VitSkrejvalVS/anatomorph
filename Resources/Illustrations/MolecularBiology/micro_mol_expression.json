@@ -1,0 +1,239 @@
+{
+  "id": "micro_mol_expression",
+  "titleCs": "Transkripce a translace (ústřední dogma)",
+  "moduleId": "molecular_biology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "molecular",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_mol_expression",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "mol_rna_midline_micro_mol_expression",
+      "structureId": "mol_rna",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 110.0 148.0 Q 146.7 161.0 165.0 159.3 Q 183.3 157.5 201.7 149.6 Q 220.0 141.8 238.3 137.9 Q 256.7 134.1 275.0 139.1 Q 293.3 144.1 311.7 151.6 L 330.0 159.1",
+      "fillHex": null,
+      "strokeHex": "#7D2405",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220.0,
+        "y": 141.8
+      },
+      "boundingBox": {
+        "x": 104.0,
+        "y": 128.1,
+        "width": 232.0,
+        "height": 39.0
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_amino_acid_midline_micro_mol_expression",
+      "structureId": "mol_amino_acid",
+      "side": "midline",
+      "kind": "node_cluster",
+      "svgPath": "M 320.2 250.0 C 320.2 247.9 321.9 246.2 324.0 246.2 C 326.1 246.2 327.8 247.9 327.8 250.0 C 327.8 252.1 326.1 253.8 324.0 253.8 C 321.9 253.8 320.2 252.1 320.2 250.0 Z M 320.2 263.9 C 320.2 261.8 321.9 260.1 324.0 260.1 C 326.1 260.1 327.8 261.8 327.8 263.9 C 327.8 266.0 326.1 267.7 324.0 267.7 C 321.9 267.7 320.2 266.0 320.2 263.9 Z M 300.2 270.8 C 300.2 268.7 301.9 267.0 304.0 267.0 C 306.1 267.0 307.8 268.7 307.8 270.8 C 307.8 272.9 306.1 274.6 304.0 274.6 C 301.9 274.6 300.2 272.9 300.2 270.8 Z M 304.2 250.0 C 304.2 247.9 305.9 246.2 308.0 246.2 C 310.1 246.2 311.8 247.9 311.8 250.0 C 311.8 252.1 310.1 253.8 308.0 253.8 C 305.9 253.8 304.2 252.1 304.2 250.0 Z M 304.2 236.1 C 304.2 234.0 305.9 232.3 308.0 232.3 C 310.1 232.3 311.8 234.0 311.8 236.1 C 311.8 238.2 310.1 239.9 308.0 239.9 C 305.9 239.9 304.2 238.2 304.2 236.1 Z M 324.2 229.2 C 324.2 227.1 325.9 225.4 328.0 225.4 C 330.1 225.4 331.8 227.1 331.8 229.2 C 331.8 231.3 330.1 233.0 328.0 233.0 C 325.9 233.0 324.2 231.3 324.2 229.2 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 12,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 316,
+        "y": 250
+      },
+      "boundingBox": {
+        "x": 278,
+        "y": 212,
+        "width": 76,
+        "height": 76
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_peptide_bond_midline_micro_mol_expression",
+      "structureId": "mol_peptide_bond",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 270.0 250.0 Q 285.3 263.0 293.0 261.3 Q 300.7 259.5 308.3 251.6 Q 316.0 243.8 323.7 239.9 Q 331.3 236.1 339.0 241.1 Q 346.7 246.1 354.3 253.6 L 362.0 261.1",
+      "fillHex": null,
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 316.0,
+        "y": 243.8
+      },
+      "boundingBox": {
+        "x": 264.0,
+        "y": 230.1,
+        "width": 104.0,
+        "height": 39.0
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_protein_midline_micro_mol_expression",
+      "structureId": "mol_protein",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 321.9 318.0 L 366.1 318.0 Q 383.0 318.0 383.0 334.9 L 383.0 353.1 Q 383.0 370.0 366.1 370.0 L 321.9 370.0 Q 305.0 370.0 305.0 353.1 L 305.0 334.9 Q 305.0 318.0 321.9 318.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 344,
+        "y": 344
+      },
+      "boundingBox": {
+        "x": 305.0,
+        "y": 318.0,
+        "width": 78,
+        "height": 52
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_mrna_midline_micro_mol_expression",
+      "structureId": "mol_mrna",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 80.0 290.0 Q 126.7 303.0 150.0 301.3 Q 173.3 299.5 196.7 291.6 Q 220.0 283.8 243.3 279.9 Q 266.7 276.1 290.0 281.1 Q 313.3 286.1 336.7 293.6 L 360.0 301.1",
+      "fillHex": null,
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 220.0,
+        "y": 283.8
+      },
+      "boundingBox": {
+        "x": 74.0,
+        "y": 270.1,
+        "width": 292.0,
+        "height": 39.0
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_trna_midline_micro_mol_expression",
+      "structureId": "mol_trna",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 205.0 206.0 C 205.0 198.8 210.8 193.0 218.0 193.0 C 225.2 193.0 231.0 198.8 231.0 206.0 C 231.0 213.2 225.2 219.0 218.0 219.0 C 210.8 219.0 205.0 213.2 205.0 206.0 Z M 187.0 224.0 C 187.0 216.8 192.8 211.0 200.0 211.0 C 207.2 211.0 213.0 216.8 213.0 224.0 C 213.0 231.2 207.2 237.0 200.0 237.0 C 192.8 237.0 187.0 231.2 187.0 224.0 Z M 223.0 224.0 C 223.0 216.8 228.8 211.0 236.0 211.0 C 243.2 211.0 249.0 216.8 249.0 224.0 C 249.0 231.2 243.2 237.0 236.0 237.0 C 228.8 237.0 223.0 231.2 223.0 224.0 Z M 215.6 228.0 L 220.4 228.0 Q 225.0 228.0 225.0 232.6 L 225.0 247.4 Q 225.0 252.0 220.4 252.0 L 215.6 252.0 Q 211.0 252.0 211.0 247.4 L 211.0 232.6 Q 211.0 228.0 215.6 228.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 218,
+        "y": 224
+      },
+      "boundingBox": {
+        "x": 186,
+        "y": 192,
+        "width": 64,
+        "height": 66
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_rrna_midline_micro_mol_expression",
+      "structureId": "mol_rrna",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 163.7 266.0 C 163.7 249.9 188.0 236.8 218.0 236.8 C 248.0 236.8 272.3 249.9 272.3 266.0 C 272.3 282.1 248.0 295.2 218.0 295.2 C 188.0 295.2 163.7 282.1 163.7 266.0 Z M 175.5 302.0 C 175.5 289.7 194.5 279.6 218.0 279.6 C 241.5 279.6 260.5 289.7 260.5 302.0 C 260.5 314.3 241.5 324.4 218.0 324.4 C 194.5 324.4 175.5 314.3 175.5 302.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 218,
+        "y": 284
+      },
+      "boundingBox": {
+        "x": 159.0,
+        "y": 241.0,
+        "width": 118,
+        "height": 86
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_rna_polymerase_midline_micro_mol_expression",
+      "structureId": "mol_rna_polymerase",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 106.0 118.0 C 106.0 101.4 124.8 88.0 148.0 88.0 C 171.2 88.0 190.0 101.4 190.0 118.0 C 190.0 134.6 171.2 148.0 148.0 148.0 C 124.8 148.0 106.0 134.6 106.0 118.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 148,
+        "y": 118
+      },
+      "boundingBox": {
+        "x": 106,
+        "y": 88,
+        "width": 84,
+        "height": 60
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}

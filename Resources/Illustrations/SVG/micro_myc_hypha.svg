@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 430" data-plate-id="micro_myc_hypha">
+  <title>Hýfa, septum a mycelium</title>
+  <g id="context" opacity="0.18">
+    <path id="ctx_micro_micro_myc_hypha" d="M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z" fill="#94A3B8" stroke="#64748B" stroke-width="1.1" />
+  </g>
+  <g id="structures">
+    <path id="myc_hypha_midline_micro_myc_hypha" data-structure-id="myc_hypha" data-side="midline" data-layer="internal" d="M 73.7 189.0 L 366.4 189.0 Q 380.0 189.0 380.0 202.7 L 380.0 217.3 Q 380.0 231.0 366.4 231.0 L 73.7 231.0 Q 60.0 231.0 60.0 217.3 L 60.0 202.7 Q 60.0 189.0 73.7 189.0 Z M 255.8 97.0 L 268.2 97.0 Q 279.9 97.0 279.9 108.6 L 279.9 195.4 Q 279.9 207.0 268.2 207.0 L 255.8 207.0 Q 244.2 207.0 244.2 195.4 L 244.2 108.6 Q 244.2 97.0 255.8 97.0 Z" fill="#B8743B" fill-rule="nonzero" stroke="#693B14" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="myc_mycelium_midline_micro_myc_hypha" data-structure-id="myc_mycelium" data-side="midline" data-layer="internal" d="M 65.0 330.0 Q 173.5 306.0 227.8 325.2 Q 282.0 344.4 328.5 332.4 L 375.0 320.4 M 96.0 358.8 Q 220.0 330.0 274.2 346.8 L 328.5 363.6 M 189.0 296.4 Q 220.0 325.2 251.0 354.0" fill="none" fill-rule="nonzero" stroke="#693B14" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path id="myc_septum_midline_micro_myc_hypha" data-structure-id="myc_septum" data-side="midline" data-layer="internal" d="M 134.9 192.0 L 137.1 192.0 Q 139.0 192.0 139.0 193.9 L 139.0 226.1 Q 139.0 228.0 137.1 228.0 L 134.9 228.0 Q 133.0 228.0 133.0 226.1 L 133.0 193.9 Q 133.0 192.0 134.9 192.0 Z M 218.9 192.0 L 221.1 192.0 Q 223.0 192.0 223.0 193.9 L 223.0 226.1 Q 223.0 228.0 221.1 228.0 L 218.9 228.0 Q 217.0 228.0 217.0 226.1 L 217.0 193.9 Q 217.0 192.0 218.9 192.0 Z M 302.9 192.0 L 305.1 192.0 Q 307.0 192.0 307.0 193.9 L 307.0 226.1 Q 307.0 228.0 305.1 228.0 L 302.9 228.0 Q 301.0 228.0 301.0 226.1 L 301.0 193.9 Q 301.0 192.0 302.9 192.0 Z" fill="#B8743B" fill-rule="nonzero" stroke="#693B14" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

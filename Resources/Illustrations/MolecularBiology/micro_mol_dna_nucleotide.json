@@ -1,0 +1,339 @@
+{
+  "id": "micro_mol_dna_nucleotide",
+  "titleCs": "Dvoušroubovice DNA, nukleotid a ATP",
+  "moduleId": "molecular_biology",
+  "perspective": "diagram",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "molecular",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 430
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_micro_micro_mol_dna_nucleotide",
+      "svgPath": "M 146.2 17.2 L 293.8 17.2 Q 422.4 17.2 422.4 145.8 L 422.4 284.2 Q 422.4 412.8 293.8 412.8 L 146.2 412.8 Q 17.6 412.8 17.6 284.2 L 17.6 145.8 Q 17.6 17.2 146.2 17.2 Z",
+      "fillHex": "#94A3B8",
+      "strokeHex": "#64748B",
+      "strokeWidth": 1.1,
+      "opacity": 0.06
+    }
+  ],
+  "elements": [
+    {
+      "id": "mol_nucleotide_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_nucleotide",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 285.6 82.0 L 346.4 82.0 Q 388.0 82.0 388.0 123.6 L 388.0 168.4 Q 388.0 210.0 346.4 210.0 L 285.6 210.0 Q 244.0 210.0 244.0 168.4 L 244.0 123.6 Q 244.0 82.0 285.6 82.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 1,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 316,
+        "y": 146
+      },
+      "boundingBox": {
+        "x": 244.0,
+        "y": 82.0,
+        "width": 144,
+        "height": 128
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_dna_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_dna",
+      "side": "midline",
+      "kind": "nerve_stroke",
+      "svgPath": "M 112.0 55.0 Q 140.4 82.5 147.5 96.2 Q 154.6 110.0 151.2 123.8 Q 147.7 137.5 135.4 151.2 Q 123.1 165.0 108.0 178.8 Q 93.0 192.5 82.6 206.2 Q 72.3 220.0 71.8 233.8 Q 71.3 247.5 80.9 261.2 Q 90.5 275.0 105.5 288.8 Q 120.4 302.5 133.3 316.2 Q 146.1 330.0 150.5 343.8 Q 154.9 357.5 148.6 371.2 L 142.4 385.0 M 112.0 55.0 Q 83.6 82.5 76.5 96.2 Q 69.4 110.0 72.8 123.8 Q 76.3 137.5 88.6 151.2 Q 100.9 165.0 116.0 178.8 Q 131.0 192.5 141.4 206.2 Q 151.7 220.0 152.2 233.8 Q 152.7 247.5 143.1 261.2 Q 133.5 275.0 118.5 288.8 Q 103.6 302.5 90.7 316.2 Q 77.9 330.0 73.5 343.8 Q 69.1 357.5 75.4 371.2 L 81.6 385.0",
+      "fillHex": null,
+      "strokeHex": "#1B318F",
+      "strokeWidth": 3.2,
+      "hitWidth": 18.0,
+      "fillRule": "non_zero",
+      "zIndex": 10,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 112,
+        "y": 220
+      },
+      "boundingBox": {
+        "x": 63.0,
+        "y": 55.0,
+        "width": 98,
+        "height": 330
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_nucleoside_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_nucleoside",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 314.9 103.0 L 357.1 103.0 Q 385.0 103.0 385.0 130.9 L 385.0 161.1 Q 385.0 189.0 357.1 189.0 L 314.9 189.0 Q 287.0 189.0 287.0 161.1 L 287.0 130.9 Q 287.0 103.0 314.9 103.0 Z",
+      "fillHex": "#5B5CE6",
+      "strokeHex": "#2B2B8C",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 14,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 336,
+        "y": 146
+      },
+      "boundingBox": {
+        "x": 287.0,
+        "y": 103.0,
+        "width": 98,
+        "height": 86
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_adenine_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_adenine",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 78.2 112.0 L 105.8 112.0 Q 111.0 112.0 111.0 117.2 L 111.0 122.8 Q 111.0 128.0 105.8 128.0 L 78.2 128.0 Q 73.0 128.0 73.0 122.8 L 73.0 117.2 Q 73.0 112.0 78.2 112.0 Z",
+      "fillHex": "#10B981",
+      "strokeHex": "#065F46",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 16,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 92,
+        "y": 120
+      },
+      "boundingBox": {
+        "x": 73.0,
+        "y": 112.0,
+        "width": 38,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_thymine_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_thymine",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 118.2 112.0 L 145.8 112.0 Q 151.0 112.0 151.0 117.2 L 151.0 122.8 Q 151.0 128.0 145.8 128.0 L 118.2 128.0 Q 113.0 128.0 113.0 122.8 L 113.0 117.2 Q 113.0 112.0 118.2 112.0 Z",
+      "fillHex": "#EF4444",
+      "strokeHex": "#991B1B",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 18,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 132,
+        "y": 120
+      },
+      "boundingBox": {
+        "x": 113.0,
+        "y": 112.0,
+        "width": 38,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_guanine_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_guanine",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 78.2 192.0 L 105.8 192.0 Q 111.0 192.0 111.0 197.2 L 111.0 202.8 Q 111.0 208.0 105.8 208.0 L 78.2 208.0 Q 73.0 208.0 73.0 202.8 L 73.0 197.2 Q 73.0 192.0 78.2 192.0 Z",
+      "fillHex": "#3B82F6",
+      "strokeHex": "#1E40AF",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 20,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 92,
+        "y": 200
+      },
+      "boundingBox": {
+        "x": 73.0,
+        "y": 192.0,
+        "width": 38,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_cytosine_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_cytosine",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 118.2 192.0 L 145.8 192.0 Q 151.0 192.0 151.0 197.2 L 151.0 202.8 Q 151.0 208.0 145.8 208.0 L 118.2 208.0 Q 113.0 208.0 113.0 202.8 L 113.0 197.2 Q 113.0 192.0 118.2 192.0 Z",
+      "fillHex": "#F59E0B",
+      "strokeHex": "#92400E",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 22,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 132,
+        "y": 200
+      },
+      "boundingBox": {
+        "x": 113.0,
+        "y": 192.0,
+        "width": 38,
+        "height": 16
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_uracil_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_uracil",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 348.1 132.0 L 375.9 132.0 Q 385.0 132.0 385.0 141.1 L 385.0 150.9 Q 385.0 160.0 375.9 160.0 L 348.1 160.0 Q 339.0 160.0 339.0 150.9 L 339.0 141.1 Q 339.0 132.0 348.1 132.0 Z",
+      "fillHex": "#EC4899",
+      "strokeHex": "#9D174D",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 24,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 362,
+        "y": 146
+      },
+      "boundingBox": {
+        "x": 339.0,
+        "y": 132.0,
+        "width": 46,
+        "height": 28
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_phosphate_group_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_phosphate_group",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 250.0 134.0 C 250.0 124.1 258.1 116.0 268.0 116.0 C 277.9 116.0 286.0 124.1 286.0 134.0 C 286.0 143.9 277.9 152.0 268.0 152.0 C 258.1 152.0 250.0 143.9 250.0 134.0 Z",
+      "fillHex": "#F59E0B",
+      "strokeHex": "#92400E",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 26,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 268,
+        "y": 134
+      },
+      "boundingBox": {
+        "x": 250,
+        "y": 116,
+        "width": 36,
+        "height": 36
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_ribose_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_ribose",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 296.0 300.0 L 330.2 324.9 L 317.2 365.1 L 274.8 365.1 L 261.8 324.9 Z",
+      "fillHex": "#EC4899",
+      "strokeHex": "#831843",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 28,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 296,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 260,
+        "y": 300,
+        "width": 72,
+        "height": 72
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_deoxyribose_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_deoxyribose",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 318.0 120.0 L 342.7 138.0 L 333.3 167.0 L 302.7 167.0 L 293.3 138.0 Z",
+      "fillHex": "#6366F1",
+      "strokeHex": "#312E81",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 30,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 318,
+        "y": 146
+      },
+      "boundingBox": {
+        "x": 292,
+        "y": 120,
+        "width": 52,
+        "height": 52
+      },
+      "transform": null
+    },
+    {
+      "id": "mol_atp_midline_micro_mol_dna_nucleotide",
+      "structureId": "mol_atp",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 255.6 312.0 L 376.4 312.0 Q 392.0 312.0 392.0 327.6 L 392.0 344.4 Q 392.0 360.0 376.4 360.0 L 255.6 360.0 Q 240.0 360.0 240.0 344.4 L 240.0 327.6 Q 240.0 312.0 255.6 312.0 Z",
+      "fillHex": "#F59E0B",
+      "strokeHex": "#92400E",
+      "strokeWidth": 1.6,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "zIndex": 32,
+      "layer": "internal",
+      "labelAnchor": {
+        "x": 316,
+        "y": 336
+      },
+      "boundingBox": {
+        "x": 240.0,
+        "y": 312.0,
+        "width": 152,
+        "height": 48
+      },
+      "transform": null
+    }
+  ],
+  "microscopy": {
+    "rasterImageName": null,
+    "isGenuineMicroscopy": false,
+    "stainingMethodCs": "Vzdělávací vektorové schéma",
+    "magnificationLabel": null,
+    "scaleBarMicrometers": null,
+    "scaleBarViewBoxWidth": null,
+    "sourceCredit": "Anatomorf Mikrosvět 2.0 (vzdělávací vektorové schéma)"
+  }
+}
