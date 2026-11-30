@@ -5,6 +5,7 @@ public struct HomeView: View {
     @Bindable public var store: AnatomorfStore
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.horizontalSizeClass) private var hSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     @State private var configuringModules: [AnatomicalModuleID]?
     @State private var selectedMode: QuizMode = .tenQuestions
@@ -158,9 +159,9 @@ public struct HomeView: View {
 
             Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(width: 1)
 
-            // Right Clinical Command & Specimen Dock (328pt)
+            // Right Clinical Command & Specimen Dock (widens cleanly for AX1-AX5 Dynamic Type)
             rightWorkbenchDock
-                .frame(width: 328)
+                .frame(width: dynamicTypeSize.isAccessibilitySize ? 390 : 328)
                 .background(AnatomorfTheme.lightboxSurface(for: colorScheme))
         }
         .toolbar(.hidden, for: .navigationBar)
@@ -168,19 +169,7 @@ public struct HomeView: View {
 
     private var lightboxToolbar: some View {
         let plateTitle = compiledIllustration?.illustration.titleCs ?? activeModule.czechName
-        return HStack(spacing: 8) {
-            SidebarToggleButton(store: store)
-            Text(plateTitle)
-                .font(.system(size: 14.5, weight: .bold))
-                .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                .lineLimit(1)
-                .minimumScaleFactor(0.85)
-            Text(String(format: "%.1f×", store.studyState.viewportTransform.zoomScale))
-                .font(AnatomorfTheme.dataFont(size: 11))
-                .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                .fixedSize()
-            Spacer(minLength: 4)
-
+        let toolbarControls = Group {
             Menu {
                 Picker("Popisky", selection: $store.studyState.labelDisplayMode) {
                     ForEach(LabelDisplayMode.allCases) { mode in
@@ -225,15 +214,58 @@ public struct HomeView: View {
                 Image(systemName: "magnifyingglass")
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                    .frame(width: 30, height: 28)
+                    .padding(.horizontal, 9)
+                    .padding(.vertical, 6)
                     .background(AnatomorfTheme.lightboxSurface(for: colorScheme), in: RoundedRectangle(cornerRadius: 7))
                     .overlay(RoundedRectangle(cornerRadius: 7).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Otevřít anatomický slovník")
         }
-        .padding(.horizontal, 14)
-        .frame(height: 50)
+
+        return Group {
+            if dynamicTypeSize.isAccessibilitySize {
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack(spacing: 8) {
+                        SidebarToggleButton(store: store)
+                        Text(plateTitle)
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 4)
+                        Text(String(format: "%.1f×", store.studyState.viewportTransform.zoomScale))
+                            .font(AnatomorfTheme.dataFont(size: 11))
+                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                            .fixedSize()
+                    }
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            toolbarControls
+                        }
+                    }
+                }
+                .padding(.horizontal, 14)
+                .padding(.vertical, 8)
+                .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+            } else {
+                HStack(spacing: 8) {
+                    SidebarToggleButton(store: store)
+                    Text(plateTitle)
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.85)
+                    Text(String(format: "%.1f×", store.studyState.viewportTransform.zoomScale))
+                        .font(AnatomorfTheme.dataFont(size: 11))
+                        .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        .fixedSize()
+                    Spacer(minLength: 4)
+                    toolbarControls
+                }
+                .padding(.horizontal, 14)
+                .frame(minHeight: 50)
+            }
+        }
         .background(AnatomorfTheme.alabasterGround(for: colorScheme))
     }
 
@@ -246,17 +278,18 @@ public struct HomeView: View {
             VStack(alignment: .leading, spacing: 0) {
                 // Section 1: Active System & Immediate Quiz Launcher
                 VStack(alignment: .leading, spacing: 12) {
-                    HStack(alignment: .firstTextBaseline) {
-                        HStack(spacing: 8) {
+                    AdaptiveAxisStack(horizontalAlignment: .firstTextBaseline, verticalAlignment: .leading, spacing: 6) {
+                        HStack(alignment: .firstTextBaseline, spacing: 8) {
                             Circle()
                                 .fill(activeModule.accentColor)
                                 .frame(width: 9, height: 9)
                             Text(activeModule.czechName)
-                                .font(.system(size: 21, weight: .bold))
+                                .font(.title3.weight(.bold))
                                 .tracking(-0.4)
                                 .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                .fixedSize(horizontal: false, vertical: true)
                         }
-                        Spacer()
+                        if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                         if let ms = modStat {
                             Text("\(ms.masteredCount + ms.expertCount)/\(ms.availableCount)")
                                 .font(AnatomorfTheme.dataFont(size: 12))
@@ -267,9 +300,10 @@ public struct HomeView: View {
                     Text(activeModule.latinName)
                         .font(AnatomorfTheme.latinFont(size: 15))
                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        .fixedSize(horizontal: false, vertical: true)
 
-                    // Inline compact quiz selectors (zero modal interruption required)
-                    HStack(spacing: 8) {
+                    // Inline compact quiz selectors (stack cleanly at AX sizes so zero labels clip)
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                         Menu {
                             ForEach([QuizMode.tenQuestions, .twentyQuestions, .all, .endless]) { m in
                                 Button(m.czechName) { selectedMode = m }
@@ -295,7 +329,7 @@ public struct HomeView: View {
                         }
                     }
 
-                    HStack(spacing: 8) {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                         Button {
                             let config = QuizConfiguration(
                                 modules: [activeModule],
@@ -317,7 +351,12 @@ public struct HomeView: View {
                         Button {
                             openConfig(for: [activeModule], mode: selectedMode)
                         } label: {
-                            Image(systemName: "slider.horizontal.3")
+                            if dynamicTypeSize.isAccessibilitySize {
+                                Label("Podrobné nastavení", systemImage: "slider.horizontal.3")
+                                    .frame(maxWidth: .infinity)
+                            } else {
+                                Image(systemName: "slider.horizontal.3")
+                            }
                         }
                         .buttonStyle(ClinicalSecondaryButtonStyle())
                         .accessibilityLabel("Podrobné nastavení kvízu")
@@ -334,26 +373,29 @@ public struct HomeView: View {
                             .font(.subheadline.bold())
                             .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
                         ForEach(store.unfinishedQuizzes) { saved in
-                            HStack(spacing: 10) {
+                            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 10) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(saved.configuration.displayTitleCs)
                                         .font(.subheadline.weight(.semibold))
+                                        .fixedSize(horizontal: false, vertical: true)
                                     Text("\(saved.configuration.mode.czechName) · \(saved.currentIndex)/\(saved.queue.count)")
                                         .font(AnatomorfTheme.dataFont(size: 11))
                                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                                 }
-                                Spacer()
-                                Button("Pokračovat") {
-                                    store.resumeQuiz(saved)
+                                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
+                                HStack(spacing: 10) {
+                                    Button("Pokračovat") {
+                                        store.resumeQuiz(saved)
+                                    }
+                                    .buttonStyle(ClinicalPrimaryButtonStyle())
+                                    Button(role: .destructive) {
+                                        store.discardUnfinishedQuiz(id: saved.id)
+                                    } label: {
+                                        Image(systemName: "trash")
+                                            .foregroundStyle(AnatomorfTheme.feedbackIncorrect)
+                                    }
+                                    .buttonStyle(.plain)
                                 }
-                                .buttonStyle(ClinicalPrimaryButtonStyle())
-                                Button(role: .destructive) {
-                                    store.discardUnfinishedQuiz(id: saved.id)
-                                } label: {
-                                    Image(systemName: "trash")
-                                        .foregroundStyle(AnatomorfTheme.feedbackIncorrect)
-                                }
-                                .buttonStyle(.plain)
                             }
                             .padding(10)
                             .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 8))
@@ -412,18 +454,20 @@ public struct HomeView: View {
                 // Section 4: Live Selected Specimen Dossier
                 if let s = selectedStruct {
                     VStack(alignment: .leading, spacing: 8) {
-                        HStack(alignment: .firstTextBaseline) {
+                        AdaptiveAxisStack(horizontalAlignment: .firstTextBaseline, verticalAlignment: .leading, spacing: 6) {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(s.names.cs)
                                     .font(.headline)
                                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                    .fixedSize(horizontal: false, vertical: true)
                                 if !s.names.la.isEmpty {
                                     Text(s.names.la)
                                         .font(AnatomorfTheme.latinFont(size: 14))
                                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                        .fixedSize(horizontal: false, vertical: true)
                                 }
                             }
-                            Spacer()
+                            if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                             Button("Otevřít v atlasu") {
                                 store.openInAtlas(structureId: s.id)
                             }
@@ -432,7 +476,7 @@ public struct HomeView: View {
                         }
 
                         if let scale = s.scale {
-                            HStack(spacing: 6) {
+                            ClinicalFlowLayout(horizontalSpacing: 6, verticalSpacing: 4) {
                                 Text(s.resolvedItemType.shortBadgeCs)
                                     .font(.caption2.weight(.semibold))
                                     .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
@@ -515,16 +559,18 @@ public struct HomeView: View {
             VStack(alignment: .leading, spacing: 0) {
                 // Dark Surgical Cobalt-Slate Rank Header
                 VStack(alignment: .leading, spacing: 10) {
-                    HStack {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 6) {
                         VStack(alignment: .leading, spacing: 3) {
                             Text("Úroveň \(stats.rankInfo.level) · \(stats.rankInfo.fullTitleCs)")
                                 .font(.headline)
                                 .foregroundStyle(.white)
+                                .fixedSize(horizontal: false, vertical: true)
                             Text("Zvládnuto \(stats.masteredStructuresCount) z \(stats.totalCatalogStructures) struktur")
                                 .font(.caption)
                                 .foregroundStyle(AnatomorfTheme.railMuted)
+                                .fixedSize(horizontal: false, vertical: true)
                         }
-                        Spacer()
+                        if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                         Text("\(stats.totalXP) XP")
                             .font(AnatomorfTheme.dataFont(size: 13, weight: .semibold))
                             .foregroundStyle(Color(hex: "#82B2EC"))
@@ -533,16 +579,16 @@ public struct HomeView: View {
                     ProgressView(value: stats.rankInfo.progressFraction)
                         .tint(Color(hex: "#4D8EE0"))
 
-                    HStack {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                         Text("Úspěšnost \(Int((stats.firstAttemptAccuracy * 100).rounded())) %")
-                        Spacer()
+                        if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                         Text("Série \(stats.bestStreak)")
                     }
                     .font(AnatomorfTheme.dataFont(size: 11))
                     .foregroundStyle(AnatomorfTheme.railMuted)
 
                     // Domain Switcher (Anatomie | Mikrosvět)
-                    HStack(spacing: 4) {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                         ForEach(EducationalDomain.allCases) { domain in
                             let isSelected = store.activeDomain == domain
                             let count = store.catalog.structures(in: domain).count
@@ -584,14 +630,16 @@ public struct HomeView: View {
                             .font(.subheadline.bold())
                             .padding(.bottom, 2)
                         ForEach(store.unfinishedQuizzes) { saved in
-                            HStack {
+                            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(saved.configuration.displayTitleCs).font(.subheadline.bold())
+                                    Text(saved.configuration.displayTitleCs)
+                                        .font(.subheadline.bold())
+                                        .fixedSize(horizontal: false, vertical: true)
                                     Text("\(saved.configuration.mode.czechName) · \(saved.currentIndex)/\(saved.queue.count)")
                                         .font(AnatomorfTheme.dataFont(size: 11))
                                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                                 }
-                                Spacer()
+                                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                                 Button("Pokračovat") { store.resumeQuiz(saved) }
                                     .buttonStyle(ClinicalPrimaryButtonStyle())
                             }
@@ -619,7 +667,7 @@ public struct HomeView: View {
                     }
                     .buttonStyle(ClinicalPrimaryButtonStyle())
 
-                    HStack(spacing: 8) {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                         Button {
                             openConfig(for: domainModules, mode: .mistakePractice)
                         } label: {
@@ -639,7 +687,7 @@ public struct HomeView: View {
                         Button {
                             openConfig(for: AnatomicalModuleID.allCases, mode: .customBookmarks)
                         } label: {
-                            Label("(\(stats.bookmarkedCount))", systemImage: "bookmark")
+                            Label("Záložky (\(stats.bookmarkedCount))", systemImage: "bookmark")
                                 .frame(maxWidth: .infinity)
                         }
                         .buttonStyle(ClinicalSecondaryButtonStyle())
@@ -657,9 +705,11 @@ public struct HomeView: View {
                         Text(store.activeDomain == .anatomy ? "Anatomické soustavy" : "Moduly Mikrosvěta")
                             .font(.headline)
                         Spacer()
-                        Text("Položek")
-                            .font(AnatomorfTheme.dataFont(size: 11))
-                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        if !dynamicTypeSize.isAccessibilitySize {
+                            Text("Položek")
+                                .font(AnatomorfTheme.dataFont(size: 11))
+                                .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        }
                     }
                     .padding(.horizontal, 16)
                     .padding(.vertical, 12)
@@ -670,42 +720,47 @@ public struct HomeView: View {
                     ForEach(domainStats) { modStat in
                         let mod = modStat.moduleId
                         VStack(spacing: 0) {
-                            HStack(spacing: 12) {
-                                Circle()
-                                    .fill(mod.accentColor)
-                                    .frame(width: 10, height: 10)
-                                VStack(alignment: .leading, spacing: 2) {
-                                    Text(mod.czechName)
-                                        .font(.subheadline.bold())
-                                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                                    Text(mod.latinName)
-                                        .font(AnatomorfTheme.latinFont(size: 12.5))
+                            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 10) {
+                                HStack(spacing: 12) {
+                                    Circle()
+                                        .fill(mod.accentColor)
+                                        .frame(width: 10, height: 10)
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(mod.czechName)
+                                            .font(.subheadline.bold())
+                                            .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                            .fixedSize(horizontal: false, vertical: true)
+                                        Text(mod.latinName)
+                                            .font(AnatomorfTheme.latinFont(size: 12.5))
+                                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                            .fixedSize(horizontal: false, vertical: true)
+                                    }
+                                    Spacer()
+                                    Text("\(modStat.availableCount)")
+                                        .font(AnatomorfTheme.dataFont(size: 12))
                                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                                 }
-                                Spacer()
-                                Text("\(modStat.availableCount)")
-                                    .font(AnatomorfTheme.dataFont(size: 12))
-                                    .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                                    .padding(.trailing, 4)
 
-                                Button("Kvíz") {
-                                    openConfig(for: [mod], mode: store.settings.defaultQuizMode)
-                                }
-                                .font(.caption.weight(.semibold))
-                                .foregroundStyle(.white)
-                                .padding(.horizontal, 12)
-                                .padding(.vertical, 6)
-                                .background(AnatomorfTheme.primary(for: colorScheme), in: RoundedRectangle(cornerRadius: 6))
+                                HStack(spacing: 8) {
+                                    Button("Kvíz") {
+                                        openConfig(for: [mod], mode: store.settings.defaultQuizMode)
+                                    }
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundStyle(.white)
+                                    .padding(.horizontal, 12)
+                                    .padding(.vertical, 7)
+                                    .background(AnatomorfTheme.primary(for: colorScheme), in: RoundedRectangle(cornerRadius: 6))
 
-                                Button("Atlas") {
-                                    store.openModuleInAtlas(mod)
+                                    Button("Atlas") {
+                                        store.openModuleInAtlas(mod)
+                                    }
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                    .padding(.horizontal, 10)
+                                    .padding(.vertical, 7)
+                                    .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 6))
+                                    .overlay(RoundedRectangle(cornerRadius: 6).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
                                 }
-                                .font(.caption.weight(.semibold))
-                                .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                                .padding(.horizontal, 10)
-                                .padding(.vertical, 6)
-                                .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 6))
-                                .overlay(RoundedRectangle(cornerRadius: 6).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
                             }
                             .buttonStyle(.plain)
                             .padding(.horizontal, 16)
@@ -729,9 +784,11 @@ public struct HomeView: View {
         HStack(spacing: 4) {
             Text(title)
                 .font(.caption.weight(.semibold))
-                .lineLimit(1)
+                .lineLimit(dynamicTypeSize.isAccessibilitySize ? 2 : 1)
+                .multilineTextAlignment(.leading)
+            if dynamicTypeSize.isAccessibilitySize { Spacer() }
             Image(systemName: "chevron.down")
-                .font(.system(size: 9, weight: .bold))
+                .font(.caption2.weight(.bold))
         }
         .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
         .padding(.horizontal, 9)
@@ -743,19 +800,24 @@ public struct HomeView: View {
 
     private func quickLedgerRow(title: String, meta: String, symbol: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            HStack(spacing: 10) {
-                Image(systemName: symbol)
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
-                    .frame(width: 18)
-                Text(title)
-                    .font(.subheadline.weight(.medium))
-                    .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                Spacer()
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 6) {
+                HStack(spacing: 10) {
+                    Image(systemName: symbol)
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
+                        .frame(width: 18)
+                    Text(title)
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                 Text(meta)
                     .font(AnatomorfTheme.dataFont(size: 11.5))
                     .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 11)
             .padding(.vertical, 9)
             .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 7))

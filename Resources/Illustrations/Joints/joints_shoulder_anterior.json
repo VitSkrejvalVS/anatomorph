@@ -1,0 +1,301 @@
+{
+  "id": "joints_shoulder_anterior",
+  "titleCs": "Ramenní kloub – zepředu",
+  "moduleId": "joints",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "upper_limb",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_scap_body",
+      "svgPath": "M 242.0 193.0 Q 244.0 154.0 300.0 144.0 Q 356.0 134.0 375.0 146.0 Q 394.0 158.0 385.0 233.0 Q 376.0 308.0 351.0 353.0 Q 326.0 398.0 306.0 387.0 Q 286.0 376.0 270.0 335.0 Q 254.0 294.0 247.0 263.0 Q 240.0 232.0 242.0 193.0 Z",
+      "fillHex": "#DFD3B8",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.92,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_acromion",
+      "svgPath": "M 125.0 138.0 Q 118.0 126.0 147.0 117.0 Q 176.0 108.0 204.0 115.0 Q 232.0 122.0 237.0 133.0 Q 242.0 144.0 217.0 145.0 Q 192.0 146.0 162.0 148.0 Q 132.0 150.0 125.0 138.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_clavicle",
+      "svgPath": "M 186.0 110.0 Q 186.0 98.0 222.0 92.0 Q 258.0 86.0 301.0 91.0 Q 344.0 96.0 380.0 101.0 Q 416.0 106.0 416.0 119.0 Q 416.0 132.0 379.0 128.0 Q 342.0 124.0 300.0 119.0 Q 258.0 114.0 222.0 118.0 Q 186.0 122.0 186.0 110.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_coracoid",
+      "svgPath": "M 227.0 165.0 Q 232.0 154.0 249.0 153.0 Q 266.0 152.0 270.0 165.0 Q 274.0 178.0 259.0 182.0 Q 244.0 186.0 233.0 181.0 Q 222.0 176.0 227.0 165.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_humerus_ant",
+      "svgPath": "M 147.0 171.0 Q 168.0 166.0 188.0 167.0 Q 208.0 168.0 218.0 185.0 Q 228.0 202.0 225.0 224.0 Q 222.0 246.0 208.0 260.0 Q 194.0 274.0 191.0 306.0 Q 188.0 338.0 190.0 400.0 Q 192.0 462.0 159.0 462.0 Q 126.0 462.0 127.0 399.0 Q 128.0 336.0 120.0 301.0 Q 112.0 266.0 109.0 239.0 Q 106.0 212.0 116.0 194.0 Q 126.0 176.0 147.0 171.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_trans_hum_lig",
+      "svgPath": "M 140 232 Q 160 226 178 232 M 140 242 Q 160 236 178 242",
+      "fillHex": null,
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.65,
+      "aboveElements": true
+    },
+    {
+      "id": "ctx_shoulder_fibers",
+      "svgPath": "M 232.3 216.9 Q 205.1 223.2 179.5 234.5 M 230.5 211.5 Q 203.7 219.0 177.7 229.1 M 165.3 226.7 Q 165.1 309.4 156.0 391.6 M 160.3 226.5 Q 160.9 309.2 150.4 391.2",
+      "fillHex": null,
+      "strokeHex": "#4A8082",
+      "strokeWidth": 0.9,
+      "opacity": 0.52,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "articulatio_humeri_right_joints_shoulder_anterior",
+      "structureId": "articulatio_humeri",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 159.0 210.0 Q 164.0 174.0 202.0 176.0 Q 240.0 178.0 243.0 213.0 Q 246.0 248.0 237.0 265.0 Q 228.0 282.0 202.0 283.0 Q 176.0 284.0 165.0 265.0 Q 154.0 246.0 159.0 210.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.35,
+      "opacity": 0.72,
+      "zIndex": 14,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 154,
+        "y": 174,
+        "width": 92,
+        "height": 110
+      },
+      "labelAnchor": {
+        "x": 200,
+        "y": 232
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "articulatio_acromioclavicularis_right_joints_shoulder_anterior",
+      "structureId": "articulatio_acromioclavicularis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 170.0 112.0 C 170.0 103.2 176.3 96.0 184.0 96.0 C 191.7 96.0 198.0 103.2 198.0 112.0 C 198.0 120.8 191.7 128.0 184.0 128.0 C 176.3 128.0 170.0 120.8 170.0 112.0 Z",
+      "fillHex": "#A6D4E6",
+      "strokeHex": "#3F7A94",
+      "strokeWidth": 1.3,
+      "opacity": 0.85,
+      "zIndex": 18,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 170,
+        "y": 96,
+        "width": 28,
+        "height": 32
+      },
+      "labelAnchor": {
+        "x": 184,
+        "y": 112
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_coracoclaviculare_right_joints_shoulder_anterior",
+      "structureId": "lig_coracoclaviculare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 236.0 160.0 Q 228.1 159.0 228.6 152.8 Q 229.1 146.5 229.7 140.2 Q 230.2 133.9 231.2 127.7 Q 232.1 121.5 232.6 115.2 Q 233.1 108.9 242.0 110.0 Q 250.9 111.1 247.8 117.0 Q 244.7 123.0 243.2 129.2 Q 241.8 135.3 241.7 141.7 Q 241.7 148.0 242.8 154.5 Q 243.9 161.0 236.0 160.0 Z M 258.0 160.0 Q 251.7 156.9 256.3 151.7 Q 260.9 146.5 264.5 140.8 Q 268.1 135.0 270.5 128.8 Q 272.9 122.5 273.9 115.4 Q 274.8 108.4 282.0 112.0 Q 289.2 115.6 286.0 121.5 Q 282.9 127.4 280.1 133.5 Q 277.3 139.6 274.1 145.5 Q 270.9 151.4 267.6 157.3 Q 264.3 163.1 258.0 160.0 Z",
+      "fillHex": "#E5E0CE",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 22,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 228.1,
+        "y": 108.4,
+        "width": 61.1,
+        "height": 54.7
+      },
+      "labelAnchor": {
+        "x": 256,
+        "y": 136
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_acromioclaviculare_right_joints_shoulder_anterior",
+      "structureId": "lig_acromioclaviculare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 154.0 110.0 Q 152.9 102.1 160.4 100.7 Q 167.8 99.3 175.3 98.0 Q 182.7 96.6 190.3 96.0 Q 197.8 95.3 205.4 94.7 Q 212.9 94.1 214.0 102.0 Q 215.1 109.9 207.2 108.5 Q 199.4 107.1 191.8 107.3 Q 184.2 107.5 176.8 109.3 Q 169.4 111.1 162.2 114.5 Q 155.1 117.9 154.0 110.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 24,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 152.9,
+        "y": 94.1,
+        "width": 62.1,
+        "height": 23.9
+      },
+      "labelAnchor": {
+        "x": 184,
+        "y": 102
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_coracoacromiale_right_joints_shoulder_anterior",
+      "structureId": "lig_coracoacromiale",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 229.0 169.0 Q 232.0 160.0 194.0 147.0 Q 156.0 134.0 154.0 142.0 Q 152.0 150.0 189.0 164.0 Q 226.0 178.0 229.0 169.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 152,
+        "y": 134,
+        "width": 80,
+        "height": 44
+      },
+      "labelAnchor": {
+        "x": 191.5,
+        "y": 155.5
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "ligg_glenohumeralia_right_joints_shoulder_anterior",
+      "structureId": "ligg_glenohumeralia",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 236.0 188.0 Q 236.6 193.5 228.1 194.5 Q 219.6 195.5 211.2 196.6 Q 202.7 197.7 194.2 198.6 Q 185.6 199.5 177.1 200.5 Q 168.6 201.5 168.0 196.0 Q 167.4 190.5 176.0 190.9 Q 184.7 191.3 193.2 190.8 Q 201.8 190.2 210.2 188.8 Q 218.7 187.3 227.0 184.9 Q 235.4 182.5 236.0 188.0 Z M 238.0 212.0 Q 240.1 218.2 231.3 219.5 Q 222.6 220.7 214.2 223.0 Q 205.8 225.3 197.7 228.5 Q 189.6 231.7 181.8 236.0 Q 174.1 240.2 172.0 234.0 Q 169.9 227.8 178.2 225.2 Q 186.5 222.6 194.7 219.7 Q 203.0 216.9 211.2 214.2 Q 219.5 211.6 227.7 208.7 Q 235.9 205.8 238.0 212.0 Z M 236.0 246.0 Q 239.1 252.8 230.5 253.2 Q 222.0 253.5 214.3 255.8 Q 206.6 258.1 199.8 262.3 Q 193.0 266.5 186.9 272.5 Q 180.9 278.4 178.0 272.0 Q 175.1 265.6 181.8 261.2 Q 188.6 256.7 195.5 252.9 Q 202.5 249.0 210.0 246.4 Q 217.6 243.7 225.2 241.4 Q 232.9 239.2 236.0 246.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 28,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 167.4,
+        "y": 182.5,
+        "width": 72.7,
+        "height": 95.8
+      },
+      "labelAnchor": {
+        "x": 206,
+        "y": 224
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "tendo_m_supraspinati_right_joints_shoulder_anterior",
+      "structureId": "tendo_m_supraspinati",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 232.0 158.0 Q 234.4 165.6 220.8 172.2 Q 207.2 178.8 193.2 184.1 Q 179.3 189.5 164.7 193.1 Q 150.2 196.8 135.6 200.2 Q 121.0 203.5 118.0 194.0 Q 115.0 184.5 130.6 184.2 Q 146.2 184.0 160.9 180.9 Q 175.6 177.7 189.4 171.9 Q 203.2 166.0 216.4 158.2 Q 229.6 150.4 232.0 158.0 Z",
+      "fillHex": "#E6E9ED",
+      "strokeHex": "#54687A",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 30,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 115.0,
+        "y": 150.4,
+        "width": 119.4,
+        "height": 53.2
+      },
+      "labelAnchor": {
+        "x": 160,
+        "y": 168
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "tendo_capitis_longi_bicipitis_right_joints_shoulder_anterior",
+      "structureId": "tendo_capitis_longi_bicipitis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 164.0 206.0 Q 170.0 206.3 169.6 232.2 Q 169.2 258.0 168.2 283.8 Q 167.3 309.5 165.2 335.3 Q 163.2 361.0 160.8 386.7 Q 158.5 412.4 152.0 412.0 Q 145.5 411.6 149.7 386.0 Q 153.9 360.4 156.3 334.7 Q 158.7 309.0 159.3 283.2 Q 159.9 257.4 159.0 231.5 Q 158.0 205.7 164.0 206.0 Z",
+      "fillHex": "#E6E9ED",
+      "strokeHex": "#54687A",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 34,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 145.5,
+        "y": 205.7,
+        "width": 24.5,
+        "height": 206.7
+      },
+      "labelAnchor": {
+        "x": 154,
+        "y": 314
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}

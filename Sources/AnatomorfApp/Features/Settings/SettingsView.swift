@@ -245,10 +245,15 @@ public struct BookmarksManagerView: View {
                 )
             } else {
                 ForEach(bookmarkedStructures) { s in
-                    HStack {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(s.names.cs).font(.body.weight(.semibold))
-                            Text(s.names.la).font(.caption.italic()).foregroundStyle(.secondary)
+                            Text(s.names.cs)
+                                .font(.body.weight(.semibold))
+                                .fixedSize(horizontal: false, vertical: true)
+                            Text(s.names.la)
+                                .font(.caption.italic())
+                                .foregroundStyle(.secondary)
+                                .fixedSize(horizontal: false, vertical: true)
                         }
                         Spacer()
                         Button("Atlas") {

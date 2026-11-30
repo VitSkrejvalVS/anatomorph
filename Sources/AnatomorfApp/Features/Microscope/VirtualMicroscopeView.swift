@@ -9,6 +9,7 @@ public struct VirtualMicroscopeView: View {
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.horizontalSizeClass) private var hSizeClass
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     @State private var transform = ViewportTransform()
 
@@ -95,7 +96,7 @@ public struct VirtualMicroscopeView: View {
             Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(width: 1)
 
             microscopeInspector
-                .frame(width: 344)
+                .frame(width: dynamicTypeSize.isAccessibilitySize ? 392 : 344)
                 .background(AnatomorfTheme.lightboxSurface(for: colorScheme))
         }
         .toolbar(.hidden, for: .navigationBar)
@@ -129,25 +130,14 @@ public struct VirtualMicroscopeView: View {
     // MARK: - Subviews
 
     private var microscopeToolbar: some View {
-        HStack(spacing: 8) {
-            SidebarToggleButton(store: store)
-            Text(activeChain?.titleCs ?? "Virtuální mikroskop")
-                .font(.system(size: 14.5, weight: .bold))
-                .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                .lineLimit(1)
-            if let step = activeStep {
-                Text("\(step.scaleCategory.czechName) · \(step.approximateSizeCs)")
-                    .font(AnatomorfTheme.dataFont(size: 11))
-                    .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                    .lineLimit(1)
-            }
-            Spacer(minLength: 4)
-
+        let navButtons = Group {
             Button {
                 stepScale(by: -1)
             } label: {
                 Label("Zpět", systemImage: "arrow.up.left")
                     .font(.caption.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
@@ -163,6 +153,8 @@ public struct VirtualMicroscopeView: View {
             } label: {
                 Label("Hlouběji", systemImage: "plus.magnifyingglass")
                     .font(.caption.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .foregroundStyle(.white)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
@@ -172,8 +164,53 @@ public struct VirtualMicroscopeView: View {
             .disabled(activeChain == nil || clampedStepIndex >= (activeChain?.steps.count ?? 1) - 1)
             .opacity((activeChain == nil || clampedStepIndex >= (activeChain?.steps.count ?? 1) - 1) ? 0.45 : 1.0)
         }
-        .padding(.horizontal, 14)
-        .frame(height: 50)
+
+        return Group {
+            if dynamicTypeSize.isAccessibilitySize {
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack(spacing: 8) {
+                        SidebarToggleButton(store: store)
+                        Text(activeChain?.titleCs ?? "Virtuální mikroskop")
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 0)
+                    }
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            navButtons
+                            if let step = activeStep {
+                                Text("\(step.scaleCategory.czechName) · \(step.approximateSizeCs)")
+                                    .font(AnatomorfTheme.dataFont(size: 11))
+                                    .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                    .fixedSize()
+                            }
+                        }
+                    }
+                }
+                .padding(.horizontal, 14)
+                .padding(.vertical, 8)
+                .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+            } else {
+                HStack(spacing: 8) {
+                    SidebarToggleButton(store: store)
+                    Text(activeChain?.titleCs ?? "Virtuální mikroskop")
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                        .lineLimit(1)
+                    if let step = activeStep {
+                        Text("\(step.scaleCategory.czechName) · \(step.approximateSizeCs)")
+                            .font(AnatomorfTheme.dataFont(size: 11))
+                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                            .lineLimit(1)
+                    }
+                    Spacer(minLength: 4)
+                    navButtons
+                }
+                .padding(.horizontal, 14)
+                .frame(minHeight: 50)
+            }
+        }
         .background(AnatomorfTheme.alabasterGround(for: colorScheme))
     }
 
@@ -294,7 +331,7 @@ public struct VirtualMicroscopeView: View {
             VStack(alignment: .leading, spacing: 0) {
                 if let chain = activeChain, let step = activeStep, let item = activeItem {
                     VStack(alignment: .leading, spacing: 8) {
-                        HStack {
+                        ClinicalFlowLayout(horizontalSpacing: 8, verticalSpacing: 6) {
                             Text(step.scaleCategory.czechName)
                                 .font(.caption.weight(.semibold))
                                 .foregroundStyle(.white)
@@ -304,33 +341,36 @@ public struct VirtualMicroscopeView: View {
                             Text(step.approximateSizeCs)
                                 .font(AnatomorfTheme.dataFont(size: 11.5, weight: .semibold))
                                 .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                            Spacer()
                             Text("\(clampedStepIndex + 1)/\(chain.steps.count)")
                                 .font(AnatomorfTheme.dataFont(size: 11))
                                 .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                         }
 
                         Text(item.names.cs)
-                            .font(.system(size: 21, weight: .bold))
+                            .font(.title3.weight(.bold))
                             .tracking(-0.3)
                             .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
 
                         Text(item.names.la)
                             .font(AnatomorfTheme.latinFont(size: 15))
                             .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
 
                         Text(step.captionCs)
                             .font(.subheadline)
                             .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
                             .lineSpacing(3)
+                            .fixedSize(horizontal: false, vertical: true)
                             .padding(.top, 2)
 
                         Text(item.description.cs)
                             .font(.caption)
                             .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                             .lineSpacing(2.5)
+                            .fixedSize(horizontal: false, vertical: true)
 
-                        HStack(spacing: 8) {
+                        AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                             Button {
                                 store.openInAtlas(structureId: item.id)
                             } label: {
@@ -347,6 +387,7 @@ public struct VirtualMicroscopeView: View {
                                 ))
                             } label: {
                                 Text("Procvičit")
+                                    .frame(maxWidth: dynamicTypeSize.isAccessibilitySize ? .infinity : nil)
                             }
                             .buttonStyle(ClinicalSecondaryButtonStyle())
                         }

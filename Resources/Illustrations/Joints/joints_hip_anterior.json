@@ -1,0 +1,166 @@
+{
+  "id": "joints_hip_anterior",
+  "titleCs": "Kyčelní kloub – zepředu",
+  "moduleId": "joints",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "pelvis",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_hip_pelvis",
+      "svgPath": "M 221.0 58.0 Q 224.0 24.0 273.0 24.0 Q 322.0 24.0 344.0 54.0 Q 366.0 84.0 362.0 126.0 Q 358.0 168.0 382.0 200.0 Q 406.0 232.0 407.0 253.0 Q 408.0 274.0 382.0 283.0 Q 356.0 292.0 341.0 318.0 Q 326.0 344.0 300.0 344.0 Q 274.0 344.0 259.0 324.0 Q 244.0 304.0 243.0 280.0 Q 242.0 256.0 221.0 237.0 Q 200.0 218.0 197.0 183.0 Q 194.0 148.0 206.0 120.0 Q 218.0 92.0 221.0 58.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_hip_obturator",
+      "svgPath": "M 298.0 286.0 C 298.0 273.8 311.4 264.0 328.0 264.0 C 344.6 264.0 358.0 273.8 358.0 286.0 C 358.0 298.2 344.6 308.0 328.0 308.0 C 311.4 308.0 298.0 298.2 298.0 286.0 Z",
+      "fillHex": "#F7F7F5",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.3,
+      "opacity": 0.95,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_hip_femur",
+      "svgPath": "M 145.0 192.0 Q 158.0 186.0 182.0 181.0 Q 206.0 176.0 217.0 196.0 Q 228.0 216.0 217.0 241.0 Q 206.0 266.0 199.0 280.0 Q 192.0 294.0 200.0 303.0 Q 208.0 312.0 198.0 323.0 Q 188.0 334.0 187.0 398.0 Q 186.0 462.0 152.0 462.0 Q 118.0 462.0 117.0 389.0 Q 116.0 316.0 104.0 284.0 Q 92.0 252.0 98.0 225.0 Q 104.0 198.0 118.0 198.0 Q 132.0 198.0 145.0 192.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_hip_ant_fibers",
+      "svgPath": "M 225.9 162.6 Q 187.2 193.6 141.4 212.6 M 223.4 158.2 Q 185.0 189.9 138.6 207.8 M 220.9 153.8 Q 182.9 186.2 135.8 203.0 M 231.9 174.9 Q 199.5 222.2 179.6 276.0 M 227.4 172.6 Q 195.7 220.2 174.6 273.4 M 222.9 170.3 Q 191.9 218.2 169.6 270.8 M 282.4 255.9 Q 238.0 269.2 194.2 284.1 M 281.0 251.6 Q 237.0 266.0 193.0 280.4 M 279.6 247.3 Q 236.0 262.8 191.8 276.7",
+      "fillHex": null,
+      "strokeHex": "#4A8082",
+      "strokeWidth": 0.95,
+      "opacity": 0.52,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "articulatio_coxae_right_joints_hip_anterior",
+      "structureId": "articulatio_coxae",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 129.0 220.0 Q 134.0 188.0 180.0 174.0 Q 226.0 160.0 250.0 183.0 Q 274.0 206.0 266.0 245.0 Q 258.0 284.0 217.0 294.0 Q 176.0 304.0 150.0 278.0 Q 124.0 252.0 129.0 220.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.35,
+      "opacity": 0.72,
+      "zIndex": 14,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 124,
+        "y": 160,
+        "width": 150,
+        "height": 144
+      },
+      "labelAnchor": {
+        "x": 194,
+        "y": 234
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_ischiofemorale_right_joints_hip_anterior",
+      "structureId": "lig_ischiofemorale",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 268.0 288.0 Q 268.7 296.0 254.2 291.8 Q 239.7 287.6 225.6 286.9 Q 211.4 286.2 197.6 289.4 Q 183.7 292.6 170.2 298.8 Q 156.6 305.0 156.0 298.0 Q 155.4 291.0 169.1 286.3 Q 182.8 281.5 196.6 278.7 Q 210.5 275.9 224.6 276.2 Q 238.8 276.5 253.0 278.3 Q 267.3 280.0 268.0 288.0 Z",
+      "fillHex": "#B8D6D1",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 20,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 155.4,
+        "y": 275.9,
+        "width": 113.3,
+        "height": 29.0
+      },
+      "labelAnchor": {
+        "x": 216,
+        "y": 302
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_pubofemorale_right_joints_hip_anterior",
+      "structureId": "lig_pubofemorale",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 234.0 253.0 Q 296.0 232.0 295.0 247.0 Q 294.0 262.0 240.0 278.0 Q 186.0 294.0 179.0 284.0 Q 172.0 274.0 234.0 253.0 Z",
+      "fillHex": "#E5E0CE",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 172,
+        "y": 232,
+        "width": 124,
+        "height": 62
+      },
+      "labelAnchor": {
+        "x": 242,
+        "y": 268
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_iliofemorale_right_joints_hip_anterior",
+      "structureId": "lig_iliofemorale",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 234.0 152.0 Q 239.6 161.5 227.1 170.6 Q 214.7 179.8 201.8 188.2 Q 189.0 196.7 175.3 203.7 Q 161.7 210.8 147.9 217.6 Q 134.1 224.4 128.0 214.0 Q 121.9 203.6 137.5 199.8 Q 153.0 196.0 167.1 189.6 Q 181.1 183.1 193.6 174.1 Q 206.0 165.0 217.2 153.8 Q 228.4 142.5 234.0 152.0 Z M 234.0 160.0 Q 243.7 165.1 232.5 179.3 Q 221.3 193.5 212.0 208.7 Q 202.7 223.9 195.5 240.2 Q 188.3 256.5 183.5 274.0 Q 178.6 291.6 168.0 286.0 Q 157.4 280.4 165.3 264.5 Q 173.2 248.6 180.9 232.6 Q 188.7 216.6 197.4 201.1 Q 206.2 185.6 215.2 170.2 Q 224.3 154.9 234.0 160.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.5,
+      "opacity": 0.94,
+      "zIndex": 32,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 121.9,
+        "y": 142.5,
+        "width": 121.8,
+        "height": 149.1
+      },
+      "labelAnchor": {
+        "x": 186,
+        "y": 204
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}

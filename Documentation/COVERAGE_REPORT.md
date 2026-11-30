@@ -1,18 +1,19 @@
 # Anatomorf – Catalog & Asset Coverage Report
 
-- **Total unique canonical structures:** 845
-- **Total vector illustration plates:** 77
-- **Total selectable vector path elements:** 1363
-- **Difficulty distribution:** Lehká: 292, Střední: 334, Těžká: 219
+- **Total unique canonical structures:** 911
+- **Total vector illustration plates:** 90
+- **Total selectable vector path elements:** 1470
+- **Difficulty distribution:** Lehká: 321, Střední: 365, Těžká: 225
 - **Validation errors:** 0
 - **Validation warnings:** 0
-- **Structures awaiting independent medical/anatomical illustration review:** 845 *(transparently flagged; no unperformed expert validation claimed)*
+- **Structures awaiting independent medical/anatomical illustration review:** 911 *(transparently flagged; no unperformed expert validation claimed)*
 
 ## Per-Module Coverage
 
 | Module | Czech Name | Target | Actual in Catalog | Validated Quiz-Ready | Plates |
 |---|---|---:|---:|---:|---:|
 | `skeletal` | Kosterní soustava | 100 | 114 | 114 | 9 |
+| `joints` | Klouby a vazy | 45 | 70 | 70 | 13 |
 | `organs` | Vnitřní orgány | 40 | 88 | 88 | 11 |
 | `arteries` | Tepenná soustava | 60 | 62 | 62 | 4 |
 | `brain` | Mozek | 40 | 40 | 40 | 6 |
@@ -43,6 +44,19 @@
 | `brain_lateral` | `brain` | `lateral_left` | `head_neck` | `neutral` | 14 | CC0-1.0 | pending_medical_review |
 | `brain_sagittal` | `brain` | `sagittal_section` | `head_neck` | `neutral` | 19 | CC0-1.0 | pending_medical_review |
 | `brain_superior` | `brain` | `superior` | `head_neck` | `neutral` | 9 | CC0-1.0 | pending_medical_review |
+| `joints_ankle_lateral` | `joints` | `lateral_right` | `foot` | `neutral` | 7 | CC0-1.0 | pending_medical_review |
+| `joints_ankle_medial` | `joints` | `lateral_left` | `foot` | `neutral` | 5 | CC0-1.0 | pending_medical_review |
+| `joints_elbow_anterior` | `joints` | `anterior` | `upper_limb` | `neutral` | 5 | CC0-1.0 | pending_medical_review |
+| `joints_hip_anterior` | `joints` | `anterior` | `pelvis` | `neutral` | 4 | CC0-1.0 | pending_medical_review |
+| `joints_hip_coronal` | `joints` | `coronal_section` | `pelvis` | `neutral` | 6 | CC0-1.0 | pending_medical_review |
+| `joints_knee_anterior` | `joints` | `anterior` | `lower_limb` | `neutral` | 8 | CC0-1.0 | pending_medical_review |
+| `joints_knee_sagittal` | `joints` | `sagittal_section` | `lower_limb` | `neutral` | 9 | CC0-1.0 | pending_medical_review |
+| `joints_overview_anterior` | `joints` | `anterior` | `whole_body` | `neutral` | 26 | CC0-1.0 | pending_medical_review |
+| `joints_shoulder_anterior` | `joints` | `anterior` | `upper_limb` | `neutral` | 8 | CC0-1.0 | pending_medical_review |
+| `joints_shoulder_coronal` | `joints` | `coronal_section` | `upper_limb` | `neutral` | 7 | CC0-1.0 | pending_medical_review |
+| `joints_spine_ligaments` | `joints` | `sagittal_section` | `spine` | `neutral` | 8 | CC0-1.0 | pending_medical_review |
+| `joints_synovial_section` | `joints` | `coronal_section` | `lower_limb` | `neutral` | 8 | CC0-1.0 | pending_medical_review |
+| `joints_wrist_anterior` | `joints` | `anterior` | `hand` | `neutral` | 6 | CC0-1.0 | pending_medical_review |
 | `lymphatic_anterior` | `lymphatic` | `anterior` | `whole_body` | `neutral` | 36 | CC0-1.0 | pending_medical_review |
 | `lymphatic_posterior` | `lymphatic` | `posterior` | `whole_body` | `neutral` | 14 | CC0-1.0 | pending_medical_review |
 | `lymphatic_thorax_detail` | `lymphatic` | `anterior` | `thorax` | `neutral` | 21 | CC0-1.0 | pending_medical_review |

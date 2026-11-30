@@ -101,13 +101,106 @@ public enum AnatomorfTheme {
     public static let feedbackIncorrect = Color(hex: "#C0292B")
     public static let feedbackHint = Color(hex: "#B4690E")
 
-    // Typographic Triad Helpers
+    // Typographic Triad Helpers (Dynamic Type aware across standard & AX1-AX5 sizes)
+    private static func textStyle(forPointSize size: CGFloat) -> Font.TextStyle {
+        switch size {
+        case ..<11.5: return .caption2
+        case ..<13.5: return .caption
+        case ..<15.0: return .footnote
+        case ..<16.5: return .subheadline
+        case ..<19.0: return .body
+        case ..<23.0: return .title3
+        case ..<28.0: return .title2
+        default: return .largeTitle
+        }
+    }
+
     public static func latinFont(size: CGFloat, weight: Font.Weight = .regular) -> Font {
-        .system(size: size, weight: weight, design: .serif).italic()
+        .system(textStyle(forPointSize: size), design: .serif, weight: weight).italic()
     }
 
     public static func dataFont(size: CGFloat, weight: Font.Weight = .medium) -> Font {
-        .system(size: size, weight: weight, design: .monospaced).monospacedDigit()
+        .system(textStyle(forPointSize: size), design: .monospaced, weight: weight).monospacedDigit()
+    }
+}
+
+/// Wrapping horizontal flow layout for badges, metadata pills, and legends at large Dynamic Type sizes.
+public struct ClinicalFlowLayout: Layout {
+    public var horizontalSpacing: CGFloat
+    public var verticalSpacing: CGFloat
+
+    public init(horizontalSpacing: CGFloat = 6, verticalSpacing: CGFloat = 6) {
+        self.horizontalSpacing = horizontalSpacing
+        self.verticalSpacing = verticalSpacing
+    }
+
+    public func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let maxWidth = proposal.width ?? .infinity
+        var x: CGFloat = 0
+        var y: CGFloat = 0
+        var rowHeight: CGFloat = 0
+        var usedWidth: CGFloat = 0
+
+        for subview in subviews {
+            let size = subview.sizeThatFits(ProposedViewSize(width: maxWidth.isFinite ? maxWidth : nil, height: nil))
+            if x > 0 && x + size.width > maxWidth {
+                x = 0
+                y += rowHeight + verticalSpacing
+                rowHeight = 0
+            }
+            usedWidth = max(usedWidth, x + size.width)
+            rowHeight = max(rowHeight, size.height)
+            x += size.width + horizontalSpacing
+        }
+        return CGSize(width: maxWidth.isFinite ? maxWidth : usedWidth, height: y + rowHeight)
+    }
+
+    public func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        let maxWidth = bounds.width
+        var x = bounds.minX
+        var y = bounds.minY
+        var rowHeight: CGFloat = 0
+
+        for subview in subviews {
+            let size = subview.sizeThatFits(ProposedViewSize(width: maxWidth, height: nil))
+            if x > bounds.minX && (x - bounds.minX) + size.width > maxWidth {
+                x = bounds.minX
+                y += rowHeight + verticalSpacing
+                rowHeight = 0
+            }
+            subview.place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(width: min(size.width, maxWidth), height: size.height))
+            rowHeight = max(rowHeight, size.height)
+            x += size.width + horizontalSpacing
+        }
+    }
+}
+
+/// Renders horizontally at standard text sizes and switches to a leading-aligned VStack at Accessibility sizes (AX1-AX5).
+public struct AdaptiveAxisStack<Content: View>: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    public let horizontalAlignment: VerticalAlignment
+    public let verticalAlignment: HorizontalAlignment
+    public let spacing: CGFloat
+    @ViewBuilder public let content: () -> Content
+
+    public init(
+        horizontalAlignment: VerticalAlignment = .center,
+        verticalAlignment: HorizontalAlignment = .leading,
+        spacing: CGFloat = 8,
+        @ViewBuilder content: @escaping () -> Content
+    ) {
+        self.horizontalAlignment = horizontalAlignment
+        self.verticalAlignment = verticalAlignment
+        self.spacing = spacing
+        self.content = content
+    }
+
+    public var body: some View {
+        if dynamicTypeSize.isAccessibilitySize {
+            VStack(alignment: verticalAlignment, spacing: spacing, content: content)
+        } else {
+            HStack(alignment: horizontalAlignment, spacing: spacing, content: content)
+        }
     }
 }
 
@@ -120,6 +213,8 @@ public struct ClinicalPrimaryButtonStyle: ButtonStyle {
     public func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.subheadline.weight(.semibold))
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
             .foregroundStyle(Color.white)
             .padding(.horizontal, 16)
             .padding(.vertical, 11)
@@ -143,6 +238,8 @@ public struct ClinicalSecondaryButtonStyle: ButtonStyle {
     public func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.subheadline.weight(.semibold))
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
             .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
             .padding(.horizontal, 14)
             .padding(.vertical, 10)

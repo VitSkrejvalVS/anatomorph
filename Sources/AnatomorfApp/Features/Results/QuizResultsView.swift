@@ -5,6 +5,7 @@ public struct QuizResultsView: View {
     @Bindable public var store: AnatomorfStore
     public let result: QuizSessionResult
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     public init(store: AnatomorfStore, result: QuizSessionResult) {
         self.store = store
@@ -48,16 +49,18 @@ public struct QuizResultsView: View {
         let rankAfter = ProgressionEngine.rankInfo(forLevel: result.levelAfter)
         let accColor: Color = acc >= 80 ? AnatomorfTheme.feedbackCorrect : (acc >= 50 ? AnatomorfTheme.feedbackHint : AnatomorfTheme.feedbackIncorrect)
 
-        return HStack(alignment: .center, spacing: 20) {
+        return AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 4) {
                 Text(result.configuration.displayTitleCs)
                     .font(.title3.bold())
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                    .fixedSize(horizontal: false, vertical: true)
                 Text("\(result.configuration.mode.czechName) · \(result.configuration.difficultyFilter.czechName)")
                     .font(.subheadline)
                     .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                    .fixedSize(horizontal: false, vertical: true)
 
-                HStack(spacing: 10) {
+                ClinicalFlowLayout(horizontalSpacing: 10, verticalSpacing: 6) {
                     Text("+\(result.totalXPEarned) XP")
                         .font(AnatomorfTheme.dataFont(size: 12, weight: .semibold))
                         .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
@@ -74,9 +77,9 @@ public struct QuizResultsView: View {
                 .padding(.top, 4)
             }
 
-            Spacer()
+            if !dynamicTypeSize.isAccessibilitySize { Spacer() }
 
-            VStack(alignment: .trailing, spacing: 2) {
+            VStack(alignment: dynamicTypeSize.isAccessibilitySize ? .leading : .trailing, spacing: 2) {
                 Text("\(acc) %")
                     .font(AnatomorfTheme.dataFont(size: 38, weight: .bold))
                     .foregroundStyle(accColor)
@@ -90,7 +93,10 @@ public struct QuizResultsView: View {
     }
 
     private var metricsLedger: some View {
-        let cols = [GridItem(.flexible(), spacing: 0), GridItem(.flexible(), spacing: 0), GridItem(.flexible(), spacing: 0)]
+        let cols = Array(
+            repeating: GridItem(.flexible(), spacing: 0),
+            count: dynamicTypeSize.isAccessibilitySize ? 2 : 3
+        )
         return LazyVGrid(columns: cols, spacing: 0) {
             ledgerCell(title: "Správně", value: "\(result.firstAttemptCorrectCount)", tint: AnatomorfTheme.feedbackCorrect)
             ledgerCell(title: "Chybně", value: "\(result.incorrectCount)", tint: AnatomorfTheme.feedbackIncorrect)
@@ -141,7 +147,7 @@ public struct QuizResultsView: View {
     private var actionsSection: some View {
         let mistakes = result.uniqueMistakeStructureIds
         return VStack(spacing: 8) {
-            HStack(spacing: 8) {
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                 Button {
                     let cfg = result.configuration
                     store.latestQuizResult = nil
@@ -171,7 +177,7 @@ public struct QuizResultsView: View {
                 }
             }
 
-            HStack(spacing: 8) {
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                 if let firstMistake = mistakes.first {
                     Button {
                         store.latestQuizResult = nil

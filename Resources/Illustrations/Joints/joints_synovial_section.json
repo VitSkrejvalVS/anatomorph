@@ -1,0 +1,292 @@
+{
+  "id": "joints_synovial_section",
+  "titleCs": "Stavba synoviálního kloubu – řez",
+  "moduleId": "joints",
+  "perspective": "coronal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "lower_limb",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_upper_bone",
+      "svgPath": "M 167.0 59.0 Q 168.0 22.0 220.0 22.0 Q 272.0 22.0 273.0 59.0 Q 274.0 96.0 284.0 119.0 Q 294.0 142.0 299.0 163.0 Q 304.0 184.0 296.0 195.0 Q 288.0 206.0 254.0 210.0 Q 220.0 214.0 186.0 210.0 Q 152.0 206.0 144.0 195.0 Q 136.0 184.0 141.0 163.0 Q 146.0 142.0 156.0 119.0 Q 166.0 96.0 167.0 59.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_upper_trabeculae",
+      "svgPath": "M 186 24 L 186 96 C 186 130 254 130 254 96 L 254 24 M 176 116 Q 220 156 264 116 M 162 146 Q 220 186 278 146 M 178 192 Q 204 150 220 120 M 262 192 Q 236 150 220 120",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.1,
+      "opacity": 0.48,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_lower_bone",
+      "svgPath": "M 139.0 309.0 Q 134.0 282.0 144.0 274.0 Q 154.0 266.0 187.0 269.0 Q 220.0 272.0 253.0 269.0 Q 286.0 266.0 296.0 274.0 Q 306.0 282.0 301.0 309.0 Q 296.0 336.0 285.0 360.0 Q 274.0 384.0 273.0 421.0 Q 272.0 458.0 220.0 458.0 Q 168.0 458.0 167.0 421.0 Q 166.0 384.0 155.0 360.0 Q 144.0 336.0 139.0 309.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_lower_trabeculae",
+      "svgPath": "M 186 456 L 186 382 C 186 350 254 350 254 382 L 254 456 M 164 316 Q 220 286 276 316 M 176 346 Q 220 318 264 346 M 176 286 Q 204 334 220 364 M 264 286 Q 236 334 220 364",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.1,
+      "opacity": 0.48,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_gliding_tendon",
+      "svgPath": "M 340.0 112.0 Q 336.0 46.0 348.0 46.0 Q 360.0 46.0 365.0 112.0 Q 370.0 178.0 373.0 213.0 Q 376.0 248.0 371.0 296.0 Q 366.0 344.0 355.0 344.0 Q 344.0 344.0 347.0 296.0 Q 350.0 248.0 347.0 213.0 Q 344.0 178.0 340.0 112.0 Z",
+      "fillHex": "#E6E9ED",
+      "strokeHex": "#54687A",
+      "strokeWidth": 1.2,
+      "opacity": 0.85,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_synovial_sheen",
+      "svgPath": "M 164 214 Q 220 222 276 214 M 164 268 Q 220 272 276 268 M 102 204 Q 98 240 102 276 M 108 198 Q 104 240 108 282",
+      "fillHex": null,
+      "strokeHex": "#FFFFFF",
+      "strokeWidth": 1.1,
+      "opacity": 0.55,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "capsula_articularis_midline_joints_synovial_section",
+      "structureId": "capsula_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 140.0 151.0 Q 134.0 146.0 123.0 166.0 Q 112.0 186.0 108.0 213.0 Q 104.0 240.0 108.0 267.0 Q 112.0 294.0 124.0 310.0 Q 136.0 326.0 142.0 321.0 Q 148.0 316.0 138.0 299.0 Q 128.0 282.0 126.0 261.0 Q 124.0 240.0 126.0 219.0 Q 128.0 198.0 137.0 177.0 Q 146.0 156.0 140.0 151.0 Z M 300.0 151.0 Q 306.0 146.0 317.0 166.0 Q 328.0 186.0 332.0 213.0 Q 336.0 240.0 332.0 267.0 Q 328.0 294.0 316.0 310.0 Q 304.0 326.0 298.0 321.0 Q 292.0 316.0 302.0 299.0 Q 312.0 282.0 314.0 261.0 Q 316.0 240.0 314.0 219.0 Q 312.0 198.0 303.0 177.0 Q 294.0 156.0 300.0 151.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.5,
+      "opacity": 0.94,
+      "zIndex": 12,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 104,
+        "y": 146,
+        "width": 232,
+        "height": 180
+      },
+      "labelAnchor": {
+        "x": 116,
+        "y": 240
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "membrana_fibrosa_midline_joints_synovial_section",
+      "structureId": "membrana_fibrosa",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 136.0 140.0 Q 132.0 136.0 117.0 159.0 Q 102.0 182.0 98.0 211.0 Q 94.0 240.0 98.0 269.0 Q 102.0 298.0 118.0 317.0 Q 134.0 336.0 138.0 332.0 Q 142.0 328.0 128.0 310.0 Q 114.0 292.0 110.0 266.0 Q 106.0 240.0 110.0 214.0 Q 114.0 188.0 127.0 166.0 Q 140.0 144.0 136.0 140.0 Z",
+      "fillHex": "#E5E0CE",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 18,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 94,
+        "y": 136,
+        "width": 48,
+        "height": 200
+      },
+      "labelAnchor": {
+        "x": 104,
+        "y": 240
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "periosteum_midline_joints_synovial_section",
+      "structureId": "periosteum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 159.5 60.0 Q 161.0 24.0 164.5 24.0 Q 168.0 24.0 167.0 61.0 Q 166.0 98.0 156.0 121.0 Q 146.0 144.0 142.0 142.0 Q 138.0 140.0 148.0 118.0 Q 158.0 96.0 159.5 60.0 Z M 273.0 61.0 Q 272.0 24.0 275.5 24.0 Q 279.0 24.0 280.5 60.0 Q 282.0 96.0 292.0 118.0 Q 302.0 140.0 298.0 142.0 Q 294.0 144.0 284.0 121.0 Q 274.0 98.0 273.0 61.0 Z M 148.0 358.0 Q 138.0 332.0 142.0 330.0 Q 146.0 328.0 156.0 355.0 Q 166.0 382.0 167.0 419.0 Q 168.0 456.0 164.5 456.0 Q 161.0 456.0 159.5 420.0 Q 158.0 384.0 148.0 358.0 Z M 284.0 355.0 Q 294.0 328.0 298.0 330.0 Q 302.0 332.0 292.0 358.0 Q 282.0 384.0 280.5 420.0 Q 279.0 456.0 275.5 456.0 Q 272.0 456.0 273.0 419.0 Q 274.0 382.0 284.0 355.0 Z",
+      "fillHex": "#D8C89E",
+      "strokeHex": "#7A653A",
+      "strokeWidth": 1.2,
+      "opacity": 0.94,
+      "zIndex": 20,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 138,
+        "y": 24,
+        "width": 164,
+        "height": 432
+      },
+      "labelAnchor": {
+        "x": 158,
+        "y": 86
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "cavitas_articularis_midline_joints_synovial_section",
+      "structureId": "cavitas_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 131.0 219.0 Q 134.0 198.0 146.0 208.0 Q 158.0 218.0 189.0 221.0 Q 220.0 224.0 251.0 221.0 Q 282.0 218.0 294.0 208.0 Q 306.0 198.0 309.0 219.0 Q 312.0 240.0 309.0 257.0 Q 306.0 274.0 295.0 266.0 Q 284.0 258.0 252.0 261.0 Q 220.0 264.0 188.0 261.0 Q 156.0 258.0 145.0 266.0 Q 134.0 274.0 131.0 257.0 Q 128.0 240.0 131.0 219.0 Z",
+      "fillHex": "#D6EFF5",
+      "strokeHex": "#4C9AB0",
+      "strokeWidth": 1.1,
+      "opacity": 0.9,
+      "zIndex": 22,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 128,
+        "y": 198,
+        "width": 184,
+        "height": 76
+      },
+      "labelAnchor": {
+        "x": 220,
+        "y": 242
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "membrana_synovialis_midline_joints_synovial_section",
+      "structureId": "membrana_synovialis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 144.0 178.0 Q 140.0 174.0 133.0 187.0 Q 126.0 200.0 124.0 220.0 Q 122.0 240.0 124.0 260.0 Q 126.0 280.0 133.0 292.0 Q 140.0 304.0 144.0 300.0 Q 148.0 296.0 142.0 285.0 Q 136.0 274.0 134.0 257.0 Q 132.0 240.0 134.0 223.0 Q 136.0 206.0 142.0 194.0 Q 148.0 182.0 144.0 178.0 Z M 296.0 178.0 Q 300.0 174.0 307.0 187.0 Q 314.0 200.0 316.0 220.0 Q 318.0 240.0 316.0 260.0 Q 314.0 280.0 307.0 292.0 Q 300.0 304.0 296.0 300.0 Q 292.0 296.0 298.0 285.0 Q 304.0 274.0 306.0 257.0 Q 308.0 240.0 306.0 223.0 Q 304.0 206.0 298.0 194.0 Q 292.0 182.0 296.0 178.0 Z",
+      "fillHex": "#D96B6B",
+      "strokeHex": "#8F3136",
+      "strokeWidth": 1.3,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 122,
+        "y": 174,
+        "width": 196,
+        "height": 130
+      },
+      "labelAnchor": {
+        "x": 306,
+        "y": 204
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "cartilago_articularis_midline_joints_synovial_section",
+      "structureId": "cartilago_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 137.0 190.0 Q 138.0 182.0 146.0 193.0 Q 154.0 204.0 187.0 208.0 Q 220.0 212.0 253.0 208.0 Q 286.0 204.0 294.0 193.0 Q 302.0 182.0 303.0 190.0 Q 304.0 198.0 295.0 209.0 Q 286.0 220.0 253.0 224.0 Q 220.0 228.0 187.0 224.0 Q 154.0 220.0 145.0 209.0 Q 136.0 198.0 137.0 190.0 Z M 138.0 283.0 Q 136.0 276.0 146.0 266.0 Q 156.0 256.0 188.0 259.0 Q 220.0 262.0 252.0 259.0 Q 284.0 256.0 294.0 266.0 Q 304.0 276.0 302.0 283.0 Q 300.0 290.0 291.0 280.0 Q 282.0 270.0 251.0 273.0 Q 220.0 276.0 189.0 273.0 Q 158.0 270.0 149.0 280.0 Q 140.0 290.0 138.0 283.0 Z",
+      "fillHex": "#A6D4E6",
+      "strokeHex": "#3F7A94",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 30,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 136,
+        "y": 182,
+        "width": 168,
+        "height": 108
+      },
+      "labelAnchor": {
+        "x": 220,
+        "y": 218
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "discus_articularis_midline_joints_synovial_section",
+      "structureId": "discus_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 134.0 242.0 Q 134.0 232.0 156.0 234.0 Q 178.0 236.0 199.0 237.0 Q 220.0 238.0 241.0 237.0 Q 262.0 236.0 284.0 234.0 Q 306.0 232.0 306.0 242.0 Q 306.0 252.0 284.0 249.0 Q 262.0 246.0 241.0 245.0 Q 220.0 244.0 199.0 245.0 Q 178.0 246.0 156.0 249.0 Q 134.0 252.0 134.0 242.0 Z",
+      "fillHex": "#7AB5CC",
+      "strokeHex": "#2F667E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 34,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 134,
+        "y": 232,
+        "width": 172,
+        "height": 20
+      },
+      "labelAnchor": {
+        "x": 220,
+        "y": 242
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "bursa_synovialis_midline_joints_synovial_section",
+      "structureId": "bursa_synovialis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 331.0 214.0 Q 334.0 184.0 342.0 183.0 Q 350.0 182.0 354.0 207.0 Q 358.0 232.0 355.0 259.0 Q 352.0 286.0 344.0 289.0 Q 336.0 292.0 332.0 268.0 Q 328.0 244.0 331.0 214.0 Z",
+      "fillHex": "#90CFE3",
+      "strokeHex": "#2D7791",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 36,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 328,
+        "y": 182,
+        "width": 30,
+        "height": 110
+      },
+      "labelAnchor": {
+        "x": 343.0,
+        "y": 236.7
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}

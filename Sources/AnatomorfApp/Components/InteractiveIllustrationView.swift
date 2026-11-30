@@ -331,6 +331,7 @@ public struct InteractiveIllustrationView: View {
                     }
                     .padding(14)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
+                    .dynamicTypeSize(...DynamicTypeSize.xLarge)
                     .allowsHitTesting(false)
                 }
 
@@ -360,7 +361,7 @@ public struct InteractiveIllustrationView: View {
                                     .lineLimit(1)
                                 if let sec = lbl.secondaryText {
                                     Text(sec)
-                                        .font(AnatomorfTheme.latinFont(size: 10))
+                                        .font(.system(size: 10, weight: .regular, design: .serif).italic())
                                         .foregroundStyle(isSelected ? Color(hex: "#B8CEE4") : AnatomorfTheme.inkSecondary(for: colorScheme))
                                         .lineLimit(1)
                                 }
@@ -384,6 +385,7 @@ public struct InteractiveIllustrationView: View {
                             )
                         }
                         .buttonStyle(.plain)
+                        .dynamicTypeSize(.large)
                         .position(x: lbl.labelCenterViewPoint.x, y: lbl.labelCenterViewPoint.y)
                     }
                 }
@@ -396,13 +398,13 @@ public struct InteractiveIllustrationView: View {
                         Image(systemName: "plus")
                             .font(.system(size: 14, weight: .semibold))
                             .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                            .frame(width: 38, height: 36)
+                            .frame(width: 42, height: 36)
                     }
                     .accessibilityLabel("Přiblížit ilustraci")
 
                     Rectangle()
                         .fill(AnatomorfTheme.hairlineRule(for: colorScheme))
-                        .frame(width: 38, height: 1)
+                        .frame(width: 42, height: 1)
 
                     Button {
                         adjustZoom(factor: 1.0 / 1.35, viewportSize: viewportSize)
@@ -410,13 +412,13 @@ public struct InteractiveIllustrationView: View {
                         Image(systemName: "minus")
                             .font(.system(size: 14, weight: .semibold))
                             .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                            .frame(width: 38, height: 36)
+                            .frame(width: 42, height: 36)
                     }
                     .accessibilityLabel("Oddálit ilustraci")
 
                     Rectangle()
                         .fill(AnatomorfTheme.hairlineRule(for: colorScheme))
-                        .frame(width: 38, height: 1)
+                        .frame(width: 42, height: 1)
 
                     Button {
                         if reduceMotion {
@@ -426,13 +428,15 @@ public struct InteractiveIllustrationView: View {
                         }
                     } label: {
                         Text(String(format: "%.1f×", transform.zoomScale))
-                            .font(AnatomorfTheme.dataFont(size: 10.5, weight: .semibold))
+                            .font(.system(size: 10.5, weight: .semibold, design: .monospaced).monospacedDigit())
+                            .lineLimit(1)
                             .foregroundStyle(transform.zoomScale > 1.05 ? AnatomorfTheme.primary(for: colorScheme) : AnatomorfTheme.inkSecondary(for: colorScheme))
-                            .frame(width: 38, height: 34)
+                            .frame(width: 42, height: 34)
                     }
                     .accessibilityLabel("Obnovit výchozí přiblížení")
                 }
-                .frame(width: 38)
+                .frame(width: 42)
+                .dynamicTypeSize(.large)
                 .buttonStyle(.plain)
                 .background(AnatomorfTheme.lightboxSurface(for: colorScheme), in: RoundedRectangle(cornerRadius: 10))
                 .overlay(RoundedRectangle(cornerRadius: 10).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))

@@ -1,0 +1,373 @@
+{
+  "id": "joints_spine_ligaments",
+  "titleCs": "Vazy páteře a meziobratlové ploténky",
+  "moduleId": "joints",
+  "perspective": "sagittal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "spine",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_spinal_canal",
+      "svgPath": "M 247.0 242.0 Q 248.0 22.0 261.0 22.0 Q 274.0 22.0 273.0 242.0 Q 272.0 462.0 259.0 462.0 Q 246.0 462.0 247.0 242.0 Z",
+      "fillHex": "#F2DF9B",
+      "strokeHex": "#B89A3D",
+      "strokeWidth": 1.1,
+      "opacity": 0.42,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vbody_0",
+      "svgPath": "M 111.0 65.0 Q 108.0 42.0 167.0 42.0 Q 226.0 42.0 224.0 65.0 Q 222.0 88.0 224.0 112.0 Q 226.0 136.0 167.0 136.0 Q 108.0 136.0 111.0 112.0 Q 114.0 88.0 111.0 65.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vped_0",
+      "svgPath": "M 224.0 77.0 Q 224.0 60.0 251.0 60.0 Q 278.0 60.0 278.0 77.0 Q 278.0 94.0 251.0 94.0 Q 224.0 94.0 224.0 77.0 Z",
+      "fillHex": "#DFD3B8",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.2,
+      "opacity": 0.55,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_varch_0",
+      "svgPath": "M 277.0 73.0 Q 278.0 56.0 293.0 55.0 Q 308.0 54.0 317.0 66.0 Q 326.0 78.0 355.0 84.0 Q 384.0 90.0 386.0 99.0 Q 388.0 108.0 386.0 117.0 Q 384.0 126.0 354.0 128.0 Q 324.0 130.0 310.0 136.0 Q 296.0 142.0 286.0 134.0 Q 276.0 126.0 276.0 108.0 Q 276.0 90.0 277.0 73.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vtrab_0",
+      "svgPath": "M 124 64 L 210 64 M 124 114 L 210 114",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.0,
+      "opacity": 0.45,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vbody_1",
+      "svgPath": "M 111.0 209.0 Q 108.0 186.0 167.0 186.0 Q 226.0 186.0 224.0 209.0 Q 222.0 232.0 224.0 256.0 Q 226.0 280.0 167.0 280.0 Q 108.0 280.0 111.0 256.0 Q 114.0 232.0 111.0 209.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vped_1",
+      "svgPath": "M 224.0 221.0 Q 224.0 204.0 251.0 204.0 Q 278.0 204.0 278.0 221.0 Q 278.0 238.0 251.0 238.0 Q 224.0 238.0 224.0 221.0 Z",
+      "fillHex": "#DFD3B8",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.2,
+      "opacity": 0.55,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_varch_1",
+      "svgPath": "M 277.0 217.0 Q 278.0 200.0 293.0 199.0 Q 308.0 198.0 317.0 210.0 Q 326.0 222.0 355.0 228.0 Q 384.0 234.0 386.0 243.0 Q 388.0 252.0 386.0 261.0 Q 384.0 270.0 354.0 272.0 Q 324.0 274.0 310.0 280.0 Q 296.0 286.0 286.0 278.0 Q 276.0 270.0 276.0 252.0 Q 276.0 234.0 277.0 217.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vtrab_1",
+      "svgPath": "M 124 208 L 210 208 M 124 258 L 210 258",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.0,
+      "opacity": 0.45,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vbody_2",
+      "svgPath": "M 111.0 353.0 Q 108.0 330.0 167.0 330.0 Q 226.0 330.0 224.0 353.0 Q 222.0 376.0 224.0 400.0 Q 226.0 424.0 167.0 424.0 Q 108.0 424.0 111.0 400.0 Q 114.0 376.0 111.0 353.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vped_2",
+      "svgPath": "M 224.0 365.0 Q 224.0 348.0 251.0 348.0 Q 278.0 348.0 278.0 365.0 Q 278.0 382.0 251.0 382.0 Q 224.0 382.0 224.0 365.0 Z",
+      "fillHex": "#DFD3B8",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.2,
+      "opacity": 0.55,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_varch_2",
+      "svgPath": "M 277.0 361.0 Q 278.0 344.0 293.0 343.0 Q 308.0 342.0 317.0 354.0 Q 326.0 366.0 355.0 372.0 Q 384.0 378.0 386.0 387.0 Q 388.0 396.0 386.0 405.0 Q 384.0 414.0 354.0 416.0 Q 324.0 418.0 310.0 424.0 Q 296.0 430.0 286.0 422.0 Q 276.0 414.0 276.0 396.0 Q 276.0 378.0 277.0 361.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_vtrab_2",
+      "svgPath": "M 124 352 L 210 352 M 124 402 L 210 402",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.0,
+      "opacity": 0.45,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_supraspinous",
+      "svgPath": "M 388 46 Q 394 240 388 432",
+      "fillHex": null,
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 6.0,
+      "opacity": 0.32,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_spine_lig_fibers",
+      "svgPath": "M 94 34 L 94 446 M 101 34 L 101 446 M 234 34 L 234 446 M 116 288 C 110 305 116 322 116 322 M 126 286 C 120 305 126 324 126 324 M 218 288 C 224 305 218 322 218 322 M 210 286 C 216 305 210 324 210 324 M 338 134 L 368 214 M 352 132 L 374 192 M 338 278 L 368 358 M 352 276 L 374 336",
+      "fillHex": null,
+      "strokeHex": "#4A8082",
+      "strokeWidth": 0.9,
+      "opacity": 0.5,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "lig_interspinale_midline_joints_spine_ligaments",
+      "structureId": "lig_interspinale",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 322.0 151.0 Q 322.0 128.0 338.0 128.0 Q 354.0 128.0 368.0 128.0 Q 382.0 128.0 383.0 155.0 Q 384.0 182.0 383.0 208.0 Q 382.0 234.0 367.0 231.0 Q 352.0 228.0 338.0 224.0 Q 324.0 220.0 323.0 197.0 Q 322.0 174.0 322.0 151.0 Z M 322.0 295.0 Q 322.0 272.0 338.0 272.0 Q 354.0 272.0 368.0 272.0 Q 382.0 272.0 383.0 299.0 Q 384.0 326.0 383.0 352.0 Q 382.0 378.0 367.0 375.0 Q 352.0 372.0 338.0 368.0 Q 324.0 364.0 323.0 341.0 Q 322.0 318.0 322.0 295.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 22,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 322,
+        "y": 128,
+        "width": 62,
+        "height": 250
+      },
+      "labelAnchor": {
+        "x": 354,
+        "y": 180
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "disci_intervertebrales_midline_joints_spine_ligaments",
+      "structureId": "disci_intervertebrales",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 107.0 149.0 Q 108.0 138.0 138.0 137.0 Q 168.0 136.0 197.0 137.0 Q 226.0 138.0 227.0 149.0 Q 228.0 160.0 227.0 171.0 Q 226.0 182.0 197.0 183.0 Q 168.0 184.0 138.0 183.0 Q 108.0 182.0 107.0 171.0 Q 106.0 160.0 107.0 149.0 Z",
+      "fillHex": "#7AB5CC",
+      "strokeHex": "#2F667E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 24,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 106,
+        "y": 136,
+        "width": 122,
+        "height": 48
+      },
+      "labelAnchor": {
+        "x": 167,
+        "y": 160
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "anulus_fibrosus_midline_joints_spine_ligaments",
+      "structureId": "anulus_fibrosus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 107.0 293.5 Q 108.0 282.0 138.0 281.0 Q 168.0 280.0 197.0 281.0 Q 226.0 282.0 227.0 293.5 Q 228.0 305.0 227.0 316.5 Q 226.0 328.0 197.0 329.0 Q 168.0 330.0 138.0 329.0 Q 108.0 328.0 107.0 316.5 Q 106.0 305.0 107.0 293.5 Z",
+      "fillHex": "#E5E0CE",
+      "strokeHex": "#2F667E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 24,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 106,
+        "y": 280,
+        "width": 122,
+        "height": 50
+      },
+      "labelAnchor": {
+        "x": 132,
+        "y": 305
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_flavum_midline_joints_spine_ligaments",
+      "structureId": "lig_flavum",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 274.0 142.0 Q 274.0 122.0 279.0 122.0 Q 284.0 122.0 289.0 124.0 Q 294.0 126.0 294.0 144.0 Q 294.0 162.0 294.0 180.0 Q 294.0 198.0 289.0 200.0 Q 284.0 202.0 279.0 201.0 Q 274.0 200.0 274.0 181.0 Q 274.0 162.0 274.0 142.0 Z M 274.0 286.0 Q 274.0 266.0 279.0 266.0 Q 284.0 266.0 289.0 268.0 Q 294.0 270.0 294.0 288.0 Q 294.0 306.0 294.0 324.0 Q 294.0 342.0 289.0 344.0 Q 284.0 346.0 279.0 345.0 Q 274.0 344.0 274.0 325.0 Q 274.0 306.0 274.0 286.0 Z",
+      "fillHex": "#EED27B",
+      "strokeHex": "#997A22",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 274,
+        "y": 122,
+        "width": 20,
+        "height": 224
+      },
+      "labelAnchor": {
+        "x": 284,
+        "y": 298
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_longitudinale_anterius_midline_joints_spine_ligaments",
+      "structureId": "lig_longitudinale_anterius",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 86.0 93.0 Q 86.0 26.0 97.0 26.0 Q 108.0 26.0 109.0 93.0 Q 110.0 160.0 110.0 232.0 Q 110.0 304.0 109.0 380.0 Q 108.0 456.0 97.0 456.0 Q 86.0 456.0 86.0 380.0 Q 86.0 304.0 86.0 232.0 Q 86.0 160.0 86.0 93.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 28,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 86,
+        "y": 26,
+        "width": 24,
+        "height": 430
+      },
+      "labelAnchor": {
+        "x": 96,
+        "y": 240
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_longitudinale_posterius_midline_joints_spine_ligaments",
+      "structureId": "lig_longitudinale_posterius",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 227.0 93.0 Q 226.0 26.0 234.0 26.0 Q 242.0 26.0 241.0 93.0 Q 240.0 160.0 241.0 232.0 Q 242.0 304.0 241.0 380.0 Q 240.0 456.0 233.0 456.0 Q 226.0 456.0 227.0 380.0 Q 228.0 304.0 228.0 232.0 Q 228.0 160.0 227.0 93.0 Z",
+      "fillHex": "#B8D6D1",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 28,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 226,
+        "y": 26,
+        "width": 16,
+        "height": 430
+      },
+      "labelAnchor": {
+        "x": 234,
+        "y": 240
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "articulationes_intervertebrales_midline_joints_spine_ligaments",
+      "structureId": "articulationes_intervertebrales",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 286.0 162.0 C 286.0 154.3 293.2 148.0 302.0 148.0 C 310.8 148.0 318.0 154.3 318.0 162.0 C 318.0 169.7 310.8 176.0 302.0 176.0 C 293.2 176.0 286.0 169.7 286.0 162.0 Z M 286.0 306.0 C 286.0 298.3 293.2 292.0 302.0 292.0 C 310.8 292.0 318.0 298.3 318.0 306.0 C 318.0 313.7 310.8 320.0 302.0 320.0 C 293.2 320.0 286.0 313.7 286.0 306.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 30,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 286,
+        "y": 148,
+        "width": 32,
+        "height": 172
+      },
+      "labelAnchor": {
+        "x": 302,
+        "y": 162
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "nucleus_pulposus_midline_joints_spine_ligaments",
+      "structureId": "nucleus_pulposus",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 142.0 305.0 C 142.0 297.3 156.3 291.0 174.0 291.0 C 191.7 291.0 206.0 297.3 206.0 305.0 C 206.0 312.7 191.7 319.0 174.0 319.0 C 156.3 319.0 142.0 312.7 142.0 305.0 Z",
+      "fillHex": "#6AC4DC",
+      "strokeHex": "#1E6F88",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 32,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 142,
+        "y": 291,
+        "width": 64,
+        "height": 28
+      },
+      "labelAnchor": {
+        "x": 174,
+        "y": 305
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}

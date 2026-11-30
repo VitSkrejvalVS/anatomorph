@@ -24,8 +24,9 @@ from typing import Dict, List, Set, Tuple
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 
 VALID_MODULES = {
-    # Anatomie (v1.0)
+    # Anatomie (v1.0 + Klouby a vazy)
     "skeletal": ("Kosterní soustava", 100),
+    "joints": ("Klouby a vazy", 45),
     "organs": ("Vnitřní orgány", 40),
     "arteries": ("Tepenná soustava", 60),
     "brain": ("Mozek", 40),
@@ -44,7 +45,7 @@ VALID_MODULES = {
     "molecular_biology": ("Molekulární biologie", 35),
 }
 
-ANATOMY_MODULES = {"skeletal", "organs", "arteries", "brain", "muscles", "nerves", "veins", "lymphatic"}
+ANATOMY_MODULES = {"skeletal", "joints", "organs", "arteries", "brain", "muscles", "nerves", "veins", "lymphatic"}
 
 VALID_REGIONS = {
     "whole_body", "head_neck", "thorax", "abdomen", "pelvis",

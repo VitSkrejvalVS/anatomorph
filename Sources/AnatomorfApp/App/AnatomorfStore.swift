@@ -209,13 +209,16 @@ public final class AnatomorfStore {
         studyState.activeRegion = region
         let filterRegion: AnatomicalRegionID? = (region == .wholeBody || module.domain == .microbiology) ? nil : region
         let plates = illustrationRepository.metadata(for: module, region: filterRegion)
-        let preferred = plates.first(where: { $0.perspective == .anterior || $0.perspective == .crossSection }) ?? plates.first
+        let preferred = plates.first(where: { $0.regionId == .wholeBody && $0.perspective == .anterior })
+            ?? plates.first(where: { $0.perspective == .anterior || $0.perspective == .crossSection })
+            ?? plates.first
         if let first = preferred {
             studyState.activeIllustrationId = first.id
             studyState.activeLayer = first.defaultLayer
             studyState.sexVariant = first.sexVariant
             let defaultPick: String? = {
                 if module == .skeletal && first.structureIds.contains("femur") { return "femur" }
+                if module == .joints && first.structureIds.contains("articulatio_genus") { return "articulatio_genus" }
                 if module == .organs && first.structureIds.contains("cor") { return "cor" }
                 if module == .arteries && first.structureIds.contains("aorta") { return "aorta" }
                 if module == .brain && first.structureIds.contains("lobus_frontalis") { return "lobus_frontalis" }

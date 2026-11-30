@@ -8,6 +8,7 @@ public struct QuizView: View {
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.horizontalSizeClass) private var hSizeClass
     @Environment(\.verticalSizeClass) private var vSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     @State private var transform = ViewportTransform()
     @State private var activeHint: QuizHint?
@@ -77,12 +78,19 @@ public struct QuizView: View {
                         }
                         Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(width: 1)
                         controlSidePanel
-                            .frame(width: hSizeClass == .regular ? 364 : 300)
+                            .frame(width: hSizeClass == .regular ? (dynamicTypeSize.isAccessibilitySize ? 404 : 364) : 300)
                             .background(AnatomorfTheme.lightboxSurface(for: colorScheme))
                     }
                 } else {
                     VStack(spacing: 0) {
-                        questionHeaderCard
+                        if dynamicTypeSize.isAccessibilitySize {
+                            ScrollView {
+                                questionHeaderCard
+                            }
+                            .frame(maxHeight: 280)
+                        } else {
+                            questionHeaderCard
+                        }
                         Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(height: 1)
                         illustrationStage
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -317,13 +325,14 @@ public struct QuizView: View {
     }
 
     private func clueRow(_ label: String, _ value: String) -> some View {
-        HStack(alignment: .firstTextBaseline, spacing: 6) {
+        AdaptiveAxisStack(horizontalAlignment: .firstTextBaseline, verticalAlignment: .leading, spacing: 4) {
             Text("\(label):")
                 .font(.caption.weight(.semibold))
                 .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
             Text(value)
                 .font(.caption)
                 .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
@@ -365,31 +374,34 @@ public struct QuizView: View {
                     ForEach(Array(processStageOrder.enumerated()), id: \.element) { position, stageIdx in
                         if stageIdx < stages.count {
                             let stage = stages[stageIdx]
-                            HStack(spacing: 12) {
-                                Text("\(position + 1).")
-                                    .font(AnatomorfTheme.dataFont(size: 13, weight: .bold))
-                                    .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
-                                    .frame(width: 24)
+                            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 10) {
+                                HStack(alignment: .top, spacing: 10) {
+                                    Text("\(position + 1).")
+                                        .font(AnatomorfTheme.dataFont(size: 13, weight: .bold))
+                                        .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
+                                        .frame(minWidth: 24, alignment: .leading)
 
-                                VStack(alignment: .leading, spacing: 3) {
-                                    Text(stage.titleCs)
-                                        .font(.subheadline.weight(.semibold))
-                                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                                    Text(stage.summaryCs)
-                                        .font(.caption)
-                                        .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                                        .fixedSize(horizontal: false, vertical: true)
+                                    VStack(alignment: .leading, spacing: 3) {
+                                        Text(stage.titleCs)
+                                            .font(.subheadline.weight(.semibold))
+                                            .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                            .fixedSize(horizontal: false, vertical: true)
+                                        Text(stage.summaryCs)
+                                            .font(.caption)
+                                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                            .fixedSize(horizontal: false, vertical: true)
+                                    }
                                 }
 
-                                Spacer()
+                                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
 
-                                HStack(spacing: 4) {
+                                HStack(spacing: 8) {
                                     Button {
                                         moveProcessStage(from: position, delta: -1)
                                     } label: {
                                         Image(systemName: "chevron.up")
                                             .font(.caption.weight(.bold))
-                                            .frame(width: 30, height: 30)
+                                            .frame(minWidth: 36, minHeight: 36)
                                             .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 6))
                                             .overlay(RoundedRectangle(cornerRadius: 6).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
                                     }
@@ -402,7 +414,7 @@ public struct QuizView: View {
                                     } label: {
                                         Image(systemName: "chevron.down")
                                             .font(.caption.weight(.bold))
-                                            .frame(width: 30, height: 30)
+                                            .frame(minWidth: 36, minHeight: 36)
                                             .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 6))
                                             .overlay(RoundedRectangle(cornerRadius: 6).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
                                     }
@@ -411,6 +423,7 @@ public struct QuizView: View {
                                     .accessibilityLabel("Posunout krok \(stage.titleCs) níže")
                                 }
                             }
+                            .frame(maxWidth: .infinity, alignment: .leading)
                             .padding(12)
                             .background(AnatomorfTheme.lightboxSurface(for: colorScheme), in: RoundedRectangle(cornerRadius: 9))
                             .overlay(RoundedRectangle(cornerRadius: 9).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
@@ -538,9 +551,9 @@ public struct QuizView: View {
         }()
 
         return VStack(alignment: .leading, spacing: 10) {
-            HStack {
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                 Text(qText)
-                Spacer()
+                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                 Text("Úspěšnost: \(accPercent) %")
             }
             .font(AnatomorfTheme.dataFont(size: 12))
@@ -554,11 +567,12 @@ public struct QuizView: View {
             if let q = engine.currentQuestion, let structure = engine.currentStructure {
                 let prompt = q.promptDisplay(for: structure)
                 VStack(alignment: .leading, spacing: 4) {
-                    HStack(spacing: 6) {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                         Text(promptHeaderLabel(for: q))
                             .font(.caption)
                             .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                        Spacer()
+                            .fixedSize(horizontal: false, vertical: true)
+                        if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                         Text(q.questionType.czechName)
                             .font(AnatomorfTheme.dataFont(size: 10, weight: .semibold))
                             .foregroundStyle(q.primaryModule.accentColor)
@@ -567,7 +581,7 @@ public struct QuizView: View {
                         .font(
                             (q.questionType == .identifyStructure && q.resolvedTerminology == .latin)
                                 ? AnatomorfTheme.latinFont(size: 24, weight: .semibold)
-                                : (q.questionType == .identifyStructure ? .system(size: 23, weight: .bold) : .system(size: 17.5, weight: .bold))
+                                : (q.questionType == .identifyStructure ? .title2.weight(.bold) : .headline.weight(.bold))
                         )
                         .tracking(-0.3)
                         .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
@@ -576,6 +590,7 @@ public struct QuizView: View {
                         Text(sec)
                             .font(AnatomorfTheme.latinFont(size: 16))
                             .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
                 .padding(.top, 4)
@@ -712,7 +727,7 @@ public struct QuizView: View {
     }
 
     private var actionButtonsRow: some View {
-        HStack(spacing: 8) {
+        AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
             Button {
                 activeHint = engine.requestHint(using: store.illustrationRepository)
                 stateTick += 1

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-11-29T12:43:52Z",
+  "generatedAt": "2026-11-29T15:37:20Z",
   "references": [
     {
       "id": "terminologia_anatomica",
@@ -1717,7 +1717,8 @@
     {
       "id": "disci_intervertebrales",
       "modules": [
-        "skeletal"
+        "skeletal",
+        "joints"
       ],
       "regionIds": [
         "spine"
@@ -1751,8 +1752,17 @@
         "vertebrae_lumbales",
         "vertebrae_thoracicae"
       ],
-      "childStructureIds": [],
+      "childStructureIds": [
+        "anulus_fibrosus",
+        "nucleus_pulposus"
+      ],
       "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "disci_intervertebrales_midline_joints_spine_ligaments"
+          ]
+        },
         {
           "illustrationId": "skeleton_spine_lateral",
           "pathIds": [
@@ -4198,7 +4208,8 @@
     {
       "id": "symphysis_pubica",
       "modules": [
-        "skeletal"
+        "skeletal",
+        "joints"
       ],
       "regionIds": [
         "pelvis"
@@ -4233,6 +4244,12 @@
       ],
       "childStructureIds": [],
       "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "symphysis_pubica_midline_joints_overview_anterior"
+          ]
+        },
         {
           "illustrationId": "skeleton_pelvis_anterior",
           "pathIds": [
@@ -6587,6 +6604,4062 @@
           "illustrationId": "skeleton_foot_superior",
           "pathIds": [
             "tuber_calcanei_right_skeleton_foot_superior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_temporomandibularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "head_neck"
+      ],
+      "names": {
+        "cs": "Čelistní kloub",
+        "la": "Articulatio temporomandibularis",
+        "en": "Temporomandibular joint"
+      },
+      "aliases": {
+        "cs": [
+          "TMK",
+          "Spánkočelistní kloub"
+        ],
+        "la": [
+          "Articulatio mandibularis"
+        ],
+        "en": [
+          "TMJ",
+          "Jaw joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Čelistní kloub (articulatio temporomandibularis) je párový složený kloub mezi hlavičkou dolní čelisti (mandibula) a kloubní jamkou spánkové kosti (os temporale), rozdělený vazivovým kloubním diskem (discus articularis)."
+      },
+      "function": {
+        "cs": "Umožňuje otevírání a zavírání úst, posun čelisti vpřed a vzad i žvýkací pohyby do stran."
+      },
+      "location": {
+        "cs": "Těsně před zevním zvukovodem na boční straně hlavy."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "mandibula",
+        "os_temporale",
+        "discus_articularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_temporomandibularis_right_joints_overview_anterior",
+            "articulatio_temporomandibularis_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_sternoclavicularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "thorax",
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Hrudně-klíční kloub",
+        "la": "Articulatio sternoclavicularis",
+        "en": "Sternoclavicular joint"
+      },
+      "aliases": {
+        "cs": [
+          "SC kloub",
+          "Klíčnohrudní kloub"
+        ],
+        "la": [],
+        "en": [
+          "SC joint"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Hrudně-klíční kloub (articulatio sternoclavicularis) je jediné kostěné kloubní spojení pletence horní končetiny s osovým skeletem, opatřené vnitřním kloubním diskem (discus articularis)."
+      },
+      "function": {
+        "cs": "Přenáší síly z horní končetiny na hrudní koš a umožňuje elevaci, depresi, protrakci a retrakci ramene."
+      },
+      "location": {
+        "cs": "V horní přední části hrudníku mezi rukojetí hrudní kosti a vnitřním koncem klíční kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "sternum",
+        "clavicula",
+        "discus_articularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_sternoclavicularis_right_joints_overview_anterior",
+            "articulatio_sternoclavicularis_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_acromioclavicularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb",
+        "thorax"
+      ],
+      "names": {
+        "cs": "Nadpažkově-klíční kloub",
+        "la": "Articulatio acromioclavicularis",
+        "en": "Acromioclavicular joint"
+      },
+      "aliases": {
+        "cs": [
+          "AC kloub",
+          "Akromioklavikulární kloub"
+        ],
+        "la": [],
+        "en": [
+          "AC joint"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Nadpažkově-klíční kloub (articulatio acromioclavicularis) je plochý kloub spojující zevní konec klíční kosti (clavicula) s nadpažkem lopatky (acromion)."
+      },
+      "function": {
+        "cs": "Umožňuje jemné klouzavé a rotační pohyby lopatky při vzpažování a stabilizuje klenbu ramene."
+      },
+      "location": {
+        "cs": "Na horním zevním vrcholu ramene, přímo pod kůží."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "clavicula",
+        "acromion",
+        "lig_acromioclaviculare",
+        "lig_coracoclaviculare"
+      ],
+      "childStructureIds": [
+        "lig_acromioclaviculare",
+        "lig_coracoclaviculare"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_acromioclavicularis_right_joints_overview_anterior",
+            "articulatio_acromioclavicularis_left_joints_overview_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "articulatio_acromioclavicularis_right_joints_shoulder_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_humeri",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Ramenní kloub",
+        "la": "Articulatio humeri",
+        "en": "Glenohumeral (shoulder) joint"
+      },
+      "aliases": {
+        "cs": [
+          "Glenohumerální kloub"
+        ],
+        "la": [
+          "Articulatio glenohumeralis"
+        ],
+        "en": [
+          "Shoulder joint",
+          "GH joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Ramenní kloub (articulatio humeri) je kulovitý volný kloub spojující kulovitou hlavici pažní kosti (caput humeri) s mělkou kloubní jamkou lopatky (cavitas glenoidalis) prohloubenou chrupavčitým lemem."
+      },
+      "function": {
+        "cs": "Poskytuje největší rozsah pohybu ze všech kloubů lidského těla ve všech třech osách (flexe, extenze, abdukce, addukce, rotace, cirkumdukce)."
+      },
+      "location": {
+        "cs": "V pletenci horní končetiny na přechodu hrudníku a paže."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "humerus",
+        "scapula",
+        "cavitas_glenoidalis",
+        "labrum_glenoidale",
+        "ligg_glenohumeralia"
+      ],
+      "childStructureIds": [
+        "labrum_glenoidale",
+        "lig_coracoacromiale",
+        "ligg_glenohumeralia",
+        "tendo_capitis_longi_bicipitis",
+        "tendo_m_supraspinati",
+        "bursa_subacromialis"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_humeri_right_joints_overview_anterior",
+            "articulatio_humeri_left_joints_overview_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "articulatio_humeri_right_joints_shoulder_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_cubiti",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Loketní kloub",
+        "la": "Articulatio cubiti",
+        "en": "Elbow joint"
+      },
+      "aliases": {
+        "cs": [
+          "Loket"
+        ],
+        "la": [],
+        "en": [
+          "Cubital joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Loketní kloub (articulatio cubiti) je složený kloub se společným kloubním pouzdrem zahrnující skloubení pažní kosti s loketní (articulatio humeroulnaris), pažní s vřetenní (articulatio humeroradialis) a proximální radioulnární spojení."
+      },
+      "function": {
+        "cs": "Zajišťuje ohyb a natažení předloktí (kladkový pohyb) a otáčení předloktí v pronaci a supinaci."
+      },
+      "location": {
+        "cs": "Na rozhraní paže a předloktí."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "humerus",
+        "ulna",
+        "radius",
+        "lig_anulare_radii",
+        "lig_collaterale_ulnare",
+        "lig_collaterale_radiale"
+      ],
+      "childStructureIds": [
+        "lig_anulare_radii",
+        "lig_collaterale_ulnare",
+        "lig_collaterale_radiale",
+        "membrana_interossea_antebrachii"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_elbow_anterior",
+          "pathIds": [
+            "articulatio_cubiti_right_joints_elbow_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_cubiti_right_joints_overview_anterior",
+            "articulatio_cubiti_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_radiocarpea",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb",
+        "hand"
+      ],
+      "names": {
+        "cs": "Zápěstní kloub",
+        "la": "Articulatio radiocarpea",
+        "en": "Radiocarpal (wrist) joint"
+      },
+      "aliases": {
+        "cs": [
+          "Zápěstí",
+          "Vřetenně-zápěstní kloub"
+        ],
+        "la": [],
+        "en": [
+          "Wrist joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Zápěstní kloub (articulatio radiocarpea) je elipsovitý kloub mezi distálním koncem vřetenní kosti, kloubním diskem (TFCC) a proximální řadou zápěstních kůstek (os scaphoideum, os lunatum, os triquetrum)."
+      },
+      "function": {
+        "cs": "Umožňuje dlaňovou a hřbetní flexi zápěstí a úklony k palcové (radiální) a malíkové (ulnární) straně."
+      },
+      "location": {
+        "cs": "Na přechodu předloktí a kořene ruky."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "radius",
+        "os_scaphoideum",
+        "os_lunatum",
+        "discus_articularis_radioulnaris",
+        "retinaculum_flexorum"
+      ],
+      "childStructureIds": [
+        "retinaculum_flexorum",
+        "discus_articularis_radioulnaris",
+        "lig_collaterale_carpi_radiale",
+        "lig_collaterale_carpi_ulnare"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_radiocarpea_right_joints_overview_anterior",
+            "articulatio_radiocarpea_left_joints_overview_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_wrist_anterior",
+          "pathIds": [
+            "articulatio_radiocarpea_right_joints_wrist_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulationes_manus",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "hand"
+      ],
+      "names": {
+        "cs": "Klouby ruky",
+        "la": "Articulationes manus",
+        "en": "Joints of the hand"
+      },
+      "aliases": {
+        "cs": [
+          "Klouby prstů a záprstí"
+        ],
+        "la": [
+          "Articulationes intercarpales et digitorum manus"
+        ],
+        "en": [
+          "Hand joints",
+          "MCP and IP joints"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Klouby ruky (articulationes manus) zahrnují mezizápěstní, zápěstně-záprstní (včetně sedlového kloubu palce), záprstně-článkové (MCP) a mezičlánkové klouby prstů (PIP, DIP)."
+      },
+      "function": {
+        "cs": "Zajišťují jemnou motoriku, úchop a opozici palce nezbytnou pro manipulaci s předměty."
+      },
+      "location": {
+        "cs": "V oblasti zápěstí, dlaně a článků prstů ruky."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "ossa_carpi",
+        "ossa_metacarpi",
+        "articulatio_radiocarpea"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulationes_manus_right_joints_overview_anterior",
+            "articulationes_manus_left_joints_overview_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_wrist_anterior",
+          "pathIds": [
+            "articulationes_manus_right_joints_wrist_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulationes_intervertebrales",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Meziobratlové klouby",
+        "la": "Articulationes zygapophysiales",
+        "en": "Zygapophysial (facet) joints"
+      },
+      "aliases": {
+        "cs": [
+          "Facetové klouby",
+          "Klouby páteře"
+        ],
+        "la": [
+          "Articulationes intervertebrales"
+        ],
+        "en": [
+          "Facet joints",
+          "Intervertebral joints"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Meziobratlové klouby (articulationes zygapophysiales, též articulationes intervertebrales) jsou párové synoviální klouby mezi kloubními výběžky sousedních obratlů doplňující pružné spojení meziobratlovými ploténkami."
+      },
+      "function": {
+        "cs": "Řídí směr a rozsah pohybů páteře (předklon, záklon, úklon, rotace) a chrání míchu před posunem obratlů."
+      },
+      "location": {
+        "cs": "Podél celé zadní části páteře mezi sousedními oblouky obratlů."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "vertebrae_cervicales",
+        "vertebrae_thoracicae",
+        "vertebrae_lumbales",
+        "disci_intervertebrales"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulationes_intervertebrales_midline_joints_overview_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "articulationes_intervertebrales_midline_joints_spine_ligaments"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_sacroiliaca",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "spine"
+      ],
+      "names": {
+        "cs": "Křížokyčelní kloub",
+        "la": "Articulatio sacroiliaca",
+        "en": "Sacroiliac joint"
+      },
+      "aliases": {
+        "cs": [
+          "SI kloub",
+          "Sakroiliakální skloubení"
+        ],
+        "la": [],
+        "en": [
+          "SI joint"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Křížokyčelní kloub (articulatio sacroiliaca) je tuhý kloub (amfiartróza) spojující uškovité plochy kosti křížové (os sacrum) a kosti kyčelní (os ilium), zpevněný mimořádně silnými vazy."
+      },
+      "function": {
+        "cs": "Přenáší hmotnost trupu z páteře na pánevní pletenec a dolní končetiny a tlumí otřesy při chůzi."
+      },
+      "location": {
+        "cs": "V zadní části pánve po obou stranách kosti křížové."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "os_sacrum",
+        "os_ilium",
+        "symphysis_pubica"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_sacroiliaca_right_joints_overview_anterior",
+            "articulatio_sacroiliaca_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_coxae",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Kyčelní kloub",
+        "la": "Articulatio coxae",
+        "en": "Hip joint"
+      },
+      "aliases": {
+        "cs": [
+          "Kyčel"
+        ],
+        "la": [
+          "Articulatio coxofemoralis"
+        ],
+        "en": [
+          "Coxofemoral joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Kyčelní kloub (articulatio coxae) je hluboký kulovitý omezený kloub (enartróza), v němž kulovitá hlavice stehenní kosti pevně zapadá do hluboké kloubní jamky pánevní kosti (acetabulum)."
+      },
+      "function": {
+        "cs": "Nese váhu těla ve stoji i při chůzi a zároveň umožňuje všestranný pohyb stehna při vysoké stabilitě."
+      },
+      "location": {
+        "cs": "Na bočním rozhraní pánve a stehna."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "femur",
+        "acetabulum",
+        "labrum_acetabulare",
+        "lig_iliofemorale",
+        "lig_capitis_femoris"
+      ],
+      "childStructureIds": [
+        "labrum_acetabulare",
+        "lig_capitis_femoris",
+        "lig_iliofemorale",
+        "lig_pubofemorale",
+        "lig_ischiofemorale",
+        "lig_transversum_acetabuli"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_anterior",
+          "pathIds": [
+            "articulatio_coxae_right_joints_hip_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_coxae_right_joints_overview_anterior",
+            "articulatio_coxae_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_genus",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Kolenní kloub",
+        "la": "Articulatio genus",
+        "en": "Knee joint"
+      },
+      "aliases": {
+        "cs": [
+          "Koleno"
+        ],
+        "la": [],
+        "en": [
+          "Tibiofemoral joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Kolenní kloub (articulatio genus) je největší a nejsložitější kloub lidského těla spojující stehenní kost (femur), holenní kost (tibia) a čéšku (patella), vyrovnaný menisky a stabilizovaný zkříženými a postranními vazy."
+      },
+      "function": {
+        "cs": "Umožňuje ohyb a natažení bérce, v ohnutí i omezenou rotaci a přenáší obrovské zatížení při chůzi a běhu."
+      },
+      "location": {
+        "cs": "Na přechodu stehna a bérce na dolní končetině."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "femur",
+        "tibia",
+        "patella",
+        "lig_cruciatum_anterius",
+        "lig_cruciatum_posterius",
+        "meniscus_medialis",
+        "meniscus_lateralis"
+      ],
+      "childStructureIds": [
+        "lig_cruciatum_anterius",
+        "lig_cruciatum_posterius",
+        "lig_collaterale_tibiale",
+        "lig_collaterale_fibulare",
+        "meniscus_medialis",
+        "meniscus_lateralis",
+        "lig_transversum_genus",
+        "lig_patellae",
+        "tendo_m_quadricipitis",
+        "corpus_adiposum_infrapatellare",
+        "bursa_suprapatellaris"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "articulatio_genus_right_joints_knee_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_genus_right_joints_overview_anterior",
+            "articulatio_genus_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulatio_talocruralis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb",
+        "foot"
+      ],
+      "names": {
+        "cs": "Hlezenní kloub",
+        "la": "Articulatio talocruralis",
+        "en": "Ankle (talocrural) joint"
+      },
+      "aliases": {
+        "cs": [
+          "Kotník",
+          "Horní zánártní kloub"
+        ],
+        "la": [],
+        "en": [
+          "Ankle joint"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Hlezenní kloub (articulatio talocruralis) je kladkový kloub tvořený vidlicí z vnitřního a zevního kotníku (tibia a fibula) objímající kladku hlezenní kosti (trochlea tali)."
+      },
+      "function": {
+        "cs": "Zajišťuje plantární flexi (propnutí špičky) a dorzální flexi (přitahování nohy) při chůzi, běhu a stoji."
+      },
+      "location": {
+        "cs": "Na přechodu bérce a nohy v oblasti kotníků."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "tibia",
+        "fibula",
+        "talus",
+        "lig_talofibulare_anterius",
+        "lig_deltoideum"
+      ],
+      "childStructureIds": [
+        "lig_talofibulare_anterius",
+        "lig_calcaneofibulare",
+        "lig_talofibulare_posterius",
+        "lig_deltoideum",
+        "syndesmosis_tibiofibularis"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "articulatio_talocruralis_right_joints_ankle_lateral"
+          ]
+        },
+        {
+          "illustrationId": "joints_ankle_medial",
+          "pathIds": [
+            "articulatio_talocruralis_right_joints_ankle_medial"
+          ]
+        },
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulatio_talocruralis_right_joints_overview_anterior",
+            "articulatio_talocruralis_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "articulationes_pedis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "foot"
+      ],
+      "names": {
+        "cs": "Klouby nohy",
+        "la": "Articulationes pedis",
+        "en": "Joints of the foot"
+      },
+      "aliases": {
+        "cs": [
+          "Klouby chodidla a prstů nohy"
+        ],
+        "la": [
+          "Articulatio subtalaris et articulationes digitorum pedis"
+        ],
+        "en": [
+          "Foot joints",
+          "Subtalar and MTP joints"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Klouby nohy (articulationes pedis) zahrnují dolní zánártní kloub (articulatio subtalaris), Chopartův a Lisfrancův kloubní spoj i klouby prstů nohy."
+      },
+      "function": {
+        "cs": "Umožňují inverzi a everzi nohy, přizpůsobení nerovnému terénu a pružné odvíjení chodidla při kroku."
+      },
+      "location": {
+        "cs": "V oblasti nártu, klenby chodidla a prstů nohy."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "calcaneus",
+        "talus",
+        "ossa_tarsi",
+        "ossa_metatarsi",
+        "articulatio_talocruralis"
+      ],
+      "childStructureIds": [
+        "lig_calcaneonaviculare_plantare"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_overview_anterior",
+          "pathIds": [
+            "articulationes_pedis_right_joints_overview_anterior",
+            "articulationes_pedis_left_joints_overview_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "cartilago_articularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Kloubní chrupavka",
+        "la": "Cartilago articularis",
+        "en": "Articular cartilage"
+      },
+      "aliases": {
+        "cs": [
+          "Hyalinní kloubní chrupavka"
+        ],
+        "la": [
+          "Cartilago hyalina articularis"
+        ],
+        "en": [
+          "Hyaline joint cartilage"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Kloubní chrupavka (cartilago articularis) je hladká, lesklá vrstva hyalinní chrupavky bez cév a nervů, která pokrývá styčné kloubní plochy kostí v synoviálním kloubu."
+      },
+      "function": {
+        "cs": "Minimalizuje tření při pohybu, rozkládá tlakové síly a tlumí mechanické nárazy; vyživuje se difuzí ze synoviální tekutiny."
+      },
+      "location": {
+        "cs": "Na kloubních koncích (epifýzách) kostí uvnitř každého synoviálního kloubu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "cavitas_articularis",
+        "capsula_articularis",
+        "femur",
+        "tibia"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_coronal",
+          "pathIds": [
+            "cartilago_articularis_midline_joints_hip_coronal"
+          ]
+        },
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "cartilago_articularis_midline_joints_knee_sagittal"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "cartilago_articularis_midline_joints_shoulder_coronal"
+          ]
+        },
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "cartilago_articularis_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "cavitas_articularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Kloubní dutina",
+        "la": "Cavitas articularis",
+        "en": "Articular (joint) cavity"
+      },
+      "aliases": {
+        "cs": [
+          "Kloubní štěrbina",
+          "Synoviální tekutina"
+        ],
+        "la": [
+          "Synovia"
+        ],
+        "en": [
+          "Joint space",
+          "Synovial cavity"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Kloubní dutina (cavitas articularis) je uzavřený kapilární prostor mezi kloubními plochami ohraničený kloubním pouzdrem a vyplněný tenkou vrstvou vazké synoviální tekutiny (synovia)."
+      },
+      "function": {
+        "cs": "Promazává kloubní chrupavky, snižuje tření na minimum, vyživuje chondrocyty a podtlakem udržuje kosti v kontaktu."
+      },
+      "location": {
+        "cs": "Uvnitř kloubního pouzdra mezi styčnými chrupavkami kostí."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "cartilago_articularis",
+        "membrana_synovialis",
+        "capsula_articularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_coronal",
+          "pathIds": [
+            "cavitas_articularis_midline_joints_hip_coronal"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "cavitas_articularis_midline_joints_shoulder_coronal"
+          ]
+        },
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "cavitas_articularis_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "membrana_synovialis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Synoviální membrána",
+        "la": "Membrana synovialis",
+        "en": "Synovial membrane"
+      },
+      "aliases": {
+        "cs": [
+          "Výstelka kloubního pouzdra",
+          "Synovie"
+        ],
+        "la": [
+          "Stratum synoviale"
+        ],
+        "en": [
+          "Synovium"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Synoviální membrána (membrana synovialis) je tenká, bohatě prokrvená vnitřní vrstva kloubního pouzdra tvořící řasy a klky obrácené do kloubní dutiny."
+      },
+      "function": {
+        "cs": "Tvoří a vstřebává kloubní maz (synovii) bohatý na kyselinu hyaluronovou a odstraňuje buněčný odpad fagocytózou."
+      },
+      "location": {
+        "cs": "Vnitřní povrch kloubního pouzdra synoviálního kloubu mimo oblasti kryté chrupavkou."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "capsula_articularis",
+      "relatedStructureIds": [
+        "capsula_articularis",
+        "cavitas_articularis",
+        "membrana_fibrosa"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "membrana_synovialis_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "membrana_fibrosa",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Vazivová vrstva pouzdra",
+        "la": "Membrana fibrosa",
+        "en": "Fibrous layer of joint capsule"
+      },
+      "aliases": {
+        "cs": [
+          "Zevní vrstva pouzdra"
+        ],
+        "la": [
+          "Stratum fibrosum"
+        ],
+        "en": [
+          "Fibrous capsule"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Vazivová vrstva kloubního pouzdra (membrana fibrosa) je pevný zevní obal tvořený hustým kolagenním vazivem, který plynule přechází do okostice (periosteum) přilehlých kostí."
+      },
+      "function": {
+        "cs": "Mechanicky chrání a stabilizuje kloub, brání nadměrným pohybům a obsahuje proprioceptory vnímající polohu kloubu."
+      },
+      "location": {
+        "cs": "Zevní plášť kloubního pouzdra upínající se k okrajům kloubních ploch."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "capsula_articularis",
+      "relatedStructureIds": [
+        "capsula_articularis",
+        "membrana_synovialis",
+        "periosteum"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "membrana_fibrosa_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "capsula_articularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Kloubní pouzdro",
+        "la": "Capsula articularis",
+        "en": "Articular capsule"
+      },
+      "aliases": {
+        "cs": [
+          "Kloubní obal"
+        ],
+        "la": [],
+        "en": [
+          "Joint capsule"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Kloubní pouzdro (capsula articularis) je dvouvrstevný vazivový rukávec (zevní membrana fibrosa a vnitřní membrana synovialis), který hermeticky uzavírá kloubní dutinu."
+      },
+      "function": {
+        "cs": "Spojuje kloubní konce kostí, uzavírá synoviální tekutinu uvnitř kloubu a zajišťuje pasivní stabilitu i propriocepci."
+      },
+      "location": {
+        "cs": "Obepíná celý obvod synoviálního kloubu mezi okraji obou kostí."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "membrana_fibrosa",
+        "membrana_synovialis",
+        "cavitas_articularis"
+      ],
+      "childStructureIds": [
+        "membrana_synovialis",
+        "membrana_fibrosa"
+      ],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_coronal",
+          "pathIds": [
+            "capsula_articularis_midline_joints_hip_coronal"
+          ]
+        },
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "capsula_articularis_midline_joints_knee_sagittal"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "capsula_articularis_midline_joints_shoulder_coronal"
+          ]
+        },
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "capsula_articularis_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "bursa_synovialis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Tíhový váček (burza)",
+        "la": "Bursa synovialis",
+        "en": "Synovial bursa"
+      },
+      "aliases": {
+        "cs": [
+          "Burza",
+          "Kloubní váček"
+        ],
+        "la": [],
+        "en": [
+          "Bursa"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Tíhový váček (bursa synovialis) je plochý váček vystlaný synoviální membránou a naplněný malým množstvím synoviální tekutiny v místech zvýšeného tření kolem kloubů."
+      },
+      "function": {
+        "cs": "Snižuje tření mezi šlachami, svaly, kůží a vystupujícími kostními hrboly při pohybu kloubu."
+      },
+      "location": {
+        "cs": "V okolí velkých kloubů (např. kolene, ramene, lokte a kyčle) mezi šlachou a kostí."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "membrana_synovialis",
+        "bursa_suprapatellaris",
+        "bursa_subacromialis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "bursa_synovialis_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "periosteum",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Okostice",
+        "la": "Periosteum",
+        "en": "Periosteum"
+      },
+      "aliases": {
+        "cs": [
+          "Periost"
+        ],
+        "la": [],
+        "en": [
+          "Bone membrane"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Okostice (periosteum) je pevně přiléhající vazivová blána pokrývající povrch kosti všude mimo plochy kryté kloubní chrupavkou; plynule navazuje na vazivovou vrstvu kloubního pouzdra."
+      },
+      "function": {
+        "cs": "Vyživuje kost cévami, zajišťuje růst kosti do tloušťky, hojení zlomenin a slouží k pevnému úponu šlach a vazů."
+      },
+      "location": {
+        "cs": "Na zevním povrchu kostí těsně až po okraj kloubní chrupavky."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "membrana_fibrosa",
+        "cartilago_articularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "periosteum_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "discus_articularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb",
+        "head_neck"
+      ],
+      "names": {
+        "cs": "Kloubní disk",
+        "la": "Discus articularis",
+        "en": "Articular disc"
+      },
+      "aliases": {
+        "cs": [
+          "Kloubní ploténka"
+        ],
+        "la": [],
+        "en": [
+          "Intra-articular disc"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Kloubní disk (discus articularis) je destička z vazivové chrupavky vložená mezi nestejně tvarované kloubní plochy, která zcela rozděluje kloubní dutinu na dva oddíly."
+      },
+      "function": {
+        "cs": "Vyrovnává inkongruenci kostí, rovnoměrně rozkládá tlak a umožňuje kombinované klouzavé i otáčivé pohyby."
+      },
+      "location": {
+        "cs": "Uvnitř vybraných kloubů (čelistní, hrudně-klíční a distální radioulnární kloub)."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "articulatio_temporomandibularis",
+        "articulatio_sternoclavicularis",
+        "discus_articularis_radioulnaris"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_synovial_section",
+          "pathIds": [
+            "discus_articularis_midline_joints_synovial_section"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_cruciatum_anterius",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Přední zkřížený vaz (ACL)",
+        "la": "Ligamentum cruciatum anterius",
+        "en": "Anterior cruciate ligament"
+      },
+      "aliases": {
+        "cs": [
+          "ACL",
+          "Přední křížový vaz"
+        ],
+        "la": [
+          "LCA"
+        ],
+        "en": [
+          "ACL"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Přední zkřížený vaz (ligamentum cruciatum anterius, ACL) je silný nitrokloubní vaz probíhající šikmo z předního mezihrbolového pole holenní kosti dozadu a nahoru na vnitřní plochu zevního kondylu stehenní kosti."
+      },
+      "function": {
+        "cs": "Brání posunu holenní kosti dopředu vůči stehenní kosti a stabilizuje koleno při rotačních pohybech."
+      },
+      "location": {
+        "cs": "Uvnitř mezikondylové jámy kolenního kloubu před zadním zkříženým vazem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "articulatio_genus",
+        "lig_cruciatum_posterius",
+        "femur",
+        "tibia"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "lig_cruciatum_anterius_right_joints_knee_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "lig_cruciatum_anterius_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_cruciatum_posterius",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Zadní zkřížený vaz (PCL)",
+        "la": "Ligamentum cruciatum posterius",
+        "en": "Posterior cruciate ligament"
+      },
+      "aliases": {
+        "cs": [
+          "PCL",
+          "Zadní křížový vaz"
+        ],
+        "la": [
+          "LCP"
+        ],
+        "en": [
+          "PCL"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Zadní zkřížený vaz (ligamentum cruciatum posterius, PCL) je nejmohutnější nitrokloubní vaz kolene, jdoucí ze zadního pole holenní kosti šikmo dopředu a nahoru na boční plochu vnitřního kondylu stehenní kosti."
+      },
+      "function": {
+        "cs": "Brání posunu holenní kosti dozadu vůči stehenní kosti, zejména při ohnutém koleni a chůzi ze schodů."
+      },
+      "location": {
+        "cs": "V zadní části mezikondylové jámy kolenního kloubu, kříží přední zkřížený vaz."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "articulatio_genus",
+        "lig_cruciatum_anterius",
+        "femur",
+        "tibia"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "lig_cruciatum_posterius_right_joints_knee_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "lig_cruciatum_posterius_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_collaterale_tibiale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Vnitřní postranní vaz kolene (MCL)",
+        "la": "Ligamentum collaterale tibiale",
+        "en": "Tibial (medial) collateral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "MCL",
+          "Mediální kolaterální vaz"
+        ],
+        "la": [],
+        "en": [
+          "MCL",
+          "Medial collateral ligament"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Vnitřní postranní vaz kolene (ligamentum collaterale tibiale, MCL) je široký plochý pás vaziva spojující vnitřní epikondyl stehenní kosti s vnitřní plochou holenní kosti; hlubokou vrstvou pevně srůstá s vnitřním meniskem."
+      },
+      "function": {
+        "cs": "Zajišťuje stabilitu kolene proti vybočení do strany (valgozitě) a omezuje zevní rotaci bérce."
+      },
+      "location": {
+        "cs": "Na vnitřní (mediální) straně kolenního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "articulatio_genus",
+        "meniscus_medialis",
+        "femur",
+        "tibia"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "lig_collaterale_tibiale_right_joints_knee_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_collaterale_fibulare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Zevní postranní vaz kolene (LCL)",
+        "la": "Ligamentum collaterale fibulare",
+        "en": "Fibular (lateral) collateral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "LCL",
+          "Laterální kolaterální vaz"
+        ],
+        "la": [],
+        "en": [
+          "LCL",
+          "Lateral collateral ligament"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Zevní postranní vaz kolene (ligamentum collaterale fibulare, LCL) je pevný oblý provazec probíhající od zevního epikondylu stehenní kosti k hlavičce lýtkové kosti (fibula), oddělený od zevního menisku."
+      },
+      "function": {
+        "cs": "Brání vbočení kolene (varozitě) a přispívá k posterolaterální stabilitě nataženého kolene."
+      },
+      "location": {
+        "cs": "Na zevní (laterální) straně kolenního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "articulatio_genus",
+        "meniscus_lateralis",
+        "femur",
+        "fibula"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "lig_collaterale_fibulare_right_joints_knee_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "meniscus_medialis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Vnitřní meniskus",
+        "la": "Meniscus medialis",
+        "en": "Medial meniscus"
+      },
+      "aliases": {
+        "cs": [
+          "Mediální meniskus"
+        ],
+        "la": [],
+        "en": [
+          "Inner meniscus"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Vnitřní meniskus (meniscus medialis) je poloměsíčitá destička z vazivové chrupavky tvaru otevřeného písmene C, která je po obvodu pevně srostlá s kloubním pouzdrem a vnitřním postranním vazem."
+      },
+      "function": {
+        "cs": "Prohlubuje kloubní jamku holenní kosti, tlumí nárazy a roznáší zátěž; pro svou menší pohyblivost bývá častěji poraněn."
+      },
+      "location": {
+        "cs": "Na vnitřní polovině kloubní plochy horního konce holenní kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "articulatio_genus",
+        "meniscus_lateralis",
+        "lig_collaterale_tibiale",
+        "tibia"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "meniscus_medialis_right_joints_knee_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "meniscus_medialis_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "meniscus_lateralis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Zevní meniskus",
+        "la": "Meniscus lateralis",
+        "en": "Lateral meniscus"
+      },
+      "aliases": {
+        "cs": [
+          "Laterální meniskus"
+        ],
+        "la": [],
+        "en": [
+          "Outer meniscus"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Zevní meniskus (meniscus lateralis) je téměř kruhovitá destička z vazivové chrupavky tvaru písmene O, která není srostlá se zevním postranním vazem a má větší pohyblivost než vnitřní meniskus."
+      },
+      "function": {
+        "cs": "Vyrovnává zakřivení zevního kondylu stehenní kosti, vstřebává rázy a stabilizuje koleno při rotaci."
+      },
+      "location": {
+        "cs": "Na zevní polovině kloubní plochy horního konce holenní kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "articulatio_genus",
+        "meniscus_medialis",
+        "lig_collaterale_fibulare",
+        "tibia"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "meniscus_lateralis_right_joints_knee_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_transversum_genus",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Příčný vaz kolene",
+        "la": "Ligamentum transversum genus",
+        "en": "Transverse ligament of knee"
+      },
+      "aliases": {
+        "cs": [
+          "Mezimeniskový vaz"
+        ],
+        "la": [],
+        "en": [
+          "Intermeniscal ligament"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Příčný vaz kolene (ligamentum transversum genus) je tenký příčný vazivový proužek spojující přední rohy vnitřního a zevního menisku."
+      },
+      "function": {
+        "cs": "Synchronizuje posun obou menisků při ohýbání a natahování kolenního kloubu."
+      },
+      "location": {
+        "cs": "V přední části kolenního kloubu těsně pod Hoffovým tukovým tělesem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "meniscus_medialis",
+        "meniscus_lateralis",
+        "articulatio_genus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_anterior",
+          "pathIds": [
+            "lig_transversum_genus_right_joints_knee_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_patellae",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Čéškový vaz",
+        "la": "Ligamentum patellae",
+        "en": "Patellar ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Patelární šlacha",
+          "Patelární vaz"
+        ],
+        "la": [],
+        "en": [
+          "Patellar tendon"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Čéškový vaz (ligamentum patellae) je mimořádně silný plochý vaz představující pokračování šlachy čtyřhlavého svalu stehenního od dolního hrotu čéšky (patella) na drsnatinu holenní kosti (tuberositas tibiae)."
+      },
+      "function": {
+        "cs": "Přenáší sílu čtyřhlavého svalu stehenního na bérec při natahování kolene; vyvolává se přes něj patelární reflex."
+      },
+      "location": {
+        "cs": "Na přední straně kolene těsně pod čéškou."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "patella",
+        "tibia",
+        "tendo_m_quadricipitis",
+        "articulatio_genus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "lig_patellae_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "tendo_m_quadricipitis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Šlacha čtyřhlavého svalu stehenního",
+        "la": "Tendo musculi quadricipitis femoris",
+        "en": "Quadriceps tendon"
+      },
+      "aliases": {
+        "cs": [
+          "Šlacha kvadricepsu"
+        ],
+        "la": [
+          "Tendo quadricipitis"
+        ],
+        "en": [
+          "Quadriceps femoris tendon"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Šlacha čtyřhlavého svalu stehenního (tendo musculi quadricipitis femoris) je mohutná společná úponová šlacha všech čtyř hlav kvadricepsu upínající se na horní okraj čéšky (basis patellae)."
+      },
+      "function": {
+        "cs": "Přenáší extenzní sílu stehna přes čéšku jako kladku do čéškového vazu a chrání přední část kolene."
+      },
+      "location": {
+        "cs": "Těsně nad horním okrajem čéšky na přední straně dolního stehna."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "m_quadriceps_femoris",
+        "patella",
+        "lig_patellae",
+        "bursa_suprapatellaris"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "tendo_m_quadricipitis_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "corpus_adiposum_infrapatellare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Hoffovo tukové těleso",
+        "la": "Corpus adiposum infrapatellare",
+        "en": "Infrapatellar fat pad"
+      },
+      "aliases": {
+        "cs": [
+          "Podčéškové tukové těleso"
+        ],
+        "la": [],
+        "en": [
+          "Hoffa's fat pad"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Hoffovo tukové těleso (corpus adiposum infrapatellare) je polštářek z pružné tukové tkáně vyplňující prostor za čéškovým vazem uvnitř kolenního kloubu mimo synoviální dutinu."
+      },
+      "function": {
+        "cs": "Vyplňuje měnící se prostor při pohybu kolene, chrání přední struktury před útlakem a roznáší synoviální tekutinu."
+      },
+      "location": {
+        "cs": "V přední dolní části kolenního kloubu přímo za čéškovým vazem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "lig_patellae",
+        "patella",
+        "articulatio_genus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "corpus_adiposum_infrapatellare_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "bursa_suprapatellaris",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Nadčéškový tíhový váček",
+        "la": "Bursa suprapatellaris",
+        "en": "Suprapatellar bursa"
+      },
+      "aliases": {
+        "cs": [
+          "Suprapatelární burza",
+          "Suprapatelární recesus"
+        ],
+        "la": [],
+        "en": [
+          "Suprapatellar pouch"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Nadčéškový tíhový váček (bursa suprapatellaris) je rozsáhlá synoviální výchlipka komunikující s dutinou kolenního kloubu, uložená mezi šlachou kvadricepsu a přední plochou stehenní kosti."
+      },
+      "function": {
+        "cs": "Umožňuje hladký skluz šlachy čtyřhlavého svalu při ohýbání kolene a pojímá výpotek při zánětu kolene."
+      },
+      "location": {
+        "cs": "Nad horním okrajem čéšky pod šlachou čtyřhlavého svalu stehenního."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_genus",
+      "relatedStructureIds": [
+        "bursa_synovialis",
+        "tendo_m_quadricipitis",
+        "patella",
+        "articulatio_genus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_knee_sagittal",
+          "pathIds": [
+            "bursa_suprapatellaris_right_joints_knee_sagittal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "labrum_glenoidale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Chrupavčitý lem ramenní jamky",
+        "la": "Labrum glenoidale",
+        "en": "Glenoid labrum"
+      },
+      "aliases": {
+        "cs": [
+          "Glenoidální labrum"
+        ],
+        "la": [],
+        "en": [
+          "Shoulder labrum"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Chrupavčitý lem ramenní jamky (labrum glenoidale) je prstencovitý lem z vazivové chrupavky trojúhelníkového průřezu přirostlý kolem okraje kloubní jamky lopatky (cavitas glenoidalis)."
+      },
+      "function": {
+        "cs": "Znatelně prohlubuje mělkou jamku ramenního kloubu, zvyšuje stabilitu hlavice pažní kosti a slouží k úponu pouzdra a šlachy dlouhé hlavy bicepsu."
+      },
+      "location": {
+        "cs": "Po celém obvodu kloubní jamky lopatky v ramenním kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_humeri",
+      "relatedStructureIds": [
+        "articulatio_humeri",
+        "cavitas_glenoidalis",
+        "tendo_capitis_longi_bicipitis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "labrum_glenoidale_right_joints_shoulder_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_acromioclaviculare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Akromioklavikulární vaz",
+        "la": "Ligamentum acromioclaviculare",
+        "en": "Acromioclavicular ligament"
+      },
+      "aliases": {
+        "cs": [
+          "AC vaz",
+          "Nadpažkově-klíční vaz"
+        ],
+        "la": [],
+        "en": [
+          "AC ligament"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Akromioklavikulární vaz (ligamentum acromioclaviculare) je silný vazivový pruh zesilující horní a zadní stěnu pouzdra nadpažkově-klíčního kloubu."
+      },
+      "function": {
+        "cs": "Zajišťuje předozadní (horizontální) stabilitu spojení mezi klíční kostí a nadpažkem lopatky."
+      },
+      "location": {
+        "cs": "Na horní straně akromioklavikulárního skloubení na vrcholu ramene."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_acromioclavicularis",
+      "relatedStructureIds": [
+        "articulatio_acromioclavicularis",
+        "clavicula",
+        "acromion",
+        "lig_coracoclaviculare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "lig_acromioclaviculare_right_joints_shoulder_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_coracoclaviculare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Korakoklavikulární vaz",
+        "la": "Ligamentum coracoclaviculare",
+        "en": "Coracoclavicular ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Zobákově-klíční vaz"
+        ],
+        "la": [
+          "Ligamentum trapezoideum et conoideum"
+        ],
+        "en": [
+          "CC ligament"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Korakoklavikulární vaz (ligamentum coracoclaviculare) je mimořádně pevný dvoudílný vaz (ligamentum conoideum a ligamentum trapezoideum) spojující hákovitý výběžek lopatky se spodní plochou klíční kosti."
+      },
+      "function": {
+        "cs": "Zajišťuje hlavní svislou stabilitu klíční kosti a brání jejímu vykloubení vzhůru při poranění AC kloubu."
+      },
+      "location": {
+        "cs": "Mezi hákovitým výběžkem lopatky (processus coracoideus) a zevní třetinou klíční kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_acromioclavicularis",
+      "relatedStructureIds": [
+        "clavicula",
+        "processus_coracoideus",
+        "lig_acromioclaviculare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "lig_coracoclaviculare_right_joints_shoulder_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_coracoacromiale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Korakoakromiální vaz",
+        "la": "Ligamentum coracoacromiale",
+        "en": "Coracoacromial ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Zobákově-nadpažkový vaz"
+        ],
+        "la": [],
+        "en": [
+          "CA ligament"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Korakoakromiální vaz (ligamentum coracoacromiale) je trojúhelníkovitý vaz rozepjatý mezi hákovitým výběžkem (processus coracoideus) a nadpažkem lopatky (acromion)."
+      },
+      "function": {
+        "cs": "Tvoří ochrannou klenbu ramene (fornix humeri), která brání vysunutí hlavice pažní kosti směrem nahoru."
+      },
+      "location": {
+        "cs": "Přímo nad ramenním kloubem a subakromiální burzou."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_humeri",
+      "relatedStructureIds": [
+        "acromion",
+        "processus_coracoideus",
+        "bursa_subacromialis",
+        "tendo_m_supraspinati"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "lig_coracoacromiale_right_joints_shoulder_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "ligg_glenohumeralia",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Glenohumerální vazy",
+        "la": "Ligamenta glenohumeralia",
+        "en": "Glenohumeral ligaments"
+      },
+      "aliases": {
+        "cs": [
+          "Přední vazy ramenního kloubu"
+        ],
+        "la": [
+          "Ligamentum glenohumerale superius, medium et inferius"
+        ],
+        "en": [
+          "SGHL, MGHL, IGHL"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Glenohumerální vazy (ligamenta glenohumeralia — horní, střední a dolní) jsou tři Z-tvarovaná zesílení přední a dolní stěny kloubního pouzdra ramenního kloubu."
+      },
+      "function": {
+        "cs": "Zajišťují klíčovou přední a dolní stabilitu ramenního kloubu, zejména při upažení a zevní rotaci paže."
+      },
+      "location": {
+        "cs": "Na přední a spodní straně pouzdra ramenního kloubu mezi okrajem jamky a krčkem pažní kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_humeri",
+      "relatedStructureIds": [
+        "articulatio_humeri",
+        "labrum_glenoidale",
+        "capsula_articularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "ligg_glenohumeralia_right_joints_shoulder_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "tendo_capitis_longi_bicipitis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Šlacha dlouhé hlavy bicepsu",
+        "la": "Tendo capitis longi musculi bicipitis brachii",
+        "en": "Long head of biceps tendon"
+      },
+      "aliases": {
+        "cs": [
+          "Dlouhá šlacha bicepsu"
+        ],
+        "la": [
+          "Tendo capitis longi bicipitis"
+        ],
+        "en": [
+          "LHBT",
+          "Biceps tendon"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Šlacha dlouhé hlavy dvojhlavého svalu pažního (tendo capitis longi musculi bicipitis brachii) odstupuje z nadjamkového hrbolku a horního labra lopatky, probíhá obloukovitě uvnitř ramenního kloubu a vstupuje do mezihrbolového žlábku pažní kosti."
+      },
+      "function": {
+        "cs": "Přitlačuje hlavici pažní kosti do jamky jako dynamický stabilizátor ramene a přenáší tah bicepsu."
+      },
+      "location": {
+        "cs": "Uvnitř horní části ramenního kloubu a v mezihrbolovém žlábku (sulcus intertubercularis) pažní kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_humeri",
+      "relatedStructureIds": [
+        "m_biceps_brachii",
+        "labrum_glenoidale",
+        "articulatio_humeri",
+        "humerus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "tendo_capitis_longi_bicipitis_right_joints_shoulder_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "tendo_capitis_longi_bicipitis_right_joints_shoulder_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "tendo_m_supraspinati",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Šlacha nadhřebenového svalu",
+        "la": "Tendo musculi supraspinati",
+        "en": "Supraspinatus tendon"
+      },
+      "aliases": {
+        "cs": [
+          "Šlacha rotátorové manžety"
+        ],
+        "la": [],
+        "en": [
+          "Rotator cuff tendon"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Šlacha nadhřebenového svalu (tendo musculi supraspinati) je horní část rotátorové manžety, která prochází těsným subakromiálním prostorem pod nadpažkem a upíná se na velký hrbol pažní kosti (tuberculum majus)."
+      },
+      "function": {
+        "cs": "Zahajuje upažení (abdukci) horní končetiny a centruje hlavici pažní kosti v kloubní jamce."
+      },
+      "location": {
+        "cs": "Na horní straně ramenního kloubu přímo pod subakromiální burzou a nadpažkem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_humeri",
+      "relatedStructureIds": [
+        "m_supraspinatus",
+        "bursa_subacromialis",
+        "articulatio_humeri",
+        "humerus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_anterior",
+          "pathIds": [
+            "tendo_m_supraspinati_right_joints_shoulder_anterior"
+          ]
+        },
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "tendo_m_supraspinati_right_joints_shoulder_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "bursa_subacromialis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Subakromiální tíhový váček",
+        "la": "Bursa subacromialis",
+        "en": "Subacromial bursa"
+      },
+      "aliases": {
+        "cs": [
+          "Podnadpažková burza",
+          "Subdeltoidní burza"
+        ],
+        "la": [
+          "Bursa subdeltoidea"
+        ],
+        "en": [
+          "Subacromial-subdeltoid bursa"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Subakromiální tíhový váček (bursa subacromialis) je rozsáhlá synoviální burza uložená mezi nadpažkem lopatky s korakoakromiálním vazem shora a šlachou nadhřebenového svalu zdola."
+      },
+      "function": {
+        "cs": "Zajišťuje bezbolestný skluz rotátorové manžety pod klenbou ramene při vzpažování; její útlak způsobuje impingement syndrom."
+      },
+      "location": {
+        "cs": "Pod nadpažkem lopatky a deltovým svalem nad horní stranou ramenního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_humeri",
+      "relatedStructureIds": [
+        "bursa_synovialis",
+        "tendo_m_supraspinati",
+        "acromion",
+        "m_deltoideus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_shoulder_coronal",
+          "pathIds": [
+            "bursa_subacromialis_right_joints_shoulder_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "labrum_acetabulare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Chrupavčitý lem kyčelní jamky",
+        "la": "Labrum acetabulare",
+        "en": "Acetabular labrum"
+      },
+      "aliases": {
+        "cs": [
+          "Acetabulární labrum"
+        ],
+        "la": [],
+        "en": [
+          "Hip labrum"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Chrupavčitý lem kyčelní jamky (labrum acetabulare) je pevný prstenec z vazivové chrupavky lemující kostěný okraj acetabula tak, že objímá hlavici stehenní kosti za jejím rovníkem."
+      },
+      "function": {
+        "cs": "Prohlubuje kyčelní jamku, vytváří podtlakové těsnění synoviální tekutiny a výrazně zvyšuje stabilitu kyčle."
+      },
+      "location": {
+        "cs": "Po obvodu kloubní jamky pánevní kosti (acetabulum)."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_coxae",
+      "relatedStructureIds": [
+        "articulatio_coxae",
+        "acetabulum",
+        "lig_transversum_acetabuli"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_coronal",
+          "pathIds": [
+            "labrum_acetabulare_right_joints_hip_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_capitis_femoris",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Vaz hlavice stehenní kosti",
+        "la": "Ligamentum capitis femoris",
+        "en": "Ligament of head of femur"
+      },
+      "aliases": {
+        "cs": [
+          "Oblý vaz kyčle"
+        ],
+        "la": [
+          "Ligamentum teres femoris"
+        ],
+        "en": [
+          "Round ligament of femur"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Vaz hlavice stehenní kosti (ligamentum capitis femoris) je plochý nitrokloubní vaz krytý synoviální membránou, probíhající ze dna kyčelní jamky a příčného vazu do jamky na hlavici stehenní kosti (fovea capitis femoris)."
+      },
+      "function": {
+        "cs": "Vede drobnou tepénku (ramus acetabularis) důležitou pro výživu hlavice u dětí a omezuje krajní addukci s rotací."
+      },
+      "location": {
+        "cs": "Uvnitř dutiny kyčelního kloubu mezi acetabulem a středem hlavice stehenní kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_coxae",
+      "relatedStructureIds": [
+        "articulatio_coxae",
+        "femur",
+        "acetabulum",
+        "lig_transversum_acetabuli"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_coronal",
+          "pathIds": [
+            "lig_capitis_femoris_right_joints_hip_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_iliofemorale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Kyčlostehenní vaz (Bertinův)",
+        "la": "Ligamentum iliofemorale",
+        "en": "Iliofemoral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Bertinův vaz",
+          "Y-vaz kyčle"
+        ],
+        "la": [
+          "Ligamentum Bertini"
+        ],
+        "en": [
+          "Y ligament of Bigelow"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Kyčlostehenní vaz (ligamentum iliofemorale, Bertinův vaz) je nejsilnější vaz lidského těla tvaru obráceného písmene Y na přední straně kyčelního kloubu, odstupující od kyčelní kosti k mezichocholíkové čáře femuru."
+      },
+      "function": {
+        "cs": "Brání zanožení (hyperextenzi) v kyčli, čímž umožňuje vzpřímený stoj s minimální svalovou námahou."
+      },
+      "location": {
+        "cs": "Na přední a horní straně pouzdra kyčelního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_coxae",
+      "relatedStructureIds": [
+        "articulatio_coxae",
+        "os_ilium",
+        "femur",
+        "lig_pubofemorale"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_anterior",
+          "pathIds": [
+            "lig_iliofemorale_right_joints_hip_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_pubofemorale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Stydkostehenní vaz",
+        "la": "Ligamentum pubofemorale",
+        "en": "Pubofemoral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Pubofemorální vaz"
+        ],
+        "la": [],
+        "en": [
+          "Pubocapsular ligament"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Stydkostehenní vaz (ligamentum pubofemorale) je trojúhelníkovitý vaz zesilující přední a spodní stěnu pouzdra kyčelního kloubu mezi horním ramenem stydké kosti a oblastí malého chocholíku."
+      },
+      "function": {
+        "cs": "Omezuje nadměrné unožení (abdukci) a zevní rotaci stehna v kyčelním kloubu."
+      },
+      "location": {
+        "cs": "Na přední dolní a vnitřní straně kyčelního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_coxae",
+      "relatedStructureIds": [
+        "articulatio_coxae",
+        "os_pubis",
+        "femur",
+        "lig_iliofemorale"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_anterior",
+          "pathIds": [
+            "lig_pubofemorale_right_joints_hip_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_ischiofemorale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Sedacostehenní vaz",
+        "la": "Ligamentum ischiofemorale",
+        "en": "Ischiofemoral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Ischiofemorální vaz"
+        ],
+        "la": [],
+        "en": [
+          "Ischiocapsular ligament"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Sedacostehenní vaz (ligamentum ischiofemorale) je spirálovitě probíhající vaz na zadní a spodní straně kyčelního kloubu spojující sedací kost s horním okrajem krčku a velkého chocholíku stehenní kosti."
+      },
+      "function": {
+        "cs": "Omezuje vnitřní rotaci a addukci stehna a při natažení kyčle se utahuje kolem krčku stehenní kosti."
+      },
+      "location": {
+        "cs": "Na zadní a dolní straně pouzdra kyčelního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_coxae",
+      "relatedStructureIds": [
+        "articulatio_coxae",
+        "os_ischii",
+        "femur",
+        "lig_iliofemorale"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_anterior",
+          "pathIds": [
+            "lig_ischiofemorale_right_joints_hip_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_transversum_acetabuli",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "pelvis",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Příčný vaz kyčelní jamky",
+        "la": "Ligamentum transversum acetabuli",
+        "en": "Transverse acetabular ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Příčný acetabulární vaz"
+        ],
+        "la": [],
+        "en": [
+          "TAL"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Příčný vaz kyčelní jamky (ligamentum transversum acetabuli) je silný plochý vazivový pruh překlenující dolní zářez kyčelní jamky (incisura acetabuli) a doplňující prstenec acetabulárního labra."
+      },
+      "function": {
+        "cs": "Uzavírá spodní obvod kyčelní jamky a vytváří otvor pro průchod cév a nervů k hlavici stehenní kosti."
+      },
+      "location": {
+        "cs": "Na dolním okraji kyčelní jamky (acetabula)."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_coxae",
+      "relatedStructureIds": [
+        "labrum_acetabulare",
+        "lig_capitis_femoris",
+        "acetabulum"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_hip_coronal",
+          "pathIds": [
+            "lig_transversum_acetabuli_right_joints_hip_coronal"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_anulare_radii",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Prstencový vaz vřetenní kosti",
+        "la": "Ligamentum anulare radii",
+        "en": "Annular ligament of radius"
+      },
+      "aliases": {
+        "cs": [
+          "Anulární vaz radia"
+        ],
+        "la": [],
+        "en": [
+          "Annular ligament"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Prstencový vaz vřetenní kosti (ligamentum anulare radii) je pevný vazivový prstenec vystlaný zevnitř chrupavkou, který objímá hlavičku vřetenní kosti a připojuje se na přední a zadní okraj loketní kosti."
+      },
+      "function": {
+        "cs": "Přidržuje hlavičku vřetenní kosti v zářezu loketní kosti a zároveň jí dovoluje volné otáčení při pronaci a supinaci."
+      },
+      "location": {
+        "cs": "Kolem hlavičky a krčku vřetenní kosti v zevní části loketního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_cubiti",
+      "relatedStructureIds": [
+        "articulatio_cubiti",
+        "radius",
+        "ulna",
+        "lig_collaterale_radiale"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_elbow_anterior",
+          "pathIds": [
+            "lig_anulare_radii_right_joints_elbow_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_collaterale_ulnare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Vnitřní postranní vaz lokte (UCL)",
+        "la": "Ligamentum collaterale ulnare",
+        "en": "Ulnar collateral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "UCL",
+          "Ulnární kolaterální vaz"
+        ],
+        "la": [],
+        "en": [
+          "UCL",
+          "Medial collateral ligament of elbow"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Vnitřní postranní vaz lokte (ligamentum collaterale ulnare, UCL) je trojúhelníkovitý třísvazkový vaz rozepjatý od vnitřního epikondylu pažní kosti ke korunovému výběžku a okovci loketní kosti."
+      },
+      "function": {
+        "cs": "Zajišťuje hlavní stabilitu lokte proti vybočení (valgus stresu), zejména při házení a oporu o ruku."
+      },
+      "location": {
+        "cs": "Na vnitřní (malíkové) straně loketního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_cubiti",
+      "relatedStructureIds": [
+        "articulatio_cubiti",
+        "humerus",
+        "ulna"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_elbow_anterior",
+          "pathIds": [
+            "lig_collaterale_ulnare_right_joints_elbow_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_collaterale_radiale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Zevní postranní vaz lokte (RCL)",
+        "la": "Ligamentum collaterale radiale",
+        "en": "Radial collateral ligament"
+      },
+      "aliases": {
+        "cs": [
+          "RCL",
+          "Radiální kolaterální vaz"
+        ],
+        "la": [],
+        "en": [
+          "RCL",
+          "Lateral collateral ligament of elbow"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Zevní postranní vaz lokte (ligamentum collaterale radiale, RCL) je vějířovitý vaz probíhající od zevního epikondylu pažní kosti a splývající s prstencovým vazem vřetenní kosti."
+      },
+      "function": {
+        "cs": "Stabilizuje zevní stranu lokte proti varóznímu namáhání a přitom neomezuje otáčení vřetenní kosti."
+      },
+      "location": {
+        "cs": "Na zevní (palcové) straně loketního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_cubiti",
+      "relatedStructureIds": [
+        "articulatio_cubiti",
+        "humerus",
+        "radius",
+        "lig_anulare_radii"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_elbow_anterior",
+          "pathIds": [
+            "lig_collaterale_radiale_right_joints_elbow_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "membrana_interossea_antebrachii",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Mezikostní blána předloktí",
+        "la": "Membrana interossea antebrachii",
+        "en": "Interosseous membrane of forearm"
+      },
+      "aliases": {
+        "cs": [
+          "Mezikostní membrána předloktí"
+        ],
+        "la": [],
+        "en": [
+          "Forearm interosseous membrane"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Mezikostní blána předloktí (membrana interossea antebrachii) je pevná vazivová syndesmóza se šikmo běžícími kolagenními vlákny spojující těla vřetenní a loketní kosti."
+      },
+      "function": {
+        "cs": "Přenáší tlakové síly ze zápěstí a vřetenní kosti na loketní kost a zvětšuje plochu pro začátky hlubokých svalů předloktí."
+      },
+      "location": {
+        "cs": "V prostoru mezi kostí vřetenní (radius) a loketní (ulna) po délce předloktí."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_cubiti",
+      "relatedStructureIds": [
+        "radius",
+        "ulna",
+        "articulatio_cubiti"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_elbow_anterior",
+          "pathIds": [
+            "membrana_interossea_antebrachii_right_joints_elbow_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_talofibulare_anterius",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "foot",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Přední hlezennolýtkový vaz (ATFL)",
+        "la": "Ligamentum talofibulare anterius",
+        "en": "Anterior talofibular ligament"
+      },
+      "aliases": {
+        "cs": [
+          "ATFL",
+          "Přední zevní vaz kotníku"
+        ],
+        "la": [],
+        "en": [
+          "ATFL"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Přední hlezennolýtkový vaz (ligamentum talofibulare anterius, ATFL) je plochý pás vaziva jdoucí od předního okraje zevního kotníku (malleolus lateralis) dopředu a dovnitř na krček hlezenní kosti (talus)."
+      },
+      "function": {
+        "cs": "Brání přednímu posunu hlezenní kosti a podvrtnutí kotníku do inverze; jde o nejčastěji poraněný vaz kotníku."
+      },
+      "location": {
+        "cs": "Na předozední zevní straně hlezenního kloubu před zevním kotníkem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_talocruralis",
+      "relatedStructureIds": [
+        "articulatio_talocruralis",
+        "fibula",
+        "talus",
+        "lig_calcaneofibulare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "lig_talofibulare_anterius_right_joints_ankle_lateral"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_calcaneofibulare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "foot",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Patnělýtkový vaz (CFL)",
+        "la": "Ligamentum calcaneofibulare",
+        "en": "Calcaneofibular ligament"
+      },
+      "aliases": {
+        "cs": [
+          "CFL",
+          "Střední zevní vaz kotníku"
+        ],
+        "la": [],
+        "en": [
+          "CFL"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Patnělýtkový vaz (ligamentum calcaneofibulare, CFL) je pevný oblý provazec probíhající od hrotu zevního kotníku šikmo dolů a dozadu na zevní plochu patní kosti (calcaneus)."
+      },
+      "function": {
+        "cs": "Stabilizuje současně horní i dolní zánártní kloub proti nadměrnému vyklopení nohy dovnitř (inverzi)."
+      },
+      "location": {
+        "cs": "Na zevní straně kotníku a zadní nohy pod šlachami lýtkových svalů."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_talocruralis",
+      "relatedStructureIds": [
+        "articulatio_talocruralis",
+        "fibula",
+        "calcaneus",
+        "lig_talofibulare_anterius"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "lig_calcaneofibulare_right_joints_ankle_lateral"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_talofibulare_posterius",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "foot",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Zadní hlezennolýtkový vaz (PTFL)",
+        "la": "Ligamentum talofibulare posterius",
+        "en": "Posterior talofibular ligament"
+      },
+      "aliases": {
+        "cs": [
+          "PTFL",
+          "Zadní zevní vaz kotníku"
+        ],
+        "la": [],
+        "en": [
+          "PTFL"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Zadní hlezennolýtkový vaz (ligamentum talofibulare posterius, PTFL) je nejsilnější ze tří zevních vazů kotníku, probíhající téměř vodorovně ze zadní jamky zevního kotníku na zadní výběžek hlezenní kosti."
+      },
+      "function": {
+        "cs": "Brání zadnímu posunu a zevní rotaci hlezenní kosti v kotníkové vidlici při přitažení špičky."
+      },
+      "location": {
+        "cs": "Na zadní zevní straně hlezenního kloubu za zevním kotníkem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_talocruralis",
+      "relatedStructureIds": [
+        "articulatio_talocruralis",
+        "fibula",
+        "talus",
+        "lig_calcaneofibulare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "lig_talofibulare_posterius_right_joints_ankle_lateral"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_deltoideum",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "foot",
+        "lower_limb"
+      ],
+      "names": {
+        "cs": "Deltový vaz kotníku",
+        "la": "Ligamentum collaterale mediale (deltoideum)",
+        "en": "Deltoid (medial collateral) ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Vnitřní postranní vaz kotníku",
+          "Mediální vaz hlezna"
+        ],
+        "la": [
+          "Ligamentum deltoideum"
+        ],
+        "en": [
+          "Deltoid ligament"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Deltový vaz kotníku (ligamentum collaterale mediale, též ligamentum deltoideum) je mimořádně silný vějířovitý čtyřsvazkový vaz rozbíhající se z vnitřního kotníku (malleolus medialis) k hlezenní, patní a loďkovité kosti."
+      },
+      "function": {
+        "cs": "Pevně chrání vnitřní stranu kotníku před vybočením nohy zevně (everzí) a stabilizuje hlezenní kloub."
+      },
+      "location": {
+        "cs": "Na vnitřní (mediální) straně hlezenního kloubu pod vnitřním kotníkem."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_talocruralis",
+      "relatedStructureIds": [
+        "articulatio_talocruralis",
+        "tibia",
+        "talus",
+        "calcaneus",
+        "os_naviculare"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_medial",
+          "pathIds": [
+            "lig_deltoideum_right_joints_ankle_medial"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "syndesmosis_tibiofibularis",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "lower_limb",
+        "foot"
+      ],
+      "names": {
+        "cs": "Holennolýtková syndesmóza",
+        "la": "Syndesmosis tibiofibularis",
+        "en": "Distal tibiofibular syndesmosis"
+      },
+      "aliases": {
+        "cs": [
+          "Tibiofibulární syndesmóza",
+          "Přední syndesmózní vaz"
+        ],
+        "la": [
+          "Ligamentum tibiofibulare anterius"
+        ],
+        "en": [
+          "Ankle syndesmosis",
+          "AITFL"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Holennolýtková syndesmóza (syndesmosis tibiofibularis) je pevné vazivové spojení dolních konců holenní a lýtkové kosti zesílené předním a zadním tibiofibulárním vazem."
+      },
+      "function": {
+        "cs": "Udržuje pružnou pevnost kotníkové vidlice kolem kladky hlezenní kosti při každém kroku."
+      },
+      "location": {
+        "cs": "Těsně nad hlezenním kloubem mezi distální holenní a lýtkovou kostí."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_talocruralis",
+      "relatedStructureIds": [
+        "tibia",
+        "fibula",
+        "articulatio_talocruralis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "syndesmosis_tibiofibularis_right_joints_ankle_lateral"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_calcaneonaviculare_plantare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "foot"
+      ],
+      "names": {
+        "cs": "Pružinový vaz chodidla",
+        "la": "Ligamentum calcaneonaviculare plantare",
+        "en": "Plantar calcaneonavicular (spring) ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Spring ligament",
+          "Patněloďkovitý vaz"
+        ],
+        "la": [],
+        "en": [
+          "Spring ligament"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Pružinový vaz chodidla (ligamentum calcaneonaviculare plantare) je silný pružný vazivově-chrupavčitý pás rozepjatý mezi opěrným výběžkem patní kosti (sustentaculum tali) a kostí loďkovitou (os naviculare)."
+      },
+      "function": {
+        "cs": "Podepírá hlavici hlezenní kosti zespodu a je klíčovým pasivním pilířem podélné klenby nohy."
+      },
+      "location": {
+        "cs": "Na vnitřní spodní straně nártu přímo pod hlavicí hlezenní kosti."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulationes_pedis",
+      "relatedStructureIds": [
+        "calcaneus",
+        "os_naviculare",
+        "talus",
+        "aponeurosis_plantaris"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_ankle_medial",
+          "pathIds": [
+            "lig_calcaneonaviculare_plantare_right_joints_ankle_medial"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "retinaculum_flexorum",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "hand"
+      ],
+      "names": {
+        "cs": "Poutko ohýbačů (karpální tunel)",
+        "la": "Retinaculum musculorum flexorum",
+        "en": "Flexor retinaculum (transverse carpal ligament)"
+      },
+      "aliases": {
+        "cs": [
+          "Příčný zápěstní vaz",
+          "Strop karpálního tunelu"
+        ],
+        "la": [
+          "Ligamentum carpi transversum",
+          "Retinaculum flexorum"
+        ],
+        "en": [
+          "Transverse carpal ligament"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Poutko ohýbačů (retinaculum musculorum flexorum, též ligamentum carpi transversum) je pevný příčný vazivový pruh rozepjatý mezi loketními a palcovými vyvýšeninami zápěstních kůstek, tvořící strop karpálního tunelu."
+      },
+      "function": {
+        "cs": "Přidržuje šlachy ohýbačů prstů v zápěstním žlábku a chrání středový nerv (nervus medianus)."
+      },
+      "location": {
+        "cs": "Na dlaňové straně zápěstí přímo přes zápěstní kůstky."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_radiocarpea",
+      "relatedStructureIds": [
+        "ossa_carpi",
+        "n_medianus",
+        "articulatio_radiocarpea"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_wrist_anterior",
+          "pathIds": [
+            "retinaculum_flexorum_right_joints_wrist_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "discus_articularis_radioulnaris",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "hand",
+        "upper_limb"
+      ],
+      "names": {
+        "cs": "Triangulární fibrokartilaginózní komplex (TFCC)",
+        "la": "Discus articularis radioulnaris (TFCC)",
+        "en": "Triangular fibrocartilage complex (TFCC)"
+      },
+      "aliases": {
+        "cs": [
+          "TFCC",
+          "Zápěstní kloubní disk"
+        ],
+        "la": [
+          "Complexus fibrocartilagineus triangularis"
+        ],
+        "en": [
+          "TFCC",
+          "Articular disc of wrist"
+        ]
+      },
+      "difficulty": "hard",
+      "description": {
+        "cs": "Triangulární fibrokartilaginózní komplex (discus articularis radioulnaris, TFCC) je trojúhelníková vazivově-chrupavčitá destička s vazy vložená mezi hlavičku loketní kosti a malíkovou stranu zápěstí."
+      },
+      "function": {
+        "cs": "Přenáší tlak na malíkové straně zápěstí, tlumí nárazy a stabilizuje distální radioulnární kloub při otáčení předloktí."
+      },
+      "location": {
+        "cs": "Na malíkové (ulnární) straně zápěstního kloubu mezi loketní kostí a kůstkou trojhrannou."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_radiocarpea",
+      "relatedStructureIds": [
+        "ulna",
+        "radius",
+        "articulatio_radiocarpea",
+        "discus_articularis"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_wrist_anterior",
+          "pathIds": [
+            "discus_articularis_radioulnaris_right_joints_wrist_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_collaterale_carpi_radiale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "hand"
+      ],
+      "names": {
+        "cs": "Zevní postranní vaz zápěstí",
+        "la": "Ligamentum collaterale carpi radiale",
+        "en": "Radial collateral ligament of wrist"
+      },
+      "aliases": {
+        "cs": [
+          "Radiální postranní vaz zápěstí"
+        ],
+        "la": [],
+        "en": [
+          "Radial collateral ligament of wrist"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Zevní postranní vaz zápěstí (ligamentum collaterale carpi radiale) je krátký pevný vaz probíhající od bodcovitého výběžku vřetenní kosti na loďkovitou kost (os scaphoideum)."
+      },
+      "function": {
+        "cs": "Omezuje nadměrný úklon ruky k malíkové straně (ulnární dukci) a stabilizuje palcovou stranu zápěstí."
+      },
+      "location": {
+        "cs": "Na palcové (radiální) straně zápěstního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_radiocarpea",
+      "relatedStructureIds": [
+        "radius",
+        "os_scaphoideum",
+        "articulatio_radiocarpea"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_wrist_anterior",
+          "pathIds": [
+            "lig_collaterale_carpi_radiale_right_joints_wrist_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_collaterale_carpi_ulnare",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "hand"
+      ],
+      "names": {
+        "cs": "Vnitřní postranní vaz zápěstí",
+        "la": "Ligamentum collaterale carpi ulnare",
+        "en": "Ulnar collateral ligament of wrist"
+      },
+      "aliases": {
+        "cs": [
+          "Ulnární postranní vaz zápěstí"
+        ],
+        "la": [],
+        "en": [
+          "Ulnar collateral ligament of wrist"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Vnitřní postranní vaz zápěstí (ligamentum collaterale carpi ulnare) je provazcovitý vaz spojující bodcovitý výběžek loketní kosti s kůstkou trojhrannou a hráškovou."
+      },
+      "function": {
+        "cs": "Omezuje nadměrný úklon ruky k palcové straně (radiální dukci) a zpevňuje malíkovou stranu zápěstí."
+      },
+      "location": {
+        "cs": "Na malíkové (ulnární) straně zápěstního kloubu."
+      },
+      "laterality": "bilateral",
+      "acceptEitherSide": true,
+      "parentStructureId": "articulatio_radiocarpea",
+      "relatedStructureIds": [
+        "ulna",
+        "articulatio_radiocarpea",
+        "discus_articularis_radioulnaris"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_wrist_anterior",
+          "pathIds": [
+            "lig_collaterale_carpi_ulnare_right_joints_wrist_anterior"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_longitudinale_anterius",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Přední podélný vaz páteře",
+        "la": "Ligamentum longitudinale anterius",
+        "en": "Anterior longitudinal ligament"
+      },
+      "aliases": {
+        "cs": [
+          "ALL",
+          "Přední vaz páteře"
+        ],
+        "la": [],
+        "en": [
+          "ALL"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Přední podélný vaz páteře (ligamentum longitudinale anterius, ALL) je široký pevný vazivový pás táhnoucí se po přední ploše všech obratlových těl a meziobratlových plotének od spodiny lební až na kost křížovou."
+      },
+      "function": {
+        "cs": "Stabilizuje přední sloupec páteře a účinně brání nadměrnému záklonu (hyperextenzi) páteře."
+      },
+      "location": {
+        "cs": "Na přední ploše těl obratlů a meziobratlových plotének po celé délce páteře."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "vertebrae_lumbales",
+        "disci_intervertebrales",
+        "lig_longitudinale_posterius"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "lig_longitudinale_anterius_midline_joints_spine_ligaments"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_longitudinale_posterius",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Zadní podélný vaz páteře",
+        "la": "Ligamentum longitudinale posterius",
+        "en": "Posterior longitudinal ligament"
+      },
+      "aliases": {
+        "cs": [
+          "PLL",
+          "Zadní vaz páteře"
+        ],
+        "la": [],
+        "en": [
+          "PLL"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Zadní podélný vaz páteře (ligamentum longitudinale posterius, PLL) je užší zvlněný vaz probíhající uvnitř páteřního kanálu po zadní ploše obratlových těl a pevně srůstající s meziobratlovými ploténkami."
+      },
+      "function": {
+        "cs": "Omezuje nadměrný předklon páteře a částečně chrání páteřní kanál před středovým výhřezem ploténky."
+      },
+      "location": {
+        "cs": "Uvnitř páteřního kanálu na zadní ploše těl obratlů."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "vertebrae_lumbales",
+        "disci_intervertebrales",
+        "lig_longitudinale_anterius"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "lig_longitudinale_posterius_midline_joints_spine_ligaments"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_flavum",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Žlutý vaz páteře",
+        "la": "Ligamentum flavum",
+        "en": "Ligamentum flavum"
+      },
+      "aliases": {
+        "cs": [
+          "Žluté vazy"
+        ],
+        "la": [
+          "Ligamenta flava"
+        ],
+        "en": [
+          "Yellow ligament"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Žlutý vaz páteře (ligamentum flavum) je vysoce pružný, nažloutlý vaz bohatý na elastická vlákna spojující oblouky (laminae) sousedních obratlů v zadní stěně páteřního kanálu."
+      },
+      "function": {
+        "cs": "Udržuje napětí zadní stěny páteřního kanálu bez řasení při záklonu a pomáhá vzpřímit páteř po předklonu."
+      },
+      "location": {
+        "cs": "Mezi oblouky sousedních obratlů na zadní straně páteřního kanálu."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "vertebrae_lumbales",
+        "articulationes_intervertebrales",
+        "lig_interspinale"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "lig_flavum_midline_joints_spine_ligaments"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "lig_interspinale",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Mezitrnový vaz",
+        "la": "Ligamentum interspinale",
+        "en": "Interspinous ligament"
+      },
+      "aliases": {
+        "cs": [
+          "Mezitrnové vazy"
+        ],
+        "la": [
+          "Ligamenta interspinalia"
+        ],
+        "en": [
+          "Interspinous ligaments"
+        ]
+      },
+      "difficulty": "medium",
+      "description": {
+        "cs": "Mezitrnový vaz (ligamentum interspinale) je plochá vazivová blána vyplňující prostor mezi trnovými výběžky (processus spinosi) sousedních obratlů a navazující vzadu na nadtrnový vaz."
+      },
+      "function": {
+        "cs": "Omezuje nadměrný předklon (flexi) páteře a tlumí oddalování trnových výběžků."
+      },
+      "location": {
+        "cs": "Mezi trnovými výběžky sousedních obratlů podél páteře."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": null,
+      "relatedStructureIds": [
+        "vertebrae_lumbales",
+        "lig_flavum"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "lig_interspinale_midline_joints_spine_ligaments"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "anulus_fibrosus",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Vazivový prstenec ploténky",
+        "la": "Anulus fibrosus",
+        "en": "Anulus fibrosus"
+      },
+      "aliases": {
+        "cs": [
+          "Vazivový prstenec"
+        ],
+        "la": [
+          "Anulus fibrosus disci intervertebralis"
+        ],
+        "en": [
+          "Fibrous ring of disc"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Vazivový prstenec (anulus fibrosus) je pevná zevní část meziobratlové ploténky složená ze soustředných vrstev šikmo křížících se kolagenních vláken."
+      },
+      "function": {
+        "cs": "Odolává tahu i kroucení páteře a pevně drží vnitřní rosolovité jádro ploténky pod tlakem."
+      },
+      "location": {
+        "cs": "Po zevním obvodu každé meziobratlové ploténky mezi těly obratlů."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "disci_intervertebrales",
+      "relatedStructureIds": [
+        "disci_intervertebrales",
+        "nucleus_pulposus",
+        "lig_longitudinale_anterius"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "anulus_fibrosus_midline_joints_spine_ligaments"
+          ]
+        }
+      ],
+      "referenceIds": [
+        "terminologia_anatomica",
+        "cihak_anatomie"
+      ],
+      "itemType": "anatomical_structure",
+      "reviewStatus": "pending_medical_review"
+    },
+    {
+      "id": "nucleus_pulposus",
+      "modules": [
+        "joints"
+      ],
+      "regionIds": [
+        "spine"
+      ],
+      "names": {
+        "cs": "Rosolovité jádro ploténky",
+        "la": "Nucleus pulposus",
+        "en": "Nucleus pulposus"
+      },
+      "aliases": {
+        "cs": [
+          "Jádro meziobratlové ploténky"
+        ],
+        "la": [],
+        "en": [
+          "Gel-like core of disc"
+        ]
+      },
+      "difficulty": "easy",
+      "description": {
+        "cs": "Rosolovité jádro (nucleus pulposus) je vysoce hydratované pružné gelové jádro uvnitř meziobratlové ploténky (zbytek embryonální struny hřbetní — chorda dorsalis)."
+      },
+      "function": {
+        "cs": "Funguje jako hydraulický tlumič nárazů a rozděluje tlakové zatížení rovnoměrně do všech směrů na vazivový prstenec."
+      },
+      "location": {
+        "cs": "Ve středu až mírně zadní části meziobratlové ploténky."
+      },
+      "laterality": "unpaired",
+      "acceptEitherSide": true,
+      "parentStructureId": "disci_intervertebrales",
+      "relatedStructureIds": [
+        "disci_intervertebrales",
+        "anulus_fibrosus"
+      ],
+      "childStructureIds": [],
+      "representations": [
+        {
+          "illustrationId": "joints_spine_ligaments",
+          "pathIds": [
+            "nucleus_pulposus_midline_joints_spine_ligaments"
           ]
         }
       ],
@@ -21760,7 +25833,8 @@
     {
       "id": "tendo_calcaneus",
       "modules": [
-        "muscles"
+        "muscles",
+        "joints"
       ],
       "regionIds": [
         "lower_limb",
@@ -21800,6 +25874,18 @@
       ],
       "childStructureIds": [],
       "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "tendo_calcaneus_right_joints_ankle_lateral"
+          ]
+        },
+        {
+          "illustrationId": "joints_ankle_medial",
+          "pathIds": [
+            "tendo_calcaneus_right_joints_ankle_medial"
+          ]
+        },
         {
           "illustrationId": "muscles_lateral",
           "pathIds": [
@@ -22034,7 +26120,8 @@
     {
       "id": "aponeurosis_plantaris",
       "modules": [
-        "muscles"
+        "muscles",
+        "joints"
       ],
       "regionIds": [
         "foot"
@@ -22072,6 +26159,18 @@
       ],
       "childStructureIds": [],
       "representations": [
+        {
+          "illustrationId": "joints_ankle_lateral",
+          "pathIds": [
+            "aponeurosis_plantaris_right_joints_ankle_lateral"
+          ]
+        },
+        {
+          "illustrationId": "joints_ankle_medial",
+          "pathIds": [
+            "aponeurosis_plantaris_right_joints_ankle_medial"
+          ]
+        },
         {
           "illustrationId": "muscles_posterior_superficial",
           "pathIds": [

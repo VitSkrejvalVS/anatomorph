@@ -28,9 +28,14 @@ public struct RootNavigationView: View {
     @Bindable public var store: AnatomorfStore
     @Environment(\.horizontalSizeClass) private var hSizeClass
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     public init(store: AnatomorfStore) {
         self.store = store
+    }
+
+    private var sidebarWidth: CGFloat {
+        dynamicTypeSize.isAccessibilitySize ? 304 : 236
     }
 
     public var body: some View {
@@ -41,7 +46,7 @@ public struct RootNavigationView: View {
                 HStack(spacing: 0) {
                     if store.isSidebarVisible {
                         ClinicalNavigationRail(store: store)
-                            .frame(width: 236)
+                            .frame(width: sidebarWidth)
                             .transition(.move(edge: .leading))
                         Rectangle()
                             .fill(AnatomorfTheme.hairlineRule(for: colorScheme))
@@ -64,7 +69,7 @@ public struct RootNavigationView: View {
                                 withAnimation(.spring(response: 0.28, dampingFraction: 0.88)) {
                                     store.isSidebarVisible = true
                                 }
-                            } else if store.isSidebarVisible && value.startLocation.x < 248 && dx < -54 {
+                            } else if store.isSidebarVisible && value.startLocation.x < (sidebarWidth + 12) && dx < -54 {
                                 withAnimation(.spring(response: 0.28, dampingFraction: 0.88)) {
                                     store.isSidebarVisible = false
                                 }
@@ -136,6 +141,7 @@ public struct RootNavigationView: View {
 public struct ClinicalNavigationRail: View {
     @Bindable public var store: AnatomorfStore
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     public init(store: AnatomorfStore) {
         self.store = store
@@ -152,19 +158,21 @@ public struct ClinicalNavigationRail: View {
                         .fill(AnatomorfTheme.prussianCobalt)
                         .frame(width: 28, height: 28)
                     Image(systemName: "figure.stand")
-                        .font(.system(size: 14, weight: .bold))
+                        .font(.subheadline.weight(.bold))
                         .foregroundStyle(.white)
                 }
                 VStack(alignment: .leading, spacing: 1) {
                     Text("Anatomorf")
-                        .font(.system(size: 16.5, weight: .bold))
+                        .font(.headline.weight(.bold))
                         .tracking(-0.3)
                         .foregroundStyle(.white)
                         .lineLimit(1)
+                        .minimumScaleFactor(0.8)
                     Text("\(stats.totalCatalogStructures) položek · v2.0")
                         .font(AnatomorfTheme.dataFont(size: 10.5))
                         .foregroundStyle(AnatomorfTheme.railMuted)
                         .lineLimit(1)
+                        .minimumScaleFactor(0.8)
                 }
                 Spacer(minLength: 0)
             }
@@ -173,163 +181,174 @@ public struct ClinicalNavigationRail: View {
 
             Rectangle().fill(AnatomorfTheme.railRule).frame(height: 1)
 
-            // Primary Educational Area Switcher (Anatomie | Mikrosvět)
-            HStack(spacing: 4) {
-                ForEach(EducationalDomain.allCases) { domain in
-                    let isSelected = store.activeDomain == domain
-                    let count = store.catalog.structures(in: domain).count
-                    Button {
-                        withAnimation(.easeOut(duration: 0.16)) {
-                            store.selectDomain(domain)
-                        }
-                    } label: {
-                        HStack(spacing: 4) {
-                            Image(systemName: domain.sfSymbol)
-                                .font(.system(size: 10.5, weight: .semibold))
-                            Text(domain.czechName)
-                                .font(.system(size: 12, weight: isSelected ? .bold : .medium))
-                                .lineLimit(1)
-                            Text("\(count)")
-                                .font(AnatomorfTheme.dataFont(size: 9.5))
-                                .opacity(0.75)
-                        }
-                        .foregroundStyle(isSelected ? Color.white : AnatomorfTheme.railMuted)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 7)
-                        .background(
-                            isSelected ? AnatomorfTheme.prussianCobalt : Color.clear,
-                            in: RoundedRectangle(cornerRadius: 7)
-                        )
-                    }
-                    .buttonStyle(.plain)
-                }
-            }
-            .padding(4)
-            .background(Color.black.opacity(0.22), in: RoundedRectangle(cornerRadius: 9))
-            .padding(.horizontal, 10)
-            .padding(.vertical, 10)
-
-            Rectangle().fill(AnatomorfTheme.railRule).frame(height: 1)
-
-            // Main navigation items
-            VStack(spacing: 2) {
-                ForEach(MainTab.allCases) { tab in
-                    let active = store.selectedTab == tab
-                    Button {
-                        store.selectedTab = tab
-                    } label: {
-                        HStack(spacing: 10) {
-                            Image(systemName: tab.sfSymbol)
-                                .font(.system(size: 14, weight: .medium))
-                                .frame(width: 20)
-                            Text(tab.titleCs)
-                                .font(.system(size: 14, weight: active ? .semibold : .medium))
-                            Spacer()
-                        }
-                        .foregroundStyle(active ? Color.white : AnatomorfTheme.railMuted)
-                        .padding(.horizontal, 10)
-                        .padding(.vertical, 9)
-                        .background(
-                            active ? AnatomorfTheme.prussianCobalt : Color.clear,
-                            in: RoundedRectangle(cornerRadius: 8)
-                        )
-                    }
-                    .buttonStyle(.plain)
-                }
-            }
-            .padding(.horizontal, 10)
-            .padding(.vertical, 10)
-
-            Rectangle().fill(AnatomorfTheme.railRule).frame(height: 1)
-
-            // Indexed Domain Modules Ledger (8 Anatomie systems or 8 Mikrosvět modules)
+            // Scrollable rail body so at AX5 every control, tab, and module remains reachable!
             ScrollView {
-                let domainModules = stats.moduleStatistics.filter { $0.moduleId.domain == store.activeDomain }
-                VStack(alignment: .leading, spacing: 2) {
-                    HStack {
-                        Text(store.activeDomain == .anatomy ? "Anatomické soustavy" : "Moduly Mikrosvěta")
-                        Spacer()
-                        Text("Počet")
-                    }
-                    .font(.system(size: 11.5, weight: .semibold))
-                    .foregroundStyle(AnatomorfTheme.railMuted)
-                    .padding(.horizontal, 10)
-                    .padding(.top, 12)
-                    .padding(.bottom, 6)
-
-                    ForEach(domainModules) { modStat in
-                        let mod = modStat.moduleId
-                        let isActive = store.studyState.activeModule == mod && (store.selectedTab == .home || store.selectedTab == .atlas)
-                        Button {
-                            let shouldSwitch = (store.selectedTab != .home && store.selectedTab != .atlas)
-                            store.openModuleInAtlas(mod, switchToAtlas: shouldSwitch)
-                        } label: {
-                            ZStack(alignment: .leading) {
-                                VStack(alignment: .leading, spacing: 5) {
-                                    HStack(spacing: 10) {
-                                        Circle()
-                                            .fill(mod.accentColor)
-                                            .frame(width: 8, height: 8)
-                                        VStack(alignment: .leading, spacing: 1) {
-                                            Text(mod.czechName)
-                                                .font(.system(size: 13.5, weight: .semibold))
-                                                .foregroundStyle(.white)
-                                                .lineLimit(1)
-                                            Text(mod.latinName)
-                                                .font(AnatomorfTheme.latinFont(size: 11))
-                                                .foregroundStyle(AnatomorfTheme.railMuted)
-                                                .lineLimit(1)
-                                        }
-                                        Spacer()
-                                        Text("\(modStat.availableCount)")
-                                            .font(AnatomorfTheme.dataFont(size: 11))
-                                            .foregroundStyle(AnatomorfTheme.railMuted)
-                                    }
-                                    GeometryReader { barGeo in
-                                        ZStack(alignment: .leading) {
-                                            RoundedRectangle(cornerRadius: 1)
-                                                .fill(Color.white.opacity(0.08))
-                                                .frame(height: 2)
-                                            RoundedRectangle(cornerRadius: 1)
-                                                .fill(mod.accentColor)
-                                                .frame(
-                                                    width: max(modStat.masteredCount > 0 ? 6 : 0, barGeo.size.width * modStat.masteryFraction),
-                                                    height: 2
-                                                )
-                                        }
-                                    }
-                                    .frame(height: 2)
-                                    .padding(.leading, 18)
+                VStack(alignment: .leading, spacing: 0) {
+                    // Primary Educational Area Switcher (Anatomie | Mikrosvět)
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
+                        ForEach(EducationalDomain.allCases) { domain in
+                            let isSelected = store.activeDomain == domain
+                            let count = store.catalog.structures(in: domain).count
+                            Button {
+                                withAnimation(.easeOut(duration: 0.16)) {
+                                    store.selectDomain(domain)
                                 }
-                                .padding(.horizontal, 10)
-                                .padding(.vertical, 8)
+                            } label: {
+                                HStack(spacing: 4) {
+                                    Image(systemName: domain.sfSymbol)
+                                        .font(.caption2.weight(.semibold))
+                                    Text(domain.czechName)
+                                        .font(.caption.weight(isSelected ? .bold : .medium))
+                                        .lineLimit(1)
+                                        .minimumScaleFactor(0.85)
+                                    Text("\(count)")
+                                        .font(AnatomorfTheme.dataFont(size: 9.5))
+                                        .opacity(0.75)
+                                }
+                                .foregroundStyle(isSelected ? Color.white : AnatomorfTheme.railMuted)
+                                .frame(maxWidth: .infinity)
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 7)
                                 .background(
-                                    isActive ? AnatomorfTheme.railElevated(for: colorScheme) : Color.clear,
+                                    isSelected ? AnatomorfTheme.prussianCobalt : Color.clear,
+                                    in: RoundedRectangle(cornerRadius: 7)
+                                )
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                    .padding(4)
+                    .background(Color.black.opacity(0.22), in: RoundedRectangle(cornerRadius: 9))
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 10)
+
+                    Rectangle().fill(AnatomorfTheme.railRule).frame(height: 1)
+
+                    // Main navigation items
+                    VStack(spacing: 2) {
+                        ForEach(MainTab.allCases) { tab in
+                            let active = store.selectedTab == tab
+                            Button {
+                                store.selectedTab = tab
+                            } label: {
+                                HStack(spacing: 12) {
+                                    Image(systemName: tab.sfSymbol)
+                                        .font(.subheadline.weight(.medium))
+                                        .frame(minWidth: 28, alignment: .center)
+                                    Text(tab.titleCs)
+                                        .font(.subheadline.weight(active ? .semibold : .medium))
+                                        .multilineTextAlignment(.leading)
+                                        .fixedSize(horizontal: false, vertical: true)
+                                    Spacer()
+                                }
+                                .foregroundStyle(active ? Color.white : AnatomorfTheme.railMuted)
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 9)
+                                .background(
+                                    active ? AnatomorfTheme.prussianCobalt : Color.clear,
                                     in: RoundedRectangle(cornerRadius: 8)
                                 )
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 10)
 
-                                if isActive {
-                                    RoundedRectangle(cornerRadius: 2)
-                                        .fill(Color.white)
-                                        .frame(width: 3, height: 28)
-                                }
+                    Rectangle().fill(AnatomorfTheme.railRule).frame(height: 1)
+
+                    // Indexed Domain Modules Ledger (8 Anatomie systems or 8 Mikrosvět modules)
+                    let domainModules = stats.moduleStatistics.filter { $0.moduleId.domain == store.activeDomain }
+                    VStack(alignment: .leading, spacing: 2) {
+                        HStack {
+                            Text(store.activeDomain == .anatomy ? "Anatomické soustavy" : "Moduly Mikrosvěta")
+                            Spacer()
+                            if !dynamicTypeSize.isAccessibilitySize {
+                                Text("Počet")
                             }
                         }
-                        .buttonStyle(.plain)
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(AnatomorfTheme.railMuted)
+                        .padding(.horizontal, 10)
+                        .padding(.top, 12)
+                        .padding(.bottom, 6)
+
+                        ForEach(domainModules) { modStat in
+                            let mod = modStat.moduleId
+                            let isActive = store.studyState.activeModule == mod && (store.selectedTab == .home || store.selectedTab == .atlas)
+                            Button {
+                                let shouldSwitch = (store.selectedTab != .home && store.selectedTab != .atlas)
+                                store.openModuleInAtlas(mod, switchToAtlas: shouldSwitch)
+                            } label: {
+                                ZStack(alignment: .leading) {
+                                    VStack(alignment: .leading, spacing: 5) {
+                                        HStack(alignment: .firstTextBaseline, spacing: 10) {
+                                            Circle()
+                                                .fill(mod.accentColor)
+                                                .frame(width: 8, height: 8)
+                                            VStack(alignment: .leading, spacing: 1) {
+                                                Text(mod.czechName)
+                                                    .font(.subheadline.weight(.semibold))
+                                                    .foregroundStyle(.white)
+                                                    .multilineTextAlignment(.leading)
+                                                    .fixedSize(horizontal: false, vertical: true)
+                                                Text(mod.latinName)
+                                                    .font(AnatomorfTheme.latinFont(size: 11))
+                                                    .foregroundStyle(AnatomorfTheme.railMuted)
+                                                    .multilineTextAlignment(.leading)
+                                                    .fixedSize(horizontal: false, vertical: true)
+                                            }
+                                            Spacer(minLength: 4)
+                                            Text("\(modStat.availableCount)")
+                                                .font(AnatomorfTheme.dataFont(size: 11))
+                                                .foregroundStyle(AnatomorfTheme.railMuted)
+                                        }
+                                        GeometryReader { barGeo in
+                                            ZStack(alignment: .leading) {
+                                                RoundedRectangle(cornerRadius: 1)
+                                                    .fill(Color.white.opacity(0.08))
+                                                    .frame(height: 2)
+                                                RoundedRectangle(cornerRadius: 1)
+                                                    .fill(mod.accentColor)
+                                                    .frame(
+                                                        width: max(modStat.masteredCount > 0 ? 6 : 0, barGeo.size.width * modStat.masteryFraction),
+                                                        height: 2
+                                                    )
+                                            }
+                                        }
+                                        .frame(height: 2)
+                                        .padding(.leading, 18)
+                                    }
+                                    .padding(.horizontal, 10)
+                                    .padding(.vertical, 8)
+                                    .background(
+                                        isActive ? AnatomorfTheme.railElevated(for: colorScheme) : Color.clear,
+                                        in: RoundedRectangle(cornerRadius: 8)
+                                    )
+
+                                    if isActive {
+                                        RoundedRectangle(cornerRadius: 2)
+                                            .fill(Color.white)
+                                            .frame(width: 3, height: 28)
+                                    }
+                                }
+                            }
+                            .buttonStyle(.plain)
+                        }
                     }
+                    .padding(.horizontal, 10)
+                    .padding(.bottom, 12)
                 }
-                .padding(.horizontal, 10)
-                .padding(.bottom, 12)
             }
 
             // Bottom Rank & XP Strip
             VStack(alignment: .leading, spacing: 7) {
-                HStack(alignment: .firstTextBaseline) {
+                AdaptiveAxisStack(horizontalAlignment: .firstTextBaseline, verticalAlignment: .leading, spacing: 4) {
                     Text("Úroveň \(stats.rankInfo.level) · \(stats.rankInfo.fullTitleCs)")
-                        .font(.system(size: 12.5, weight: .semibold))
+                        .font(.caption.weight(.semibold))
                         .foregroundStyle(.white)
-                        .lineLimit(1)
-                    Spacer()
+                        .fixedSize(horizontal: false, vertical: true)
+                    if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                     Text("\(stats.totalXP) XP")
                         .font(AnatomorfTheme.dataFont(size: 11, weight: .semibold))
                         .foregroundStyle(Color(hex: "#82B2EC"))
@@ -351,6 +370,7 @@ public struct ClinicalNavigationRail: View {
                 Rectangle().fill(AnatomorfTheme.railRule).frame(height: 1)
             }
         }
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
         .background(AnatomorfTheme.railBackground(for: colorScheme), ignoresSafeAreaEdges: [.bottom, .leading])
         .background(AnatomorfTheme.alabasterGround(for: colorScheme), ignoresSafeAreaEdges: .top)
     }

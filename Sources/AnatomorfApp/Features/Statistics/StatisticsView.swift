@@ -6,6 +6,7 @@ public struct StatisticsView: View {
     @Bindable public var store: AnatomorfStore
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.horizontalSizeClass) private var hSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var selectedDomainFilter: EducationalDomain? = nil
 
     public init(store: AnatomorfStore) {
@@ -31,7 +32,7 @@ public struct StatisticsView: View {
                 domainComparisonSection(stats: stats)
                 Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(height: 1)
 
-                if hSizeClass == .regular {
+                if hSizeClass == .regular && !dynamicTypeSize.isAccessibilitySize {
                     HStack(alignment: .top, spacing: 0) {
                         moduleProgressChart(stats: stats)
                             .frame(maxWidth: .infinity)
@@ -73,18 +74,19 @@ public struct StatisticsView: View {
 
     private func rankHeader(stats: OverallStatistics) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack(alignment: .firstTextBaseline) {
+            AdaptiveAxisStack(horizontalAlignment: .firstTextBaseline, verticalAlignment: .leading, spacing: 8) {
                 VStack(alignment: .leading, spacing: 3) {
                     Text(stats.rankInfo.fullTitleCs)
-                        .font(.system(size: 26, weight: .bold))
+                        .font(.title.weight(.bold))
                         .tracking(-0.5)
                         .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                        .fixedSize(horizontal: false, vertical: true)
                     Text("Úroveň \(stats.rankInfo.level) z \(ProgressionEngine.maxLevel)")
                         .font(AnatomorfTheme.dataFont(size: 12))
                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                 }
-                Spacer()
-                VStack(alignment: .trailing, spacing: 2) {
+                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
+                VStack(alignment: dynamicTypeSize.isAccessibilitySize ? .leading : .trailing, spacing: 2) {
                     Text("\(stats.totalXP) XP")
                         .font(AnatomorfTheme.dataFont(size: 20, weight: .bold))
                         .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
@@ -103,9 +105,13 @@ public struct StatisticsView: View {
     }
 
     private func overallMetricsLedger(stats: OverallStatistics) -> some View {
-        let cols = hSizeClass == .regular
-            ? Array(repeating: GridItem(.flexible(), spacing: 0), count: 4)
-            : Array(repeating: GridItem(.flexible(), spacing: 0), count: 2)
+        let colCount: Int = {
+            if dynamicTypeSize.isAccessibilitySize {
+                return hSizeClass == .regular ? 2 : 1
+            }
+            return hSizeClass == .regular ? 4 : 2
+        }()
+        let cols = Array(repeating: GridItem(.flexible(), spacing: 0), count: colCount)
         return LazyVGrid(columns: cols, spacing: 0) {
             metricCell(label: "Celkem odpovědí", value: "\(stats.totalAnswered)")
             metricCell(label: "Úspěšnost (1. pokus)", value: "\(Int((stats.firstAttemptAccuracy * 100).rounded())) %")
@@ -123,9 +129,11 @@ public struct StatisticsView: View {
             Text(value)
                 .font(AnatomorfTheme.dataFont(size: 20, weight: .semibold))
                 .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                .minimumScaleFactor(0.75)
             Text(label)
                 .font(.caption)
                 .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                .fixedSize(horizontal: false, vertical: true)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(16)
@@ -134,12 +142,12 @@ public struct StatisticsView: View {
 
     private func domainComparisonSection(stats: OverallStatistics) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack {
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                 Text("Anatomie vs. Mikrosvět")
                     .font(.headline)
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                Spacer()
-                HStack(spacing: 4) {
+                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
+                ClinicalFlowLayout(horizontalSpacing: 6, verticalSpacing: 6) {
                     domainFilterPill(label: "Vše", domain: nil)
                     ForEach(EducationalDomain.allCases) { dom in
                         domainFilterPill(label: dom.czechName, domain: dom)
@@ -147,23 +155,23 @@ public struct StatisticsView: View {
                 }
             }
 
-            HStack(spacing: 12) {
+            AdaptiveAxisStack(horizontalAlignment: .top, verticalAlignment: .leading, spacing: 12) {
                 ForEach(stats.domainStatistics) { dStat in
                     VStack(alignment: .leading, spacing: 6) {
-                        HStack {
+                        AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                             Label(dStat.domain.czechName, systemImage: dStat.domain.sfSymbol)
                                 .font(.subheadline.bold())
                                 .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                            Spacer()
+                            if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                             Text("\(Int((dStat.firstAttemptAccuracy * 100).rounded())) %")
                                 .font(AnatomorfTheme.dataFont(size: 13, weight: .semibold))
                                 .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
                         }
                         ProgressView(value: dStat.masteryFraction)
                             .tint(AnatomorfTheme.primary(for: colorScheme))
-                        HStack {
+                        AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                             Text("Zvládnuto \(dStat.masteredCount)/\(dStat.availableCount)")
-                            Spacer()
+                            if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                             Text("Procvičeno \(dStat.practicedCount)")
                         }
                         .font(AnatomorfTheme.dataFont(size: 10.5))
@@ -269,17 +277,21 @@ public struct StatisticsView: View {
             Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(height: 1)
 
             ForEach(modules) { item in
-                HStack(spacing: 12) {
-                    Circle().fill(item.moduleId.accentColor).frame(width: 9, height: 9)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(item.moduleId.czechName)
-                            .font(.subheadline.weight(.semibold))
-                            .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                        Text(item.moduleId.latinName)
-                            .font(AnatomorfTheme.latinFont(size: 12))
-                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
+                    HStack(spacing: 12) {
+                        Circle().fill(item.moduleId.accentColor).frame(width: 9, height: 9)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(item.moduleId.czechName)
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                .fixedSize(horizontal: false, vertical: true)
+                            Text(item.moduleId.latinName)
+                                .font(AnatomorfTheme.latinFont(size: 12))
+                                .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
                     }
-                    Spacer()
+                    if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                     Text("\(item.masteredCount + item.expertCount)/\(item.availableCount) · \(Int((item.firstAttemptAccuracy * 100).rounded())) %")
                         .font(AnatomorfTheme.dataFont(size: 12))
                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))

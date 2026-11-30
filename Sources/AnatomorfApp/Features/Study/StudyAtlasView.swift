@@ -5,6 +5,7 @@ public struct StudyAtlasView: View {
     @Bindable public var store: AnatomorfStore
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.horizontalSizeClass) private var hSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     @State private var showDictionary: Bool = false
     @State private var showPhoneDetailSheet: Bool = false
@@ -34,7 +35,7 @@ public struct StudyAtlasView: View {
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                     Rectangle().fill(AnatomorfTheme.hairlineRule(for: colorScheme)).frame(width: 1)
                     sideDetailPanel
-                        .frame(width: 328)
+                        .frame(width: dynamicTypeSize.isAccessibilitySize ? 390 : 328)
                         .background(AnatomorfTheme.lightboxSurface(for: colorScheme))
                 }
                 .toolbar(.hidden, for: .navigationBar)
@@ -250,19 +251,7 @@ public struct StudyAtlasView: View {
 
     private var ipadAtlasToolbar: some View {
         let plateTitle = compiledIllustration?.illustration.titleCs ?? store.studyState.activeModule.czechName
-        return HStack(spacing: 8) {
-            SidebarToggleButton(store: store)
-            Text(plateTitle)
-                .font(.system(size: 14.5, weight: .bold))
-                .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                .lineLimit(1)
-                .minimumScaleFactor(0.85)
-            Text(String(format: "%.1f×", store.studyState.viewportTransform.zoomScale))
-                .font(AnatomorfTheme.dataFont(size: 11))
-                .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                .fixedSize()
-            Spacer(minLength: 4)
-
+        let toolbarControls = Group {
             Menu {
                 Picker("Popisky", selection: $store.studyState.labelDisplayMode) {
                     ForEach(LabelDisplayMode.allCases) { mode in
@@ -272,6 +261,8 @@ public struct StudyAtlasView: View {
             } label: {
                 Text("Popisky: \(store.studyState.labelDisplayMode.czechName)")
                     .font(.caption.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
@@ -284,6 +275,8 @@ public struct StudyAtlasView: View {
             } label: {
                 Text("Znalosti")
                     .font(.caption.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .foregroundStyle(store.studyState.showKnowledgeOverlay ? Color.white : AnatomorfTheme.inkPrimary(for: colorScheme))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
@@ -302,6 +295,8 @@ public struct StudyAtlasView: View {
             } label: {
                 Label("Slovník", systemImage: "magnifyingglass")
                     .font(.caption.weight(.semibold))
+                    .lineLimit(1)
+                    .fixedSize()
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
@@ -310,27 +305,70 @@ public struct StudyAtlasView: View {
             }
             .buttonStyle(.plain)
         }
-        .padding(.horizontal, 16)
-        .frame(height: 52)
+
+        return Group {
+            if dynamicTypeSize.isAccessibilitySize {
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack(spacing: 8) {
+                        SidebarToggleButton(store: store)
+                        Text(plateTitle)
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 4)
+                        Text(String(format: "%.1f×", store.studyState.viewportTransform.zoomScale))
+                            .font(AnatomorfTheme.dataFont(size: 11))
+                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                            .fixedSize()
+                    }
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            toolbarControls
+                        }
+                    }
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 8)
+                .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+            } else {
+                HStack(spacing: 8) {
+                    SidebarToggleButton(store: store)
+                    Text(plateTitle)
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.85)
+                    Text(String(format: "%.1f×", store.studyState.viewportTransform.zoomScale))
+                        .font(AnatomorfTheme.dataFont(size: 11))
+                        .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        .fixedSize()
+                    Spacer(minLength: 4)
+                    toolbarControls
+                }
+                .padding(.horizontal, 16)
+                .frame(minHeight: 52)
+            }
+        }
         .background(AnatomorfTheme.alabasterGround(for: colorScheme))
     }
 
     private var knowledgeLegendBar: some View {
-        HStack(spacing: 10) {
+        ClinicalFlowLayout(horizontalSpacing: 10, verticalSpacing: 6) {
             ForEach(MasteryLevel.allCases) { level in
                 HStack(spacing: 4) {
                     Circle().fill(level.badgeColor).frame(width: 8, height: 8)
                     Text(level.czechName)
-                        .font(.system(size: 10.5, weight: .medium))
+                        .font(.caption2.weight(.medium))
                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                 }
             }
         }
         .padding(.horizontal, 12)
-        .padding(.vertical, 6)
-        .background(AnatomorfTheme.lightboxSurface(for: colorScheme), in: Capsule())
-        .overlay(Capsule().stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
+        .padding(.vertical, 8)
+        .background(AnatomorfTheme.lightboxSurface(for: colorScheme), in: RoundedRectangle(cornerRadius: 12))
+        .overlay(RoundedRectangle(cornerRadius: 12).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
         .shadow(color: Color(hex: "#0F1D2B").opacity(0.08), radius: 8, x: 0, y: 3)
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
     }
 
     private var sideDetailPanel: some View {
@@ -429,6 +467,7 @@ public struct StructureDetailContentView: View {
     public let onPracticeRegion: () -> Void
 
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     public var body: some View {
         let progress = store.progressByStructure[structure.id]
@@ -442,24 +481,27 @@ public struct StructureDetailContentView: View {
                 // Header Dossier
                 VStack(alignment: .leading, spacing: 6) {
                     Text(structure.names.cs)
-                        .font(.system(size: 23, weight: .bold))
+                        .font(.title2.weight(.bold))
                         .tracking(-0.4)
                         .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                        .fixedSize(horizontal: false, vertical: true)
 
                     if !structure.names.la.isEmpty {
                         Text(structure.names.la)
                             .font(AnatomorfTheme.latinFont(size: 16.5, weight: .medium))
                             .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                            .fixedSize(horizontal: false, vertical: true)
                     }
 
                     Text("Anglicky: \(structure.names.en)")
                         .font(.caption)
                         .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        .fixedSize(horizontal: false, vertical: true)
 
                     FlowMetaBadges(structure: structure, mastery: mastery)
                         .padding(.top, 6)
 
-                    HStack(spacing: 8) {
+                    AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                         Button {
                             onPracticeRegion()
                         } label: {
@@ -472,6 +514,7 @@ public struct StructureDetailContentView: View {
                             store.toggleBookmark(for: structure.id)
                         } label: {
                             Text(bookmarked ? "Uloženo" : "Uložit")
+                                .frame(maxWidth: dynamicTypeSize.isAccessibilitySize ? .infinity : nil)
                         }
                         .buttonStyle(ClinicalSecondaryButtonStyle())
                     }
@@ -589,7 +632,7 @@ public struct StructureDetailContentView: View {
                 .font(.subheadline.bold())
                 .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
             Text(body)
-                .font(.system(size: 14.5))
+                .font(.callout)
                 .lineSpacing(3)
                 .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
                 .fixedSize(horizontal: false, vertical: true)
@@ -600,15 +643,20 @@ public struct StructureDetailContentView: View {
         Button {
             onSelectRelated(item.id)
         } label: {
-            HStack {
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 4) {
                 Text(item.names.cs)
-                    .font(.system(size: 13, weight: .medium))
+                    .font(.subheadline.weight(.medium))
                     .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                Spacer()
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                if !dynamicTypeSize.isAccessibilitySize { Spacer() }
                 Text(item.names.la)
                     .font(AnatomorfTheme.latinFont(size: 12))
                     .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 10)
             .padding(.vertical, 8)
             .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 7))
@@ -624,19 +672,15 @@ private struct FlowMetaBadges: View {
     @Environment(\.colorScheme) private var colorScheme
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(spacing: 6) {
-                badgePill(dot: structure.primaryModule.accentColor, text: structure.primaryModule.czechName)
-                badgePill(dot: nil, text: structure.resolvedItemType.czechName)
-                badgePill(dot: nil, text: structure.difficulty.czechName)
-            }
-            HStack(spacing: 6) {
-                badgePill(dot: mastery.badgeColor, text: mastery.czechName)
-                if let scale = structure.scale {
-                    badgePill(dot: nil, text: "\(scale.category.czechName) · \(scale.approximateSizeCs)")
-                } else if let reg = structure.regionIds.first {
-                    badgePill(dot: nil, text: reg.czechName)
-                }
+        ClinicalFlowLayout(horizontalSpacing: 6, verticalSpacing: 6) {
+            badgePill(dot: structure.primaryModule.accentColor, text: structure.primaryModule.czechName)
+            badgePill(dot: nil, text: structure.resolvedItemType.czechName)
+            badgePill(dot: nil, text: structure.difficulty.czechName)
+            badgePill(dot: mastery.badgeColor, text: mastery.czechName)
+            if let scale = structure.scale {
+                badgePill(dot: nil, text: "\(scale.category.czechName) · \(scale.approximateSizeCs)")
+            } else if let reg = structure.regionIds.first {
+                badgePill(dot: nil, text: reg.czechName)
             }
         }
     }
@@ -647,9 +691,9 @@ private struct FlowMetaBadges: View {
                 Circle().fill(dot).frame(width: 7, height: 7)
             }
             Text(text)
-                .font(.system(size: 11, weight: .semibold))
+                .font(.caption2.weight(.semibold))
                 .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                .lineLimit(1)
+                .fixedSize(horizontal: false, vertical: true)
         }
         .padding(.horizontal, 9)
         .padding(.vertical, 4)
@@ -777,7 +821,7 @@ private struct ProcessStageExplorerView: View {
             .background(AnatomorfTheme.alabasterGround(for: colorScheme), in: RoundedRectangle(cornerRadius: 8))
             .overlay(RoundedRectangle(cornerRadius: 8).stroke(AnatomorfTheme.hairlineRule(for: colorScheme), lineWidth: 1))
 
-            HStack(spacing: 8) {
+            AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
                 Button {
                     withAnimation(.easeOut(duration: 0.16)) {
                         activeIndex = max(0, clampedIndex - 1)

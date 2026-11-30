@@ -6,6 +6,7 @@ public struct DictionaryView: View {
     public let onSelectStructure: (String) -> Void
     @Environment(\.dismiss) private var dismiss
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     @State private var query: String = ""
     @State private var domainFilter: EducationalDomain? = nil
@@ -115,33 +116,39 @@ public struct DictionaryView: View {
                     Button {
                         onSelectStructure(structure.id)
                     } label: {
-                        HStack(spacing: 10) {
-                            Circle()
-                                .fill(mastery.badgeColor)
-                                .frame(width: 8, height: 8)
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(structure.names.cs)
-                                    .font(.body.weight(.semibold))
-                                    .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                                if !structure.names.la.isEmpty {
-                                    Text(structure.names.la)
-                                        .font(AnatomorfTheme.latinFont(size: 13))
-                                        .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                        AdaptiveAxisStack(horizontalAlignment: .center, verticalAlignment: .leading, spacing: 8) {
+                            HStack(alignment: .firstTextBaseline, spacing: 10) {
+                                Circle()
+                                    .fill(mastery.badgeColor)
+                                    .frame(width: 8, height: 8)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(structure.names.cs)
+                                        .font(.body.weight(.semibold))
+                                        .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                        .fixedSize(horizontal: false, vertical: true)
+                                    if !structure.names.la.isEmpty {
+                                        Text(structure.names.la)
+                                            .font(AnatomorfTheme.latinFont(size: 13))
+                                            .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                            .fixedSize(horizontal: false, vertical: true)
+                                    }
                                 }
                             }
-                            Spacer()
-                            VStack(alignment: .trailing, spacing: 2) {
-                                Text(structure.primaryModule.czechName)
-                                    .font(AnatomorfTheme.dataFont(size: 10.5))
-                                    .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                                Text(structure.resolvedItemType.czechName)
-                                    .font(.caption2.weight(.semibold))
-                                    .foregroundStyle(structure.primaryModule.accentColor)
-                            }
-                            if store.isBookmarked(structure.id) {
-                                Image(systemName: "bookmark.fill")
-                                    .font(.caption)
-                                    .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
+                            if !dynamicTypeSize.isAccessibilitySize { Spacer() }
+                            HStack(spacing: 8) {
+                                VStack(alignment: dynamicTypeSize.isAccessibilitySize ? .leading : .trailing, spacing: 2) {
+                                    Text(structure.primaryModule.czechName)
+                                        .font(AnatomorfTheme.dataFont(size: 10.5))
+                                        .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                    Text(structure.resolvedItemType.czechName)
+                                        .font(.caption2.weight(.semibold))
+                                        .foregroundStyle(structure.primaryModule.accentColor)
+                                }
+                                if store.isBookmarked(structure.id) {
+                                    Image(systemName: "bookmark.fill")
+                                        .font(.caption)
+                                        .foregroundStyle(AnatomorfTheme.primary(for: colorScheme))
+                                }
                             }
                         }
                     }

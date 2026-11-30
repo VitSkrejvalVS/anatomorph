@@ -1,0 +1,202 @@
+{
+  "id": "joints_elbow_anterior",
+  "titleCs": "Loketní kloub – zepředu",
+  "moduleId": "joints",
+  "perspective": "anterior",
+  "availableLayers": [
+    "superficial"
+  ],
+  "defaultLayer": "superficial",
+  "regionId": "upper_limb",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_elbow_humerus",
+      "svgPath": "M 169.0 71.0 Q 174.0 16.0 214.0 16.0 Q 254.0 16.0 257.0 62.0 Q 260.0 108.0 277.0 129.0 Q 294.0 150.0 309.0 162.0 Q 324.0 174.0 319.0 186.0 Q 314.0 198.0 294.0 205.0 Q 274.0 212.0 258.0 218.0 Q 242.0 224.0 224.0 219.0 Q 206.0 214.0 188.0 217.0 Q 170.0 220.0 155.0 213.0 Q 140.0 206.0 129.0 196.0 Q 118.0 186.0 122.0 174.0 Q 126.0 162.0 145.0 144.0 Q 164.0 126.0 169.0 71.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_elbow_cart",
+      "svgPath": "M 142 204 C 158 224 188 226 204 212 C 222 228 258 230 274 210 C 258 220 226 218 204 204 C 186 216 158 214 142 204 Z",
+      "fillHex": "#A6D4E6",
+      "strokeHex": "#3F7A94",
+      "strokeWidth": 1.1,
+      "opacity": 0.88,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_elbow_ulna",
+      "svgPath": "M 217.0 248.0 Q 216.0 224.0 243.0 223.0 Q 270.0 222.0 279.0 236.0 Q 288.0 250.0 284.0 277.0 Q 280.0 304.0 277.0 383.0 Q 274.0 462.0 251.0 462.0 Q 228.0 462.0 230.0 389.0 Q 232.0 316.0 225.0 294.0 Q 218.0 272.0 217.0 248.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_elbow_radius",
+      "svgPath": "M 145.0 237.0 Q 146.0 226.0 170.0 226.0 Q 194.0 226.0 196.0 237.0 Q 198.0 248.0 192.0 257.0 Q 186.0 266.0 191.0 280.0 Q 196.0 294.0 192.0 310.0 Q 188.0 326.0 187.0 394.0 Q 186.0 462.0 165.0 462.0 Q 144.0 462.0 145.0 392.0 Q 146.0 322.0 150.0 297.0 Q 154.0 272.0 149.0 260.0 Q 144.0 248.0 145.0 237.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_elbow_fibers",
+      "svgPath": "M 190 338.0 L 228 356.0 M 190 354.0 L 228 372.0 M 190 370.0 L 228 388.0 M 190 386.0 L 228 404.0 M 190 402.0 L 228 420.0 M 190 418.0 L 228 436.0 M 190 434.0 L 228 452.0 M 146 240 Q 176 236 208 242 M 146 248 Q 176 244 208 250 M 307.6 198.7 Q 296.3 228.4 290.5 259.6 M 303.8 197.6 Q 293.1 227.4 286.2 258.4 M 300.0 196.5 Q 289.9 226.5 281.9 257.2",
+      "fillHex": null,
+      "strokeHex": "#4A8082",
+      "strokeWidth": 0.95,
+      "opacity": 0.52,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "articulatio_cubiti_right_joints_elbow_anterior",
+      "structureId": "articulatio_cubiti",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 138.0 221.0 Q 138.0 206.0 211.0 206.0 Q 284.0 206.0 285.0 221.0 Q 286.0 236.0 212.0 236.0 Q 138.0 236.0 138.0 221.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.2,
+      "opacity": 0.62,
+      "zIndex": 14,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 138,
+        "y": 206,
+        "width": 148,
+        "height": 30
+      },
+      "labelAnchor": {
+        "x": 212,
+        "y": 220
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "membrana_interossea_antebrachii_right_joints_elbow_anterior",
+      "structureId": "membrana_interossea_antebrachii",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 186.0 348.0 Q 186.0 326.0 197.0 331.0 Q 208.0 336.0 220.0 340.0 Q 232.0 344.0 232.0 361.0 Q 232.0 378.0 231.5 398.0 Q 231.0 418.0 230.5 437.0 Q 230.0 456.0 219.0 454.0 Q 208.0 452.0 197.0 449.0 Q 186.0 446.0 186.0 429.0 Q 186.0 412.0 186.0 391.0 Q 186.0 370.0 186.0 348.0 Z",
+      "fillHex": "#B8D6D1",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 22,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 186,
+        "y": 326,
+        "width": 46,
+        "height": 130
+      },
+      "labelAnchor": {
+        "x": 209,
+        "y": 392
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_collaterale_ulnare_right_joints_elbow_anterior",
+      "structureId": "lig_collaterale_ulnare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 284.0 208.0 Q 298.0 184.0 307.0 188.0 Q 316.0 192.0 305.0 230.0 Q 294.0 268.0 284.0 271.0 Q 274.0 274.0 272.0 253.0 Q 270.0 232.0 284.0 208.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 270,
+        "y": 184,
+        "width": 46,
+        "height": 90
+      },
+      "labelAnchor": {
+        "x": 292,
+        "y": 230
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_collaterale_radiale_right_joints_elbow_anterior",
+      "structureId": "lig_collaterale_radiale",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 121.0 198.0 Q 122.0 184.0 131.0 186.0 Q 140.0 188.0 147.0 212.0 Q 154.0 236.0 145.0 240.0 Q 136.0 244.0 128.0 228.0 Q 120.0 212.0 121.0 198.0 Z",
+      "fillHex": "#E5E0CE",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 120,
+        "y": 184,
+        "width": 34,
+        "height": 60
+      },
+      "labelAnchor": {
+        "x": 134,
+        "y": 214
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_anulare_radii_right_joints_elbow_anterior",
+      "structureId": "lig_anulare_radii",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 138.0 244.0 Q 138.0 232.0 154.0 229.0 Q 170.0 226.0 193.0 230.0 Q 216.0 234.0 216.0 246.0 Q 216.0 258.0 193.0 255.0 Q 170.0 252.0 154.0 254.0 Q 138.0 256.0 138.0 244.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 28,
+      "layer": "superficial",
+      "boundingBox": {
+        "x": 138,
+        "y": 226,
+        "width": 78,
+        "height": 32
+      },
+      "labelAnchor": {
+        "x": 176,
+        "y": 242
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}

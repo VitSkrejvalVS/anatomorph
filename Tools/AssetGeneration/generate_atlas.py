@@ -34,6 +34,15 @@ from heart_atlas_geometry import (
     HEART_VIEWBOX,
     build_heart_plate_data,
 )
+from joints_atlas_geometry import (
+    JOINTS_CUSTOM_PLATE_IDS,
+    JOINTS_PLATE_DEFINITIONS,
+    build_joint_plate_data,
+)
+from joints_catalog_data import (
+    JOINTS_SHARED_MODULES,
+    JOINTS_STRUCTURES,
+)
 from mikrosvet_catalog_part1 import (
     BACTERIOLOGY_ITEMS,
     CELL_BIOLOGY_ITEMS,
@@ -71,6 +80,7 @@ from vector_geometry import (
 
 ALL_ANATOMY_RAW = (
     SKELETAL_STRUCTURES
+    + JOINTS_STRUCTURES
     + ORGANS_STRUCTURES
     + HEART_NEW_STRUCTURES
     + ARTERIES_STRUCTURES
@@ -100,6 +110,8 @@ for _p in PLATE_DEFINITIONS:
         _BASE_PLATES.append(_p[:9] + (HEART_VIEWBOX,))
     else:
         _BASE_PLATES.append(_p)
+    if _p[0] == "skeleton_pelvis_anterior":
+        _BASE_PLATES.extend(JOINTS_PLATE_DEFINITIONS)
 
 ALL_PLATE_DEFINITIONS = _BASE_PLATES + MIKROSVET_PLATE_DEFINITIONS
 ALL_PLATE_MAP = {p[0]: p for p in ALL_PLATE_DEFINITIONS}
@@ -133,12 +145,14 @@ def main() -> None:
     plate_elements: Dict[str, List[Dict]] = {p[0]: [] for p in ALL_PLATE_DEFINITIONS}
     plate_z_counter: Dict[str, int] = {p[0]: 10 for p in ALL_PLATE_DEFINITIONS}
 
-    # Pre-build all custom high-detail anatomical plates (Heart 6 + Coronary, Skeleton 6, Muscles 5, Organs 5)
+    # Pre-build all custom high-detail anatomical plates (Heart 6 + Coronary, Skeleton 6, Joints 13, Muscles 5, Organs 5)
     custom_plate_builders = {}
     for hpid in HEART_CUSTOM_PLATE_IDS:
         custom_plate_builders[hpid] = build_heart_plate_data
     for spid in SKELETON_CUSTOM_PLATE_IDS:
         custom_plate_builders[spid] = build_skeleton_plate_data
+    for jpid in JOINTS_CUSTOM_PLATE_IDS:
+        custom_plate_builders[jpid] = build_joint_plate_data
     for mpid in MUSCLE_CUSTOM_PLATE_IDS:
         custom_plate_builders[mpid] = build_muscle_plate_data
     for opid in ORGANS_CUSTOM_PLATE_IDS:
@@ -164,7 +178,7 @@ def main() -> None:
             loc_cs, plates_spec,
         ) = row
 
-        resolved_modules = HEART_SHARED_VESSEL_MODULES.get(sid, modules)
+        resolved_modules = HEART_SHARED_VESSEL_MODULES.get(sid, JOINTS_SHARED_MODULES.get(sid, modules))
 
         representations: List[Dict] = []
         for plate_id, layer, kind, coords_spec in plates_spec:

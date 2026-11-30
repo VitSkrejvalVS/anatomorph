@@ -29,8 +29,9 @@ public enum EducationalDomain: String, Codable, CaseIterable, Identifiable, Send
 }
 
 public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sendable, Hashable {
-    // Anatomie (8 modules — preserved raw values)
+    // Anatomie (9 modules — preserved raw values + Klouby a vazy)
     case skeletal
+    case joints
     case organs
     case arteries
     case brain
@@ -53,7 +54,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
 
     public var domain: EducationalDomain {
         switch self {
-        case .skeletal, .organs, .arteries, .brain, .muscles, .nerves, .veins, .lymphatic:
+        case .skeletal, .joints, .organs, .arteries, .brain, .muscles, .nerves, .veins, .lymphatic:
             return .anatomy
         case .cellBiology, .bacteriology, .virology, .mycology, .parasitology, .immunology, .histology, .molecularBiology:
             return .microbiology
@@ -61,7 +62,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     }
 
     public static var anatomyModules: [AnatomicalModuleID] {
-        [.skeletal, .organs, .arteries, .brain, .muscles, .nerves, .veins, .lymphatic]
+        [.skeletal, .joints, .organs, .arteries, .brain, .muscles, .nerves, .veins, .lymphatic]
     }
 
     public static var mikrosvetModules: [AnatomicalModuleID] {
@@ -75,6 +76,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     public var czechName: String {
         switch self {
         case .skeletal: return "Kosterní soustava"
+        case .joints: return "Klouby a vazy"
         case .organs: return "Vnitřní orgány"
         case .arteries: return "Tepenná soustava"
         case .brain: return "Mozek"
@@ -96,6 +98,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     public var latinName: String {
         switch self {
         case .skeletal: return "Systema skeletale"
+        case .joints: return "Systema articulare"
         case .organs: return "Viscera"
         case .arteries: return "Systema arteriosum"
         case .brain: return "Encephalon"
@@ -117,6 +120,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     public var promptNounAccusative: String {
         switch self {
         case .skeletal: return "kost"
+        case .joints: return "kloub nebo vaz"
         case .organs: return "orgán"
         case .arteries: return "tepnu"
         case .brain: return "strukturu mozku"
@@ -138,6 +142,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     public var sfSymbol: String {
         switch self {
         case .skeletal: return "figure.stand"
+        case .joints: return "link.circle.fill"
         case .organs: return "lungs.fill"
         case .arteries: return "heart.fill"
         case .brain: return "brain.head.profile"
@@ -160,6 +165,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     public var accentHex: String {
         switch self {
         case .skeletal: return "#D4C5A9"
+        case .joints: return "#2A8C8C"          // Clinical articular teal
         case .organs: return "#8E2944"
         case .arteries: return "#C62828"
         case .brain: return "#6E44A8"
@@ -181,6 +187,7 @@ public enum AnatomicalModuleID: String, Codable, CaseIterable, Identifiable, Sen
     public var targetStructureCount: Int {
         switch self {
         case .skeletal: return 100
+        case .joints: return 45
         case .organs: return 40
         case .arteries: return 60
         case .brain: return 40

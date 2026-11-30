@@ -1,0 +1,328 @@
+{
+  "id": "joints_knee_sagittal",
+  "titleCs": "Kolenní kloub – sagitální řez",
+  "moduleId": "joints",
+  "perspective": "sagittal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "lower_limb",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_quad_muscle",
+      "svgPath": "M 114.5 26.0 Q 114.0 14.0 131.0 13.0 Q 148.0 12.0 165.0 13.0 Q 182.0 14.0 181.0 29.0 Q 180.0 44.0 177.0 58.0 Q 174.0 72.0 170.0 83.0 Q 166.0 94.0 156.0 97.0 Q 146.0 100.0 136.0 97.0 Q 126.0 94.0 123.0 80.0 Q 120.0 66.0 117.5 52.0 Q 115.0 38.0 114.5 26.0 Z",
+      "fillHex": "#B84F45",
+      "strokeHex": "#752A24",
+      "strokeWidth": 1.35,
+      "opacity": 0.88,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_quad_fibers",
+      "svgPath": "M 130 22 Q 134 56 138 88 M 148 20 Q 150 56 148 92 M 166 22 Q 162 56 158 88",
+      "fillHex": null,
+      "strokeHex": "#7E2B24",
+      "strokeWidth": 0.9,
+      "opacity": 0.45,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_fem_sag",
+      "svgPath": "M 204.0 44.0 Q 206.0 14.0 223.0 13.0 Q 240.0 12.0 257.0 13.0 Q 274.0 14.0 274.0 43.0 Q 274.0 72.0 274.0 102.0 Q 274.0 132.0 291.0 148.0 Q 308.0 164.0 316.0 186.0 Q 324.0 208.0 318.0 228.0 Q 312.0 248.0 292.0 257.0 Q 272.0 266.0 245.0 266.0 Q 218.0 266.0 202.0 254.0 Q 186.0 242.0 184.0 217.0 Q 182.0 192.0 189.0 165.0 Q 196.0 138.0 199.0 106.0 Q 202.0 74.0 204.0 44.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_fem_sag_trab",
+      "svgPath": "M 222 18 L 222 136 C 222 162 258 162 258 136 L 258 18 M 206 202 Q 252 184 294 218 M 216 238 Q 258 214 298 238",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.1,
+      "opacity": 0.45,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_pat_sag",
+      "svgPath": "M 111.0 190.0 Q 114.0 168.0 129.0 166.0 Q 144.0 164.0 151.0 180.0 Q 158.0 196.0 154.0 214.0 Q 150.0 232.0 138.0 237.0 Q 126.0 242.0 117.0 227.0 Q 108.0 212.0 111.0 190.0 Z",
+      "fillHex": "#F4EEE0",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.5,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_tib_sag",
+      "svgPath": "M 172.0 292.0 Q 178.0 286.0 237.0 286.0 Q 296.0 286.0 304.0 295.0 Q 312.0 304.0 303.0 324.0 Q 294.0 344.0 286.0 368.0 Q 278.0 392.0 276.0 428.0 Q 274.0 464.0 256.0 465.0 Q 238.0 466.0 219.0 465.0 Q 200.0 464.0 198.0 426.0 Q 196.0 388.0 182.0 373.0 Q 168.0 358.0 169.0 342.0 Q 170.0 326.0 168.0 312.0 Q 166.0 298.0 172.0 292.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_knee_sag_fibers",
+      "svgPath": "M 136.6 246.3 Q 155.4 292.3 166.5 340.8 M 131.8 247.8 Q 151.8 293.5 162.2 342.2 M 127.0 249.3 Q 148.1 294.6 157.9 343.6 M 152.8 96.6 Q 147.6 127.6 145.0 158.9 M 146.1 95.8 Q 142.5 127.0 138.9 158.2 M 139.4 95.0 Q 137.4 126.4 132.8 157.5",
+      "fillHex": null,
+      "strokeHex": "#7A8C9C",
+      "strokeWidth": 0.9,
+      "opacity": 0.5,
+      "aboveElements": true
+    }
+  ],
+  "elements": [
+    {
+      "id": "capsula_articularis_midline_joints_knee_sagittal",
+      "structureId": "capsula_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 302.0 163.0 Q 306.0 158.0 321.0 176.0 Q 336.0 194.0 340.0 221.0 Q 344.0 248.0 337.0 276.0 Q 330.0 304.0 321.0 311.0 Q 312.0 318.0 308.0 311.0 Q 304.0 304.0 313.0 276.0 Q 322.0 248.0 321.0 225.0 Q 320.0 202.0 309.0 185.0 Q 298.0 168.0 302.0 163.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 16,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 298,
+        "y": 158,
+        "width": 46,
+        "height": 160
+      },
+      "labelAnchor": {
+        "x": 330,
+        "y": 248
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "bursa_suprapatellaris_right_joints_knee_sagittal",
+      "structureId": "bursa_suprapatellaris",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 161.0 115.0 Q 164.0 96.0 175.0 99.0 Q 186.0 102.0 188.0 130.0 Q 190.0 158.0 182.0 171.0 Q 174.0 184.0 165.0 179.0 Q 156.0 174.0 157.0 154.0 Q 158.0 134.0 161.0 115.0 Z",
+      "fillHex": "#90CFE3",
+      "strokeHex": "#2D7791",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 22,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 156,
+        "y": 96,
+        "width": 34,
+        "height": 88
+      },
+      "labelAnchor": {
+        "x": 171.3,
+        "y": 141.3
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "corpus_adiposum_infrapatellare_right_joints_knee_sagittal",
+      "structureId": "corpus_adiposum_infrapatellare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 145.0 260.0 Q 146.0 244.0 166.0 247.0 Q 186.0 250.0 191.0 262.0 Q 196.0 274.0 187.0 283.0 Q 178.0 292.0 171.0 298.0 Q 164.0 304.0 154.0 290.0 Q 144.0 276.0 145.0 260.0 Z",
+      "fillHex": "#F2D27A",
+      "strokeHex": "#A8832A",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 24,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 144,
+        "y": 244,
+        "width": 52,
+        "height": 60
+      },
+      "labelAnchor": {
+        "x": 169.0,
+        "y": 273.3
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "tendo_m_quadricipitis_right_joints_knee_sagittal",
+      "structureId": "tendo_m_quadricipitis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 122.0 128.0 Q 126.0 86.0 147.0 86.0 Q 168.0 86.0 162.0 126.0 Q 156.0 166.0 137.0 168.0 Q 118.0 170.0 122.0 128.0 Z",
+      "fillHex": "#E6E9ED",
+      "strokeHex": "#54687A",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 26,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 118,
+        "y": 86,
+        "width": 50,
+        "height": 84
+      },
+      "labelAnchor": {
+        "x": 142.0,
+        "y": 127.0
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_patellae_right_joints_knee_sagittal",
+      "structureId": "lig_patellae",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 128.0 236.0 Q 138.5 232.6 143.4 247.3 Q 148.3 262.0 153.4 276.6 Q 158.6 291.3 162.9 306.1 Q 167.3 321.0 171.4 336.0 Q 175.5 350.9 166.0 354.0 Q 156.5 357.1 154.5 341.4 Q 152.4 325.8 148.7 310.7 Q 144.9 295.7 139.2 281.2 Q 133.4 266.8 125.5 253.1 Q 117.5 239.4 128.0 236.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 28,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 117.5,
+        "y": 232.6,
+        "width": 58.0,
+        "height": 124.4
+      },
+      "labelAnchor": {
+        "x": 142,
+        "y": 296
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "cartilago_articularis_midline_joints_knee_sagittal",
+      "structureId": "cartilago_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 145.0 173.0 Q 148.0 172.0 156.0 184.0 Q 164.0 196.0 160.0 213.0 Q 156.0 230.0 151.0 229.0 Q 146.0 228.0 150.0 212.0 Q 154.0 196.0 148.0 185.0 Q 142.0 174.0 145.0 173.0 Z M 171.0 187.0 Q 174.0 186.0 180.0 214.0 Q 186.0 242.0 202.0 254.0 Q 218.0 266.0 246.0 266.0 Q 274.0 266.0 294.0 255.0 Q 314.0 244.0 317.0 248.0 Q 320.0 252.0 298.0 264.0 Q 276.0 276.0 245.0 276.0 Q 214.0 276.0 196.0 262.0 Q 178.0 248.0 173.0 218.0 Q 168.0 188.0 171.0 187.0 Z M 180.0 283.0 Q 180.0 278.0 237.0 278.0 Q 294.0 278.0 294.0 283.0 Q 294.0 288.0 237.0 288.0 Q 180.0 288.0 180.0 283.0 Z",
+      "fillHex": "#A6D4E6",
+      "strokeHex": "#3F7A94",
+      "strokeWidth": 1.3,
+      "opacity": 0.94,
+      "zIndex": 30,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 142,
+        "y": 172,
+        "width": 178,
+        "height": 116
+      },
+      "labelAnchor": {
+        "x": 246,
+        "y": 272
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "meniscus_medialis_right_joints_knee_sagittal",
+      "structureId": "meniscus_medialis",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 185.0 272.0 Q 186.0 264.0 198.0 270.0 Q 210.0 276.0 197.0 278.0 Q 184.0 280.0 185.0 272.0 Z M 297.0 270.0 Q 296.0 260.0 282.0 268.0 Q 268.0 276.0 283.0 278.0 Q 298.0 280.0 297.0 270.0 Z",
+      "fillHex": "#7AB5CC",
+      "strokeHex": "#2F667E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 32,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 184,
+        "y": 260,
+        "width": 114,
+        "height": 20
+      },
+      "labelAnchor": {
+        "x": 286,
+        "y": 274
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_cruciatum_posterius_right_joints_knee_sagittal",
+      "structureId": "lig_cruciatum_posterius",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 284.0 282.0 Q 278.4 286.1 273.9 276.3 Q 269.4 266.5 263.8 257.5 Q 258.2 248.6 251.3 240.5 Q 244.4 232.5 236.2 225.5 Q 228.0 218.4 234.0 214.0 Q 240.0 209.6 246.6 217.8 Q 253.1 226.1 259.7 234.4 Q 266.2 242.7 272.2 251.4 Q 278.1 260.1 283.9 269.0 Q 289.6 277.9 284.0 282.0 Z",
+      "fillHex": "#B8D6D1",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 34,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 228.0,
+        "y": 209.6,
+        "width": 61.7,
+        "height": 76.6
+      },
+      "labelAnchor": {
+        "x": 266,
+        "y": 244
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_cruciatum_anterius_right_joints_knee_sagittal",
+      "structureId": "lig_cruciatum_anterius",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 214.0 278.0 Q 209.6 273.2 216.6 266.3 Q 223.6 259.3 230.7 252.3 Q 237.8 245.4 245.2 238.8 Q 252.6 232.3 259.9 225.6 Q 267.2 218.9 272.0 224.0 Q 276.8 229.1 268.1 234.4 Q 259.5 239.6 251.8 245.9 Q 244.1 252.2 237.3 259.4 Q 230.5 266.6 224.4 274.7 Q 218.4 282.8 214.0 278.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 36,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 209.6,
+        "y": 218.9,
+        "width": 67.2,
+        "height": 63.9
+      },
+      "labelAnchor": {
+        "x": 238,
+        "y": 254
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}

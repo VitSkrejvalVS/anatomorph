@@ -158,4 +158,64 @@ final class CatalogIntegrityTests: XCTestCase {
             }
         }
     }
+
+    func testJointsModulePlatesAndHitTesting() throws {
+        let catalog = try AnatomyCatalogLoader.loadCatalog(from: AnatomorfResourcesBundle.bundle)
+        let repo = IllustrationRepository(bundle: AnatomorfResourcesBundle.bundle, maxCachedPlates: 16)
+
+        XCTAssertTrue(AnatomicalModuleID.anatomyModules.contains(.joints))
+        let jointStructures = catalog.structuresByModule[.joints] ?? []
+        XCTAssertGreaterThanOrEqual(jointStructures.count, AnatomicalModuleID.joints.targetStructureCount)
+
+        let expectedJointPlates = [
+            "joints_overview_anterior",
+            "joints_synovial_section",
+            "joints_knee_anterior",
+            "joints_knee_sagittal",
+            "joints_shoulder_anterior",
+            "joints_shoulder_coronal",
+            "joints_hip_anterior",
+            "joints_hip_coronal",
+            "joints_elbow_anterior",
+            "joints_ankle_lateral",
+            "joints_ankle_medial",
+            "joints_wrist_anterior",
+            "joints_spine_ligaments",
+        ]
+        for pid in expectedJointPlates {
+            let compiled = try repo.loadCompiled(id: pid)
+            XCTAssertFalse(compiled.elements.isEmpty, "Joint plate \(pid) has no elements")
+            XCTAssertFalse(compiled.illustration.contextPaths.isEmpty, "Joint plate \(pid) should include bone osteology context")
+        }
+
+        // Verify major joints on full-body overview are directly hittable
+        let overview = try repo.loadCompiled(id: "joints_overview_anterior")
+        for targetId in ["articulatio_humeri", "articulatio_cubiti", "articulatio_coxae", "articulatio_genus", "articulatio_talocruralis"] {
+            let el = try XCTUnwrap(overview.elementsByStructureId[targetId]?.first, "Missing \(targetId) on joints_overview_anterior")
+            let outcome = HitTestEngine.hitTest(canvasPoint: el.element.labelAnchor, in: overview, activeLayer: .superficial)
+            switch outcome {
+            case .hit(let c):
+                XCTAssertEqual(c.structureId, targetId)
+            case .ambiguous(let list):
+                XCTAssertTrue(list.contains { $0.structureId == targetId })
+            case .miss:
+                XCTFail("Missed \(targetId) on joints_overview_anterior")
+            }
+        }
+
+        // Verify key ligaments and menisci on knee anterior plate are hittable
+        let kneeAnt = try repo.loadCompiled(id: "joints_knee_anterior")
+        for targetId in ["lig_cruciatum_anterius", "lig_cruciatum_posterius", "lig_collaterale_tibiale", "lig_collaterale_fibulare", "meniscus_medialis", "meniscus_lateralis"] {
+            let el = try XCTUnwrap(kneeAnt.elementsByStructureId[targetId]?.first, "Missing \(targetId) on joints_knee_anterior")
+            let outcome = HitTestEngine.hitTest(canvasPoint: el.element.labelAnchor, in: kneeAnt, activeLayer: .superficial)
+            switch outcome {
+            case .hit(let c):
+                XCTAssertEqual(c.structureId, targetId)
+            case .ambiguous(let list):
+                XCTAssertTrue(list.contains { $0.structureId == targetId })
+            case .miss:
+                XCTFail("Missed \(targetId) on joints_knee_anterior")
+            }
+        }
+    }
 }

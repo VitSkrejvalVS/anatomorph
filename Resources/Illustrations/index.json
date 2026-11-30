@@ -299,6 +299,296 @@
       ]
     },
     {
+      "id": "joints_overview_anterior",
+      "titleCs": "Klouby těla – přehled zepředu",
+      "moduleId": "joints",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "whole_body",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_overview_anterior.json",
+      "structureIds": [
+        "articulatio_acromioclavicularis",
+        "articulatio_coxae",
+        "articulatio_cubiti",
+        "articulatio_genus",
+        "articulatio_humeri",
+        "articulatio_radiocarpea",
+        "articulatio_sacroiliaca",
+        "articulatio_sternoclavicularis",
+        "articulatio_talocruralis",
+        "articulatio_temporomandibularis",
+        "articulationes_intervertebrales",
+        "articulationes_manus",
+        "articulationes_pedis",
+        "symphysis_pubica"
+      ]
+    },
+    {
+      "id": "joints_synovial_section",
+      "titleCs": "Stavba synoviálního kloubu – řez",
+      "moduleId": "joints",
+      "perspective": "coronal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "lower_limb",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_synovial_section.json",
+      "structureIds": [
+        "bursa_synovialis",
+        "capsula_articularis",
+        "cartilago_articularis",
+        "cavitas_articularis",
+        "discus_articularis",
+        "membrana_fibrosa",
+        "membrana_synovialis",
+        "periosteum"
+      ]
+    },
+    {
+      "id": "joints_knee_anterior",
+      "titleCs": "Kolenní kloub – zepředu",
+      "moduleId": "joints",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "lower_limb",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_knee_anterior.json",
+      "structureIds": [
+        "articulatio_genus",
+        "lig_collaterale_fibulare",
+        "lig_collaterale_tibiale",
+        "lig_cruciatum_anterius",
+        "lig_cruciatum_posterius",
+        "lig_transversum_genus",
+        "meniscus_lateralis",
+        "meniscus_medialis"
+      ]
+    },
+    {
+      "id": "joints_knee_sagittal",
+      "titleCs": "Kolenní kloub – sagitální řez",
+      "moduleId": "joints",
+      "perspective": "sagittal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "lower_limb",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_knee_sagittal.json",
+      "structureIds": [
+        "bursa_suprapatellaris",
+        "capsula_articularis",
+        "cartilago_articularis",
+        "corpus_adiposum_infrapatellare",
+        "lig_cruciatum_anterius",
+        "lig_cruciatum_posterius",
+        "lig_patellae",
+        "meniscus_medialis",
+        "tendo_m_quadricipitis"
+      ]
+    },
+    {
+      "id": "joints_shoulder_anterior",
+      "titleCs": "Ramenní kloub – zepředu",
+      "moduleId": "joints",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "upper_limb",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_shoulder_anterior.json",
+      "structureIds": [
+        "articulatio_acromioclavicularis",
+        "articulatio_humeri",
+        "lig_acromioclaviculare",
+        "lig_coracoacromiale",
+        "lig_coracoclaviculare",
+        "ligg_glenohumeralia",
+        "tendo_capitis_longi_bicipitis",
+        "tendo_m_supraspinati"
+      ]
+    },
+    {
+      "id": "joints_shoulder_coronal",
+      "titleCs": "Ramenní kloub – frontální řez",
+      "moduleId": "joints",
+      "perspective": "coronal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "upper_limb",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_shoulder_coronal.json",
+      "structureIds": [
+        "bursa_subacromialis",
+        "capsula_articularis",
+        "cartilago_articularis",
+        "cavitas_articularis",
+        "labrum_glenoidale",
+        "tendo_capitis_longi_bicipitis",
+        "tendo_m_supraspinati"
+      ]
+    },
+    {
+      "id": "joints_hip_anterior",
+      "titleCs": "Kyčelní kloub – zepředu",
+      "moduleId": "joints",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "pelvis",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_hip_anterior.json",
+      "structureIds": [
+        "articulatio_coxae",
+        "lig_iliofemorale",
+        "lig_ischiofemorale",
+        "lig_pubofemorale"
+      ]
+    },
+    {
+      "id": "joints_hip_coronal",
+      "titleCs": "Kyčelní kloub – frontální řez",
+      "moduleId": "joints",
+      "perspective": "coronal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "pelvis",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_hip_coronal.json",
+      "structureIds": [
+        "capsula_articularis",
+        "cartilago_articularis",
+        "cavitas_articularis",
+        "labrum_acetabulare",
+        "lig_capitis_femoris",
+        "lig_transversum_acetabuli"
+      ]
+    },
+    {
+      "id": "joints_elbow_anterior",
+      "titleCs": "Loketní kloub – zepředu",
+      "moduleId": "joints",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "upper_limb",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_elbow_anterior.json",
+      "structureIds": [
+        "articulatio_cubiti",
+        "lig_anulare_radii",
+        "lig_collaterale_radiale",
+        "lig_collaterale_ulnare",
+        "membrana_interossea_antebrachii"
+      ]
+    },
+    {
+      "id": "joints_ankle_lateral",
+      "titleCs": "Hlezenní kloub – zevní pohled",
+      "moduleId": "joints",
+      "perspective": "lateral_right",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "foot",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_ankle_lateral.json",
+      "structureIds": [
+        "aponeurosis_plantaris",
+        "articulatio_talocruralis",
+        "lig_calcaneofibulare",
+        "lig_talofibulare_anterius",
+        "lig_talofibulare_posterius",
+        "syndesmosis_tibiofibularis",
+        "tendo_calcaneus"
+      ]
+    },
+    {
+      "id": "joints_ankle_medial",
+      "titleCs": "Hlezenní kloub – vnitřní pohled",
+      "moduleId": "joints",
+      "perspective": "lateral_left",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "foot",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_ankle_medial.json",
+      "structureIds": [
+        "aponeurosis_plantaris",
+        "articulatio_talocruralis",
+        "lig_calcaneonaviculare_plantare",
+        "lig_deltoideum",
+        "tendo_calcaneus"
+      ]
+    },
+    {
+      "id": "joints_wrist_anterior",
+      "titleCs": "Zápěstní kloub a karpální tunel",
+      "moduleId": "joints",
+      "perspective": "anterior",
+      "availableLayers": [
+        "superficial"
+      ],
+      "defaultLayer": "superficial",
+      "regionId": "hand",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_wrist_anterior.json",
+      "structureIds": [
+        "articulatio_radiocarpea",
+        "articulationes_manus",
+        "discus_articularis_radioulnaris",
+        "lig_collaterale_carpi_radiale",
+        "lig_collaterale_carpi_ulnare",
+        "retinaculum_flexorum"
+      ]
+    },
+    {
+      "id": "joints_spine_ligaments",
+      "titleCs": "Vazy páteře a meziobratlové ploténky",
+      "moduleId": "joints",
+      "perspective": "sagittal_section",
+      "availableLayers": [
+        "internal"
+      ],
+      "defaultLayer": "internal",
+      "regionId": "spine",
+      "sexVariant": "neutral",
+      "relativePath": "Joints/joints_spine_ligaments.json",
+      "structureIds": [
+        "anulus_fibrosus",
+        "articulationes_intervertebrales",
+        "disci_intervertebrales",
+        "lig_flavum",
+        "lig_interspinale",
+        "lig_longitudinale_anterius",
+        "lig_longitudinale_posterius",
+        "nucleus_pulposus"
+      ]
+    },
+    {
       "id": "organs_anterior_male",
       "titleCs": "Vnitřní orgány – muž (zepředu)",
       "moduleId": "organs",

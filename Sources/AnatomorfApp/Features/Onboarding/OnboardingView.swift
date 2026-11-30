@@ -54,30 +54,35 @@ public struct OnboardingView: View {
             VStack(spacing: 0) {
                 TabView(selection: $pageIndex) {
                     ForEach(slides) { slide in
-                        VStack(spacing: 20) {
-                            Spacer()
-                            ZStack {
-                                RoundedRectangle(cornerRadius: 16)
-                                    .fill(AnatomorfTheme.railBackground(for: colorScheme))
-                                    .frame(width: 96, height: 96)
-                                Image(systemName: slide.symbol)
-                                    .font(.system(size: 42, weight: .medium))
-                                    .foregroundStyle(.white)
+                        ScrollView {
+                            VStack(spacing: 20) {
+                                Spacer(minLength: 24)
+                                ZStack {
+                                    RoundedRectangle(cornerRadius: 16)
+                                        .fill(AnatomorfTheme.railBackground(for: colorScheme))
+                                        .frame(width: 96, height: 96)
+                                    Image(systemName: slide.symbol)
+                                        .font(.system(size: 42, weight: .medium))
+                                        .foregroundStyle(.white)
+                                }
+
+                                Text(slide.title)
+                                    .font(.title2.weight(.bold))
+                                    .tracking(-0.4)
+                                    .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
+                                    .multilineTextAlignment(.center)
+                                    .fixedSize(horizontal: false, vertical: true)
+
+                                Text(slide.description)
+                                    .font(.body)
+                                    .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
+                                    .multilineTextAlignment(.center)
+                                    .fixedSize(horizontal: false, vertical: true)
+                                    .frame(maxWidth: 480)
+                                    .padding(.horizontal, 28)
+                                Spacer(minLength: 24)
                             }
-
-                            Text(slide.title)
-                                .font(.system(size: 24, weight: .bold))
-                                .tracking(-0.4)
-                                .foregroundStyle(AnatomorfTheme.inkPrimary(for: colorScheme))
-                                .multilineTextAlignment(.center)
-
-                            Text(slide.description)
-                                .font(.body)
-                                .foregroundStyle(AnatomorfTheme.inkSecondary(for: colorScheme))
-                                .multilineTextAlignment(.center)
-                                .frame(maxWidth: 440)
-                                .padding(.horizontal, 28)
-                            Spacer()
+                            .frame(maxWidth: .infinity)
                         }
                         .tag(slide.id)
                     }

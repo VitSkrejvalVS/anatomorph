@@ -1,0 +1,211 @@
+{
+  "id": "joints_hip_coronal",
+  "titleCs": "Kyčelní kloub – frontální řez",
+  "moduleId": "joints",
+  "perspective": "coronal_section",
+  "availableLayers": [
+    "internal"
+  ],
+  "defaultLayer": "internal",
+  "regionId": "pelvis",
+  "sexVariant": "neutral",
+  "viewBox": {
+    "x": 0,
+    "y": 0,
+    "width": 440,
+    "height": 480
+  },
+  "contextPaths": [
+    {
+      "id": "ctx_acetabulum_cor",
+      "svgPath": "M 239.0 61.0 Q 252.0 24.0 305.0 24.0 Q 358.0 24.0 370.0 79.0 Q 382.0 134.0 372.0 190.0 Q 362.0 246.0 353.0 291.0 Q 344.0 336.0 309.0 340.0 Q 274.0 344.0 269.0 319.0 Q 264.0 294.0 276.0 283.0 Q 288.0 272.0 294.0 248.0 Q 300.0 224.0 297.0 199.0 Q 294.0 174.0 279.0 158.0 Q 264.0 142.0 243.0 140.0 Q 222.0 138.0 224.0 118.0 Q 226.0 98.0 239.0 61.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_fem_cor",
+      "svgPath": "M 203.0 169.0 Q 214.0 154.0 238.0 157.0 Q 262.0 160.0 274.0 179.0 Q 286.0 198.0 284.0 222.0 Q 282.0 246.0 265.0 260.0 Q 248.0 274.0 227.0 274.0 Q 206.0 274.0 197.0 289.0 Q 188.0 304.0 197.0 314.0 Q 206.0 324.0 196.0 334.0 Q 186.0 344.0 185.0 403.0 Q 184.0 462.0 150.0 462.0 Q 116.0 462.0 115.0 388.0 Q 114.0 314.0 101.0 280.0 Q 88.0 246.0 96.0 220.0 Q 104.0 194.0 121.0 195.0 Q 138.0 196.0 153.0 204.0 Q 168.0 212.0 180.0 198.0 Q 192.0 184.0 203.0 169.0 Z",
+      "fillHex": "#EDE4CE",
+      "strokeHex": "#6E5F47",
+      "strokeWidth": 1.6,
+      "opacity": 0.96,
+      "aboveElements": false
+    },
+    {
+      "id": "ctx_hip_trabeculae",
+      "svgPath": "M 134 460 L 134 342 C 134 316 166 316 166 342 L 166 460 M 172 326 Q 198 250 258 184 M 162 316 Q 192 246 244 176 M 118 278 Q 166 226 248 228 M 114 252 Q 168 206 238 208",
+      "fillHex": null,
+      "strokeHex": "#A69477",
+      "strokeWidth": 1.1,
+      "opacity": 0.5,
+      "aboveElements": false
+    }
+  ],
+  "elements": [
+    {
+      "id": "capsula_articularis_midline_joints_hip_coronal",
+      "structureId": "capsula_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 216.0 141.0 Q 214.0 134.0 187.0 151.0 Q 160.0 168.0 146.0 181.0 Q 132.0 194.0 137.0 200.0 Q 142.0 206.0 157.0 194.0 Q 172.0 182.0 195.0 165.0 Q 218.0 148.0 216.0 141.0 Z M 266.0 287.0 Q 268.0 294.0 245.0 301.0 Q 222.0 308.0 203.0 306.0 Q 184.0 304.0 186.0 297.0 Q 188.0 290.0 206.0 291.0 Q 224.0 292.0 244.0 286.0 Q 264.0 280.0 266.0 287.0 Z",
+      "fillHex": "#CFE6E8",
+      "strokeHex": "#2E7880",
+      "strokeWidth": 1.45,
+      "opacity": 0.94,
+      "zIndex": 18,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 132,
+        "y": 134,
+        "width": 136,
+        "height": 174
+      },
+      "labelAnchor": {
+        "x": 174,
+        "y": 174
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "cavitas_articularis_midline_joints_hip_coronal",
+      "structureId": "cavitas_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 206.0 153.0 Q 204.0 148.0 234.0 147.0 Q 264.0 146.0 281.0 166.0 Q 298.0 186.0 297.0 220.0 Q 296.0 254.0 279.0 270.0 Q 262.0 286.0 258.0 280.0 Q 254.0 274.0 269.0 260.0 Q 284.0 246.0 286.0 220.0 Q 288.0 194.0 274.0 176.0 Q 260.0 158.0 234.0 158.0 Q 208.0 158.0 206.0 153.0 Z",
+      "fillHex": "#D6EFF5",
+      "strokeHex": "#4C9AB0",
+      "strokeWidth": 1.1,
+      "opacity": 0.88,
+      "zIndex": 20,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 204,
+        "y": 146,
+        "width": 94,
+        "height": 140
+      },
+      "labelAnchor": {
+        "x": 286,
+        "y": 178
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "cartilago_articularis_midline_joints_hip_coronal",
+      "structureId": "cartilago_articularis",
+      "side": "midline",
+      "kind": "filled_region",
+      "svgPath": "M 206.0 158.0 Q 204.0 154.0 231.0 153.0 Q 258.0 152.0 273.0 170.0 Q 288.0 188.0 289.0 200.0 Q 290.0 212.0 285.0 213.0 Q 280.0 214.0 279.0 204.0 Q 278.0 194.0 266.0 178.0 Q 254.0 162.0 231.0 162.0 Q 208.0 162.0 206.0 158.0 Z M 285.0 232.0 Q 290.0 232.0 288.0 243.0 Q 286.0 254.0 268.0 267.0 Q 250.0 280.0 246.0 276.0 Q 242.0 272.0 259.0 260.0 Q 276.0 248.0 278.0 240.0 Q 280.0 232.0 285.0 232.0 Z M 222.0 142.0 Q 222.0 138.0 245.0 139.0 Q 268.0 140.0 284.0 158.0 Q 300.0 176.0 301.0 191.0 Q 302.0 206.0 297.0 206.0 Q 292.0 206.0 291.0 193.0 Q 290.0 180.0 277.0 164.0 Q 264.0 148.0 243.0 147.0 Q 222.0 146.0 222.0 142.0 Z",
+      "fillHex": "#A6D4E6",
+      "strokeHex": "#3F7A94",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 24,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 204,
+        "y": 138,
+        "width": 98,
+        "height": 142
+      },
+      "labelAnchor": {
+        "x": 246,
+        "y": 156
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "labrum_acetabulare_right_joints_hip_coronal",
+      "structureId": "labrum_acetabulare",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 212.0 151.0 Q 202.0 146.0 213.0 140.0 Q 224.0 134.0 223.0 145.0 Q 222.0 156.0 212.0 151.0 Z M 259.0 280.0 Q 250.0 286.0 260.0 290.0 Q 270.0 294.0 269.0 284.0 Q 268.0 274.0 259.0 280.0 Z",
+      "fillHex": "#7AB5CC",
+      "strokeHex": "#2F667E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 30,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 202,
+        "y": 134,
+        "width": 68,
+        "height": 160
+      },
+      "labelAnchor": {
+        "x": 214,
+        "y": 144
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_transversum_acetabuli_right_joints_hip_coronal",
+      "structureId": "lig_transversum_acetabuli",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 266.0 282.0 Q 263.9 276.4 268.7 276.9 Q 273.4 277.5 277.7 276.7 Q 282.0 275.9 285.7 273.7 Q 289.4 271.5 292.7 267.9 Q 295.9 264.4 298.0 270.0 Q 300.1 275.6 296.3 277.7 Q 292.6 279.8 288.7 281.7 Q 284.8 283.6 280.7 284.7 Q 276.6 285.8 272.3 286.7 Q 268.1 287.6 266.0 282.0 Z",
+      "fillHex": "#E5E0CE",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.35,
+      "opacity": 0.94,
+      "zIndex": 32,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 263.9,
+        "y": 264.4,
+        "width": 36.2,
+        "height": 23.2
+      },
+      "labelAnchor": {
+        "x": 282,
+        "y": 280
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    },
+    {
+      "id": "lig_capitis_femoris_right_joints_hip_coronal",
+      "structureId": "lig_capitis_femoris",
+      "side": "right",
+      "kind": "filled_region",
+      "svgPath": "M 304.0 244.0 Q 299.5 249.3 295.8 247.1 Q 292.1 244.9 288.5 242.6 Q 284.9 240.2 282.0 237.1 Q 279.1 233.9 276.6 230.2 Q 274.1 226.6 278.0 222.0 Q 281.9 217.4 283.6 222.0 Q 285.3 226.5 288.0 230.0 Q 290.6 233.4 294.5 235.5 Q 298.3 237.5 303.4 238.1 Q 308.5 238.7 304.0 244.0 Z",
+      "fillHex": "#DCE9E6",
+      "strokeHex": "#2C6B6E",
+      "strokeWidth": 1.4,
+      "opacity": 0.94,
+      "zIndex": 34,
+      "layer": "internal",
+      "boundingBox": {
+        "x": 274.1,
+        "y": 217.4,
+        "width": 34.4,
+        "height": 31.9
+      },
+      "labelAnchor": {
+        "x": 292,
+        "y": 232
+      },
+      "hitPriority": 10,
+      "hitWidth": 0.0,
+      "fillRule": "non_zero",
+      "transform": null
+    }
+  ]
+}
