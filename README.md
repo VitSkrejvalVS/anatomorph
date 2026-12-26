@@ -51,3 +51,9 @@ xcodebuild -project Anatomorf.xcodeproj -scheme Anatomorf -sdk iphonesimulator -
 - [Vývojový deník](Documentation/DEVELOPMENT_LOG.md)
 - [Známá omezení a revize](Documentation/KNOWN_LIMITATIONS.md)
 - Nástroje pro přípravu a import podkladů: `Tools/AssetGeneration/` (včetně `blender_render_pipeline.py`) a `Tools/AssetImport/import_svg_asset.py`.
+
+## License
+
+The original application source code is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
+Bundled data, illustrations, flags, maps, and other third-party materials retain their respective licenses and attribution requirements; the code license does not replace those terms. See [Resources/Licenses/THIRD_PARTY_NOTICES.md](Resources/Licenses/THIRD_PARTY_NOTICES.md).
